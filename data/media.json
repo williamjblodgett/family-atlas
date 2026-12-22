@@ -1,6 +1,167 @@
 {
-  "updated": "2026-12-22T18:48:36.193Z",
+  "updated": "2026-12-22T20:23:03.134Z",
   "items": [
+    {
+      "id": "delta-ao-doc-delta-ao-s-ahearn1860",
+      "title": "The Ahearn family in Branford, Connecticut, 1860",
+      "kind": "document",
+      "personIds": [
+        "P-MICHAEL-AHEARN1843",
+        "P-JOHN-AHEARN1859",
+        "I29",
+        "I30",
+        "I31",
+        "I32"
+      ],
+      "sourceId": "DELTA-AO-S-AHEARN1860",
+      "src": "assets/delta-ao-ahearn1860-full.jpg",
+      "fullSrc": "assets/delta-ao-ahearn1860-full.jpg",
+      "sourceUrl": "https://archive.org/details/populationschedu085unit/page/n140/mode/1up",
+      "caption": "James and Bridget Ahearn appear with one-year-old John, born Maine, followed by the older John and Johana Ahearn and teenage Michael. The adults and Michael are recorded as Ireland-born.",
+      "description": "James and Bridget Ahearn appear with one-year-old John, born Maine, followed by the older John and Johana Ahearn and teenage Michael. The adults and Michael are recorded as Ireland-born.",
+      "credit": "United States census, Internet Archive historical scan.",
+      "branch": "paternal"
+    },
+    {
+      "id": "delta-ao-doc-s27",
+      "title": "James Ahern and Bridget O’Brien: original Providence marriage, 1857",
+      "kind": "document",
+      "personIds": [
+        "I29",
+        "I30",
+        "I31",
+        "I32"
+      ],
+      "sourceId": "S27",
+      "src": "assets/delta-ao-james-bridget1857-row.jpg",
+      "fullSrc": "assets/delta-ao-james-bridget1857-row.jpg",
+      "sourceUrl": "https://sosri.access.preservica.com/download/file/IO_bc976b94-a931-4a3d-a4b7-5b1d73512ce2",
+      "caption": "James Ahern and Bridget O’Brien married on 20 August 1857. Both lived in Providence and were recorded as born in Ireland; their parents are John and Joanna, and Darby and Mary.",
+      "description": "James Ahern and Bridget O’Brien married on 20 August 1857. Both lived in Providence and were recorded as born in Ireland; their parents are John and Joanna, and Darby and Mary.",
+      "credit": "Rhode Island State Archives, Providence marriage register.",
+      "branch": "paternal"
+    },
+    {
+      "id": "delta-ao-doc-s37",
+      "title": "John Ahern and Joanna Walsh: Ballymacoda–Ladysbridge family baptisms",
+      "kind": "document",
+      "personIds": [
+        "P-JOAN-AHEARN1839",
+        "P-MICHAEL-AHEARN1843",
+        "I29",
+        "I31",
+        "I32"
+      ],
+      "sourceId": "S37",
+      "src": "assets/delta-ao-joan1839-full.jpg",
+      "fullSrc": "assets/delta-ao-joan1839-full.jpg",
+      "sourceUrl": "https://registers.nli.ie/registers/vtls000632385",
+      "caption": "The combined parish register records Joan baptized on 13 March 1839 to Jn Ahern and Joan Walsh, and Michael on 8 February 1843 to John Ahern and Joana Walsh. Cumulative Irish and American family evidence identifies this as James Ahearn’s parental family.",
+      "description": "The combined parish register records Joan baptized on 13 March 1839 to Jn Ahern and Joan Walsh, and Michael on 8 February 1843 to John Ahern and Joana Walsh. Cumulative Irish and American family evidence identifies this as James Ahearn’s parental family.",
+      "credit": "Reproduced courtesy of the National Library of Ireland, Catholic Parish Registers. Detail images are cropped for legibility.",
+      "branch": "paternal"
+    },
+    {
+      "id": "delta-media-young-cove-harbour-print",
+      "title": "Cobh and Cork Harbour in the nineteenth century",
+      "kind": "place",
+      "personIds": [
+        "I25",
+        "I24"
+      ],
+      "src": "assets/delta-young-cove-harbour.jpg",
+      "fullSrc": "assets/delta-young-cove-harbour.jpg",
+      "dateLabel": "About 1872",
+      "caption": "A later view of the harbor where the Youngs boarded the John Barry in 1825.",
+      "description": "A later view of the harbor where the Youngs boarded the John Barry in 1825.",
+      "credit": "Library of Congress, Popular Graphic Arts, LC-DIG-pga-03179. No known restrictions on publication.",
+      "branch": "paternal",
+      "sourceId": "DELTA-YOUNG-S-COVE-PRINT"
+    },
+    {
+      "id": "delta-media-young-matthew-obituary",
+      "title": "Matthew Young’s death notice",
+      "kind": "document",
+      "personIds": [
+        "I24",
+        "I23",
+        "DELTA-P-YOUNG-PATRICK",
+        "P-FRANK-YOUNG",
+        "P-BETSEY-YOUNG"
+      ],
+      "src": "assets/delta-young-matthew-obituary.png",
+      "fullSrc": "assets/delta-young-matthew-obituary.png",
+      "dateLabel": "1900",
+      "caption": "The account recalls Matthew’s arrival in Ontario and names his brother Patrick and his surviving children.",
+      "description": "The account recalls Matthew’s arrival in Ontario and names his brother Patrick and his surviving children.",
+      "credit": "The Morning Times, Peterborough, 24 April 1900, Internet Archive, PDF p. 290.",
+      "branch": "paternal",
+      "sourceId": "S23"
+    },
+    {
+      "id": "delta-media-young-macpherson-1901-household",
+      "title": "Angus and Mary McPherson’s household",
+      "kind": "document",
+      "personIds": [
+        "I22",
+        "I23",
+        "I20",
+        "P-KATHERINE-MAY-MACPHERSON",
+        "DELTA-P-MACPHERSON-JAMES",
+        "DELTA-P-MACPHERSON-FRANCIS",
+        "DELTA-P-MACPHERSON-MARY",
+        "DELTA-P-MACPHERSON-WILLIAM"
+      ],
+      "src": "assets/delta-young-macpherson-census.png",
+      "fullSrc": "assets/delta-young-macpherson-census.png",
+      "dateLabel": "1901",
+      "caption": "Angus and Mary share one Peterborough household with Angus, James, Francis, Catharine, Mary and William.",
+      "description": "Angus and Mary share one Peterborough household with Angus, James, Francis, Catharine, Mary and William.",
+      "credit": "Reproduction of the Library and Archives Canada 1901 Census of Canada, Peterborough, page 7, lines 25–32.",
+      "branch": "paternal",
+      "sourceId": "S25"
+    },
+    {
+      "id": "delta-media-young-mary-obituary",
+      "title": "Mary Young McPherson’s death notice",
+      "kind": "document",
+      "personIds": [
+        "I22",
+        "I23",
+        "I20",
+        "P-KATHERINE-MAY-MACPHERSON",
+        "DELTA-P-MACPHERSON-JAMES",
+        "DELTA-P-MACPHERSON-FRANCIS",
+        "DELTA-P-MACPHERSON-MARY",
+        "DELTA-P-MACPHERSON-WILLIAM"
+      ],
+      "src": "assets/delta-young-mary-obituary.png",
+      "fullSrc": "assets/delta-young-mary-obituary.png",
+      "dateLabel": "1903",
+      "caption": "The notice identifies Mary by her married name and lists the six children she left behind.",
+      "description": "The notice identifies Mary by her married name and lists the six children she left behind.",
+      "credit": "Daily Examiner, Peterborough, 4 June 1903, Internet Archive, PDF p. 413.",
+      "branch": "paternal",
+      "sourceId": "S22"
+    },
+    {
+      "id": "delta-fay-record-house1899",
+      "title": "John Fay, Dennis Fay and Margaret Blackburn in the 1899 house directory",
+      "kind": "document",
+      "personIds": [
+        "DELTA-P-MARGARET-FAY-BLACKBURN",
+        "DELTA-P-DENNIS-FAY",
+        "I36"
+      ],
+      "sourceId": "DELTA-FAY-S-HOUSE1899",
+      "src": "assets/delta-fay-house1899.jpg",
+      "fullSrc": "assets/delta-fay-house1899.jpg",
+      "dateLabel": "1899",
+      "caption": "The house directory lists Margaret Blackburn, widow, with John Fay, wool sorter, and Dennis Fay, laborer, as boarders.",
+      "description": "The house directory lists Margaret Blackburn, widow, with John Fay, wool sorter, and Dennis Fay, laborer, as boarders.",
+      "credit": "Contemporary city house directory; retained historical record image.",
+      "branch": "paternal"
+    },
     {
       "id": "photo-charles-ahearn-studio-portrait",
       "title": "Charles Joseph Ahearn’s studio portrait",

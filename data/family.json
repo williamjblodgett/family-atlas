@@ -1474,7 +1474,11 @@
       ],
       "children": [
         "I20",
-        "P-KATHERINE-MAY-MACPHERSON"
+        "P-KATHERINE-MAY-MACPHERSON",
+        "DELTA-P-MACPHERSON-JAMES",
+        "DELTA-P-MACPHERSON-FRANCIS",
+        "DELTA-P-MACPHERSON-MARY",
+        "DELTA-P-MACPHERSON-WILLIAM"
       ],
       "sourceIds": [
         "S19",
@@ -1513,6 +1517,15 @@
           "sourceIds": [
             "S15"
           ]
+        },
+        {
+          "type": "Residence",
+          "date": "1901",
+          "place": "Peterborough, Ontario, Canada",
+          "description": "Angus and Mary share a household with all six children in the census.",
+          "sourceIds": [
+            "S25"
+          ]
         }
       ],
       "branch": "paternal",
@@ -1528,9 +1541,9 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "1853 (Ancestry tree reported)",
-        "place": "",
-        "year": 1853
+        "date": "1 July 1852 (1901 census reported)",
+        "place": "Ontario, Canada",
+        "year": 1852
       },
       "death": {
         "date": "3 June 1903",
@@ -1548,7 +1561,11 @@
       ],
       "children": [
         "I20",
-        "P-KATHERINE-MAY-MACPHERSON"
+        "P-KATHERINE-MAY-MACPHERSON",
+        "DELTA-P-MACPHERSON-JAMES",
+        "DELTA-P-MACPHERSON-FRANCIS",
+        "DELTA-P-MACPHERSON-MARY",
+        "DELTA-P-MACPHERSON-WILLIAM"
       ],
       "sourceIds": [
         "S19",
@@ -1563,7 +1580,7 @@
         "AS-DATE-I23"
       ],
       "notes": [
-        "The birth date 1853 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record."
+        "The 1901 census reports 1 July 1852 and Ontario as Mary’s birthplace. Her June 1903 notice gives age 50. The Ancestry tree reports 1853."
       ],
       "events": [
         {
@@ -1578,16 +1595,25 @@
         },
         {
           "type": "Birth",
-          "date": "1853 (Ancestry tree reported)",
-          "place": "",
+          "date": "1 July 1852 (1901 census reported)",
+          "place": "Ontario, Canada",
           "sourceIds": [
-            "AS-DATE-I23"
+            "S25"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1901",
+          "place": "Peterborough, Ontario, Canada",
+          "description": "Angus and Mary share a household with all six children in the census.",
+          "sourceIds": [
+            "S25"
           ]
         }
       ],
       "branch": "paternal",
       "generation": 5,
-      "summary": "Born 1853 (Ancestry tree reported)."
+      "summary": "Born 1 July 1852 (1901 census reported) in Ontario, Canada."
     },
     {
       "id": "I24",
@@ -1598,9 +1624,9 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "1819 (Ancestry tree reported)",
-        "place": "",
-        "year": 1819
+        "date": "About 1817 (from passenger age)",
+        "place": "Ireland",
+        "year": 1817
       },
       "death": {
         "date": "21 April 1900",
@@ -1620,7 +1646,11 @@
         "P-WILLIAM-JAMES-YOUNG",
         "P-FRANK-YOUNG",
         "P-ELLEN-JANE-CARROLL",
-        "P-BETSEY-YOUNG"
+        "P-BETSEY-YOUNG",
+        "DELTA-P-YOUNG-DAVID",
+        "DELTA-P-YOUNG-MATTHEW-JR",
+        "DELTA-P-YOUNG-MAGGIE",
+        "DELTA-P-YOUNG-NORA-WILSON"
       ],
       "sourceIds": [
         "S21",
@@ -1632,10 +1662,11 @@
         "S23",
         "S24",
         "S43",
-        "AS-DATE-I24"
+        "AS-DATE-I24",
+        "DELTA-YOUNG-S-1851-INQUEST"
       ],
       "notes": [
-        "The birth date 1819 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record."
+        "The 1825 return lists Matthew as eight. The 1900 civil entries give age 82 and Ireland. These favor a birth around 1817–1818. The Ancestry tree reports 1819. Newport is documented as former residence."
       ],
       "events": [
         {
@@ -1668,16 +1699,35 @@
         },
         {
           "type": "Birth",
-          "date": "1819 (Ancestry tree reported)",
-          "place": "",
+          "date": "About 1817 (from passenger age)",
+          "place": "Ireland",
           "sourceIds": [
-            "AS-DATE-I24"
+            "S24",
+            "S44"
+          ]
+        },
+        {
+          "type": "Emigration",
+          "date": "May 1825",
+          "place": "Cobh, County Cork, Ireland",
+          "description": "Listed aboard the John Barry in the embarkation return dated 21 May 1825, part of the Peter Robinson settlement in what is now Ontario.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Land petition",
+          "date": "1840",
+          "place": "Smith Township, Peterborough, Ontario, Canada",
+          "description": "Matthew and Patrick petitioned over land associated with their late father Francis.",
+          "sourceIds": [
+            "S43"
           ]
         }
       ],
       "branch": "paternal",
       "generation": 6,
-      "summary": "Born 1819 (Ancestry tree reported)."
+      "summary": "Born About 1817 (from passenger age) in Ireland."
     },
     {
       "id": "I25",
@@ -1688,7 +1738,7 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "1781 (Ancestry tree reported)",
+        "date": "About 1781 (from passenger age)",
         "place": "",
         "year": 1781
       },
@@ -1702,16 +1752,21 @@
       "motherId": null,
       "spouses": [],
       "children": [
-        "I24"
+        "I24",
+        "DELTA-P-YOUNG-WILLIAM",
+        "DELTA-P-YOUNG-JOHN",
+        "DELTA-P-YOUNG-SAMUEL",
+        "DELTA-P-YOUNG-PATRICK"
       ],
       "sourceIds": [
         "S23",
         "S24",
         "S43",
-        "AS-DATE-I25"
+        "AS-DATE-I25",
+        "DELTA-YOUNG-S-1828-PETITION"
       ],
       "notes": [
-        "The birth date 1781 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record.",
+        "The 1825 return lists Francis as 44. This supports an estimated birth around 1781. His exact birth date and parents remain open.",
         "The older tree reports death 30 June 1857. The independently established 1834–1840 interval remains selected; this conflict is unresolved."
       ],
       "events": [
@@ -1733,16 +1788,34 @@
         },
         {
           "type": "Birth",
-          "date": "1781 (Ancestry tree reported)",
+          "date": "About 1781 (from passenger age)",
           "place": "",
           "sourceIds": [
-            "AS-DATE-I25"
+            "S24"
+          ]
+        },
+        {
+          "type": "Emigration",
+          "date": "May 1825",
+          "place": "Cobh, County Cork, Ireland",
+          "description": "Listed aboard the John Barry in the embarkation return dated 21 May 1825, part of the Peter Robinson settlement in what is now Ontario.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Land purchase",
+          "date": "May 1834",
+          "place": "Smith Township, Peterborough, Ontario, Canada",
+          "description": "An attached receipt and bond document Francis’s land transaction.",
+          "sourceIds": [
+            "S43"
           ]
         }
       ],
       "branch": "paternal",
       "generation": 7,
-      "summary": "Born 1781 (Ancestry tree reported)."
+      "summary": "Born About 1781 (from passenger age)."
     },
     {
       "id": "I26",
@@ -2039,6 +2112,7 @@
       ],
       "children": [
         "I27",
+        "P-JOHN-AHEARN1859",
         "P-JAMES-AHEARN-POLICE"
       ],
       "sourceIds": [
@@ -2047,14 +2121,18 @@
         "DI-S-JAMES1906",
         "AS-DATE-I29",
         "AHEARN-P-S-MARRIAGES1900",
-        "AHEARN-P-S-CARROLL1932"
+        "AHEARN-P-S-CARROLL1932",
+        "S37",
+        "DELTA-AO-S-AHEARN1860"
       ],
       "notes": [
         "The 1892 bank record describes James as a stonecutter and names County Cork as his birthplace.",
         "The family has not yet identified his exact Irish town.",
         "The original Providence death row supplies 13 March 1906. Its late mother-name Mary conflicts with James’s lifetime Joanna/Johanna declarations; those parentage readings are not overwritten.",
         "The birth date November 1834 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record.",
-        "The original adjacent 1900 marriages and controlled biography identify another son, James, who became Providence’s deputy chief of police. He is distinct from this father James, the County Cork granite cutter."
+        "The original adjacent 1900 marriages and controlled biography identify another son, James, who became Providence’s deputy chief of police. He is distinct from this father James, the County Cork granite cutter.",
+        "The 1857 marriage and 1892 bank parent reports, the 1860 Branford household and the Irish baptisms cumulatively identify his parental family in the combined Ballymacoda–Ladysbridge Catholic parish. This is a family-parish association, not James’s own documented baptism or exact birthplace.",
+        "The 1857 marriage reports age 26, while the 1860 census reports 23. His selected November 1834 owner-tree birth report remains separate; none of these ages establishes an exact birthday."
       ],
       "events": [
         {
@@ -2071,6 +2149,24 @@
           "place": "Providence, Rhode Island, USA",
           "sourceIds": [
             "DI-S-JAMES1906"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "20 August 1857",
+          "place": "Providence, Rhode Island, USA",
+          "description": "Married Bridget O’Brien; the original names parents John and Joanna for James, Darby and Mary for Bridget.",
+          "sourceIds": [
+            "S27"
+          ]
+        },
+        {
+          "type": "Census",
+          "date": "4 July 1860",
+          "place": "Branford, New Haven, Connecticut, USA",
+          "description": "Recorded aged 23, born Ireland, stonecutter, with Bridget, their Maine-born child John and the older Ahearn family.",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
           ]
         }
       ],
@@ -2114,6 +2210,7 @@
       ],
       "children": [
         "I27",
+        "P-JOHN-AHEARN1859",
         "P-JAMES-AHEARN-POLICE"
       ],
       "sourceIds": [
@@ -2123,12 +2220,17 @@
         "S35",
         "AS-DATE-I30",
         "AHEARN-P-S-MARRIAGES1900",
-        "AHEARN-P-S-CARROLL1932"
+        "AHEARN-P-S-CARROLL1932",
+        "DELTA-AO-S-AHEARN1860",
+        "DELTA-AO-S-MARRIAGE1827"
       ],
       "notes": [
         "The original Providence annual death return identifies Bridget, wife of James, on 8 December 1898. Its age 64 is retained as retrospective testimony, without inventing a birth date.",
         "The birth date About 1834 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record.",
-        "Deputy Chief James’s biography names his mother Bridget O’Brien, County Limerick-born, and father James, County Cork granite cutter. Combined with the adjacent original marriages, this supports the added son James and his sibling connection to Joseph Michael."
+        "Deputy Chief James’s biography names his mother Bridget O’Brien, County Limerick-born, and father James, County Cork granite cutter. Combined with the adjacent original marriages, this supports the added son James and his sibling connection to Joseph Michael.",
+        "The original parish entry records her baptism on 13 September 1830. Her identification with the American Bridget rests on the specific parent pair, mother’s maiden surname, County Limerick origin and cumulative family records.",
+        "The owner tree’s About 1834 birth report is later than the identified 1830 baptism. Both are retained as conflicting reports; the baptism is not an exact birthday.",
+        "Joanna, Ellen and Mary are recorded as daughters of the same Demetrius O’Brien and Mary Morony parish family. Their baptism dates do not supply later adult identities or graves."
       ],
       "events": [
         {
@@ -2154,6 +2256,24 @@
           "sourceIds": [
             "AS-DATE-I30"
           ]
+        },
+        {
+          "type": "Marriage",
+          "date": "20 August 1857",
+          "place": "Providence, Rhode Island, USA",
+          "description": "Married James Ahern; recorded aged 25, Ireland-born, of Providence, with parents Darby and Mary.",
+          "sourceIds": [
+            "S27"
+          ]
+        },
+        {
+          "type": "Census",
+          "date": "4 July 1860",
+          "place": "Branford, New Haven, Connecticut, USA",
+          "description": "Recorded aged 26 and born Ireland, with James and their Maine-born child John.",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
         }
       ],
       "branch": "paternal",
@@ -2165,7 +2285,11 @@
         "sourceIds": [
           "DI-S-BRIDGET1898"
         ]
-      }
+      },
+      "aliases": [
+        "Bridget O’Brien",
+        "Brigidam OBrien"
+      ]
     },
     {
       "id": "I31",
@@ -2176,9 +2300,9 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "",
-        "place": "",
-        "year": null
+        "date": "About 1806 (census estimate)",
+        "place": "Ireland",
+        "year": 1806
       },
       "death": {
         "date": "Before 29 April 1892",
@@ -2192,15 +2316,22 @@
         "I32"
       ],
       "children": [
-        "I29"
+        "I29",
+        "P-JOAN-AHEARN1839",
+        "P-MICHAEL-AHEARN1843"
       ],
       "sourceIds": [
         "S37",
         "S35",
-        "DI-S-AHEARN-BANK1892"
+        "DI-S-AHEARN-BANK1892",
+        "S27",
+        "DELTA-AO-S-AHEARN1860"
       ],
       "notes": [
-        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave."
+        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave.",
+        "The 1860 Branford census records John aged 54 and born Ireland, drilling in stone, in the controlled multigeneration Ahearn household. His age suggests about 1805–1806; the displayed approximate year is not an exact birthday.",
+        "His daughter Joan and son Michael were baptized in the combined Ballymacoda–Ladysbridge Catholic parish in 1839 and 1843. Matching parental names and the controlled American family establish this parish connection, while the exact home and chapel remain unknown.",
+        "The proposed 1863 Stonington death and KELEA monument identity remain unresolved. No exact death, burial or Irish grave is assigned from those candidates."
       ],
       "events": [
         {
@@ -2210,18 +2341,47 @@
           "sourceIds": [
             "DI-S-AHEARN-BANK1892"
           ]
+        },
+        {
+          "type": "Family parish",
+          "date": "1839–1843",
+          "place": "Ballymacoda–Ladysbridge Catholic parish, County Cork, Ireland",
+          "description": "Named with Joan/Joana Walsh as father in the 1839 Joan and 1843 Michael baptism entries.",
+          "sourceIds": [
+            "S37"
+          ]
+        },
+        {
+          "type": "Census",
+          "date": "4 July 1860",
+          "place": "Branford, New Haven, Connecticut, USA",
+          "description": "Recorded aged 54, born Ireland, drilling in stone, dwelling 693/family 775.",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
+        },
+        {
+          "type": "Birth",
+          "date": "About 1806 (census estimate)",
+          "place": "Ireland",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
         }
       ],
       "branch": "paternal",
       "generation": 6,
-      "summary": "Remembered in the family records; died Before 29 April 1892.",
+      "summary": "Born About 1806 (census estimate) in Ireland.",
       "deathResearch": {
         "status": "documented",
         "note": "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave.",
         "sourceIds": [
           "DI-S-AHEARN-BANK1892"
         ]
-      }
+      },
+      "aliases": [
+        "John Ahern"
+      ]
     },
     {
       "id": "I32",
@@ -2232,9 +2392,9 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "",
-        "place": "",
-        "year": null
+        "date": "About 1810 (census estimate)",
+        "place": "Ireland",
+        "year": 1810
       },
       "death": {
         "date": "Before 29 April 1892",
@@ -2248,15 +2408,22 @@
         "I31"
       ],
       "children": [
-        "I29"
+        "I29",
+        "P-JOAN-AHEARN1839",
+        "P-MICHAEL-AHEARN1843"
       ],
       "sourceIds": [
         "S37",
         "S35",
-        "DI-S-AHEARN-BANK1892"
+        "DI-S-AHEARN-BANK1892",
+        "S27",
+        "DELTA-AO-S-AHEARN1860"
       ],
       "notes": [
-        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave."
+        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave.",
+        "The 1860 Branford census records Johana aged 50 and born Ireland in the controlled Ahearn household. Her age suggests about 1809–1810; the displayed approximate year is not an exact birthday.",
+        "The Irish baptisms use Joan or Joana Walsh; James’s lifetime bank record uses Johanna Welsh. The combined family evidence establishes the parental-family identification while preserving those literal surname variants.",
+        "The later Groton Joanna and related estate identities are not selected as her adult continuation. Her exact death date and burial remain unestablished."
       ],
       "events": [
         {
@@ -2266,18 +2433,51 @@
           "sourceIds": [
             "DI-S-AHEARN-BANK1892"
           ]
+        },
+        {
+          "type": "Family parish",
+          "date": "1839–1843",
+          "place": "Ballymacoda–Ladysbridge Catholic parish, County Cork, Ireland",
+          "description": "Named as Joan/Joana Walsh, mother in Joan’s and Michael’s baptism entries.",
+          "sourceIds": [
+            "S37"
+          ]
+        },
+        {
+          "type": "Census",
+          "date": "4 July 1860",
+          "place": "Branford, New Haven, Connecticut, USA",
+          "description": "Recorded as Johana Ahearn, aged 50, born Ireland, dwelling 693/family 775.",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
+        },
+        {
+          "type": "Birth",
+          "date": "About 1810 (census estimate)",
+          "place": "Ireland",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
         }
       ],
       "branch": "paternal",
       "generation": 6,
-      "summary": "Remembered in the family records; died Before 29 April 1892.",
+      "summary": "Born About 1810 (census estimate) in Ireland.",
       "deathResearch": {
         "status": "documented",
         "note": "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave.",
         "sourceIds": [
           "DI-S-AHEARN-BANK1892"
         ]
-      }
+      },
+      "aliases": [
+        "Johanna Welsh",
+        "Joan Walsh",
+        "Joana Walsh",
+        "Johanna Walsh",
+        "Johana Ahearn"
+      ]
     },
     {
       "id": "I33",
@@ -2304,15 +2504,24 @@
         "I34"
       ],
       "children": [
-        "I30"
+        "I30",
+        "P-OBRIEN-JOANNA-1828",
+        "P-OBRIEN-ELLEN-1836",
+        "P-OBRIEN-MARY-1839"
       ],
       "sourceIds": [
         "S36",
         "DI-S-AHEARN-BANK1892",
-        "S35"
+        "S35",
+        "DELTA-AO-S-MARRIAGE1827",
+        "DELTA-AO-S-JOANNA1828",
+        "DELTA-AO-S-ELLEN1836",
+        "DELTA-AO-S-MARY1839"
       ],
       "notes": [
-        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave."
+        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave.",
+        "The parish register records Demetrius O’Brien marrying Maria Morony on 22 February 1827, with the description de nostris, of the parish community. The Darby/Jeremiah/Demetrius forms are retained for this controlled family.",
+        "Four daughters are documented in the parish family: Joanna, Bridget, Ellen and Mary. No deeper parentage, exact household location, identified Irish death or family grave is established."
       ],
       "events": [
         {
@@ -2321,6 +2530,28 @@
           "place": "",
           "sourceIds": [
             "DI-S-AHEARN-BANK1892"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "22 February 1827",
+          "place": "Bulgaden/Ballinvana Catholic parish, County Limerick, Ireland",
+          "description": "The register describes the couple as de nostris, of the parish community; no exact townland or physical chapel is named.",
+          "sourceIds": [
+            "DELTA-AO-S-MARRIAGE1827"
+          ]
+        },
+        {
+          "type": "Family parish",
+          "date": "1827–1839",
+          "place": "Bulgaden/Ballinvana Catholic parish, County Limerick, Ireland",
+          "description": "The parish marriage and the baptisms of Joanna, Bridget, Ellen and Mary identify this family in the parish community; no exact house or physical chapel is named.",
+          "sourceIds": [
+            "S36",
+            "DELTA-AO-S-MARRIAGE1827",
+            "DELTA-AO-S-JOANNA1828",
+            "DELTA-AO-S-ELLEN1836",
+            "DELTA-AO-S-MARY1839"
           ]
         }
       ],
@@ -2333,7 +2564,12 @@
         "sourceIds": [
           "DI-S-AHEARN-BANK1892"
         ]
-      }
+      },
+      "aliases": [
+        "Darby O’Brien",
+        "Jeremiah O’Brien",
+        "Demetrius O’Brien"
+      ]
     },
     {
       "id": "I34",
@@ -2360,15 +2596,24 @@
         "I33"
       ],
       "children": [
-        "I30"
+        "I30",
+        "P-OBRIEN-JOANNA-1828",
+        "P-OBRIEN-ELLEN-1836",
+        "P-OBRIEN-MARY-1839"
       ],
       "sourceIds": [
         "S36",
         "DI-S-AHEARN-BANK1892",
-        "S35"
+        "S35",
+        "DELTA-AO-S-MARRIAGE1827",
+        "DELTA-AO-S-JOANNA1828",
+        "DELTA-AO-S-ELLEN1836",
+        "DELTA-AO-S-MARY1839"
       ],
       "notes": [
-        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave."
+        "The deceased/ditto remarks in James and Bridget’s 29 April 1892 bank entry give a before-date boundary. This is not an exact death year and does not identify an Irish grave.",
+        "The parish register records Maria Morony marrying Demetrius O’Brien on 22 February 1827. Mary/Maria and Morony/Moroney are retained family-name variants.",
+        "The parish baptism entries name her as mother of Joanna, Bridget, Ellen and Mary. No deeper parentage, exact household location, identified Irish death or family grave is established."
       ],
       "events": [
         {
@@ -2377,6 +2622,28 @@
           "place": "",
           "sourceIds": [
             "DI-S-AHEARN-BANK1892"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "22 February 1827",
+          "place": "Bulgaden/Ballinvana Catholic parish, County Limerick, Ireland",
+          "description": "The register describes the couple as de nostris, of the parish community; no exact townland or physical chapel is named.",
+          "sourceIds": [
+            "DELTA-AO-S-MARRIAGE1827"
+          ]
+        },
+        {
+          "type": "Family parish",
+          "date": "1827–1839",
+          "place": "Bulgaden/Ballinvana Catholic parish, County Limerick, Ireland",
+          "description": "The parish marriage and the baptisms of Joanna, Bridget, Ellen and Mary identify this family in the parish community; no exact house or physical chapel is named.",
+          "sourceIds": [
+            "S36",
+            "DELTA-AO-S-MARRIAGE1827",
+            "DELTA-AO-S-JOANNA1828",
+            "DELTA-AO-S-ELLEN1836",
+            "DELTA-AO-S-MARY1839"
           ]
         }
       ],
@@ -2389,7 +2656,12 @@
         "sourceIds": [
           "DI-S-AHEARN-BANK1892"
         ]
-      }
+      },
+      "aliases": [
+        "Maria Morony",
+        "Mary Moroney",
+        "Mariae Morony"
+      ]
     },
     {
       "id": "I35",
@@ -2489,11 +2761,22 @@
         "S29",
         "S28",
         "DP-S-JOHN-FAY1950",
-        "H10-P-S-JOHN-NUMIDENT1937"
+        "H10-P-S-JOHN-NUMIDENT1937",
+        "DELTA-FAY-S-MARGARET1890BANK",
+        "DELTA-FAY-S-HOUSE1899",
+        "DELTA-FAY-S-DENNIS1917",
+        "DELTA-FAY-S-DENNIS1920",
+        "DELTA-FAY-S-BLACKBURN1920",
+        "DELTA-FAY-S-MARGARET1874",
+        "DELTA-FAY-S-MARGARET1912",
+        "DELTA-FAY-S-ROOSKY1879",
+        "DELTA-FAY-S-BARROW1881"
       ],
       "notes": [
         "The original certificate states 19 February 1950 in Providence;22 February is the burial date.",
-        "About 1864 is a qualified estimate from his controlled 1894 bank age 29 and father-age 39 in daughter Margaret’s 1903 original birth. These estimates overlap in 1864 if exact. They do not establish a precise birthday: the lifetime NUMIDENT extract reports 30 April 1869, the 1950 wife-reported death certificate 30 April 1871, and other records differ. County Monaghan comes from the lifetime bank and later certificate; no town or parish is selected."
+        "About 1864 is a qualified estimate from his controlled 1894 bank age 29 and father-age 39 in daughter Margaret’s 1903 original birth. These estimates overlap in 1864 if exact. They do not establish a precise birthday: the lifetime NUMIDENT extract reports 30 April 1869, the 1950 wife-reported death certificate 30 April 1871, and other records differ. County Monaghan comes from the lifetime bank and later certificate; no town or parish is selected.",
+        "Dennis, Margaret and the existing John Fay/Foy are accepted as siblings by cumulative original evidence: John/Ann parental reports, independent County Monaghan lifetime reports, the exact 174 Messer address in the separate 1890/1894 signed bank entries, repeated 1899 household association, and the Blackburn uncle/niece records. No single document explicitly calls all three siblings. Only John’s controlled originals supply Ann’s maiden surname Deaghan/Deighan; it is not silently inserted into the collateral transcriptions.",
+        "Dennis’s Barrow-in-Furness last residence is a confirmed English clue. The Roosky valuation occupier, the 1879 local John Fay death, the separate James-and-Mary Barrow household and Irish cemetery candidates remain unjoined. County Monaghan remains the selected birth precision."
       ],
       "events": [
         {
@@ -2518,7 +2801,10 @@
       ],
       "branch": "paternal",
       "generation": 4,
-      "summary": "Born About 1864 (age-based; records differ) in County Monaghan, Ireland."
+      "summary": "Born About 1864 (age-based; records differ) in County Monaghan, Ireland.",
+      "aliases": [
+        "John Foy"
+      ]
     },
     {
       "id": "I37",
@@ -2618,17 +2904,25 @@
         "I39"
       ],
       "children": [
-        "I36"
+        "I36",
+        "DELTA-P-DENNIS-FAY",
+        "DELTA-P-MARGARET-FAY-BLACKBURN"
       ],
       "sourceIds": [
         "S34",
         "S32",
         "S33",
         "S29",
-        "DI-S-ANN1896"
+        "DI-S-ANN1896",
+        "DELTA-FAY-S-MARGARET1874",
+        "DELTA-FAY-S-MARGARET1912",
+        "DELTA-FAY-S-DENNIS1920",
+        "DELTA-FAY-S-MARGARET1890BANK",
+        "DELTA-FAY-S-HOUSE1899"
       ],
       "notes": [
-        "Ann’s original 26 August 1896 death row explicitly calls her the widow of John. This supplies a before-date boundary for her husband, without assigning an exact year or country."
+        "Ann’s original 26 August 1896 death row explicitly calls her the widow of John. This supplies a before-date boundary for her husband, without assigning an exact year or country.",
+        "Dennis Fay and Margaret Fay Blackburn are identified as children alongside John through the documented cumulative sibling proof. Margaret’s 1874 marriage and 1912 death and Dennis’s 1920 death independently report parental forenames John and Ann/Anne. No birth or death date for this father is transferred from an unjoined Irish namesake."
       ],
       "events": [
         {
@@ -2679,18 +2973,26 @@
         "I38"
       ],
       "children": [
-        "I36"
+        "I36",
+        "DELTA-P-DENNIS-FAY",
+        "DELTA-P-MARGARET-FAY-BLACKBURN"
       ],
       "sourceIds": [
         "S34",
         "S32",
         "S33",
         "S29",
-        "DI-S-ANN1896"
+        "DI-S-ANN1896",
+        "DELTA-FAY-S-MARGARET1874",
+        "DELTA-FAY-S-MARGARET1912",
+        "DELTA-FAY-S-DENNIS1920",
+        "DELTA-FAY-S-MARGARET1890BANK",
+        "DELTA-FAY-S-HOUSE1899"
       ],
       "notes": [
         "Ann’s original death row supplies 26 August 1896 and identifies her as the widow of John. An earlier ambiguous mother-deceased bank ditto is superseded by this exact record.",
-        "Her retained death register gives age 74 on 26 August 1896 and birthplace Ireland. About 1822 is calculated from that reported age; it is not an exact birthday."
+        "Her retained death register gives age 74 on 26 August 1896 and birthplace Ireland. About 1822 is calculated from that reported age; it is not an exact birthday.",
+        "Margaret and Dennis report parents John and Ann/Anne. Their collateral records do not themselves spell her maiden surname Deighan. That name remains sourced to the controlled John Fay/Foy family records and Ann’s existing original death return."
       ],
       "events": [
         {
@@ -3321,7 +3623,10 @@
         "P-WILLIAM-JAMES-YOUNG",
         "P-FRANK-YOUNG",
         "P-ELLEN-JANE-CARROLL",
-        "P-BETSEY-YOUNG"
+        "P-BETSEY-YOUNG",
+        "DELTA-P-YOUNG-DAVID",
+        "DELTA-P-YOUNG-MATTHEW-JR",
+        "DELTA-P-YOUNG-MAGGIE"
       ],
       "sourceIds": [
         "S40",
@@ -17862,6 +18167,1720 @@
       "children": [],
       "generation": null,
       "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-WILLIAM",
+      "name": "William Young",
+      "givenName": "William",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I25",
+      "birth": {
+        "date": "About 1801 (from passenger age)",
+        "place": "",
+        "year": 1801
+      },
+      "summary": "William sailed with Francis Young in 1825 and identified himself as Francis’s son in an 1828 land petition.",
+      "sourceIds": [
+        "S24",
+        "DELTA-YOUNG-S-1828-PETITION",
+        "DELTA-YOUNG-S-1851-INQUEST"
+      ],
+      "notes": [
+        "Newport, County Tipperary was the household’s former residence. A birth town has yet to be established."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1801 (from passenger age)",
+          "place": "",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "Before May 1825",
+          "place": "Newport, County Tipperary, Ireland",
+          "description": "Former residence in the John Barry return.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Emigration",
+          "date": "May 1825",
+          "place": "Cobh, County Cork, Ireland",
+          "description": "Listed aboard the John Barry in the embarkation return dated 21 May 1825, part of the Peter Robinson settlement in what is now Ontario.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Land petition",
+          "date": "1828",
+          "place": "Smith Township, Peterborough, Ontario, Canada",
+          "description": "The three brothers petitioned Peter Robinson over their allotments.",
+          "sourceIds": [
+            "DELTA-YOUNG-S-1828-PETITION"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "The 1851 inquest account places William at Young’s Point that May. A death date and place have yet to be established.",
+        "sourceIds": [
+          "DELTA-YOUNG-S-1828-PETITION",
+          "DELTA-YOUNG-S-1851-INQUEST"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I25"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-JOHN",
+      "name": "John Young",
+      "givenName": "John",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I25",
+      "birth": {
+        "date": "About 1805 (from passenger age)",
+        "place": "",
+        "year": 1805
+      },
+      "summary": "John sailed with Francis Young in 1825 and identified himself as Francis’s son in an 1828 land petition.",
+      "sourceIds": [
+        "S24",
+        "DELTA-YOUNG-S-1828-PETITION"
+      ],
+      "notes": [
+        "Newport, County Tipperary was the household’s former residence. A birth town has yet to be established."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1805 (from passenger age)",
+          "place": "",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "Before May 1825",
+          "place": "Newport, County Tipperary, Ireland",
+          "description": "Former residence in the John Barry return.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Emigration",
+          "date": "May 1825",
+          "place": "Cobh, County Cork, Ireland",
+          "description": "Listed aboard the John Barry in the embarkation return dated 21 May 1825, part of the Peter Robinson settlement in what is now Ontario.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Land petition",
+          "date": "1828",
+          "place": "Smith Township, Peterborough, Ontario, Canada",
+          "description": "The three brothers petitioned Peter Robinson over their allotments.",
+          "sourceIds": [
+            "DELTA-YOUNG-S-1828-PETITION"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Last securely identified in the published extract of the brothers’ 1828 petition. A death date and place have yet to be established.",
+        "sourceIds": [
+          "DELTA-YOUNG-S-1828-PETITION"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I25"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-SAMUEL",
+      "name": "Samuel Young",
+      "givenName": "Samuel",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I25",
+      "birth": {
+        "date": "About 1807 (from passenger age)",
+        "place": "",
+        "year": 1807
+      },
+      "summary": "Samuel sailed with Francis Young in 1825 and identified himself as Francis’s son in an 1828 land petition.",
+      "sourceIds": [
+        "S24",
+        "DELTA-YOUNG-S-1828-PETITION"
+      ],
+      "notes": [
+        "Newport, County Tipperary was the household’s former residence. A birth town has yet to be established."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1807 (from passenger age)",
+          "place": "",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "Before May 1825",
+          "place": "Newport, County Tipperary, Ireland",
+          "description": "Former residence in the John Barry return.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Emigration",
+          "date": "May 1825",
+          "place": "Cobh, County Cork, Ireland",
+          "description": "Listed aboard the John Barry in the embarkation return dated 21 May 1825, part of the Peter Robinson settlement in what is now Ontario.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Land petition",
+          "date": "1828",
+          "place": "Smith Township, Peterborough, Ontario, Canada",
+          "description": "The three brothers petitioned Peter Robinson over their allotments.",
+          "sourceIds": [
+            "DELTA-YOUNG-S-1828-PETITION"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Last securely identified in the published extract of the brothers’ 1828 petition. A death date and place have yet to be established.",
+        "sourceIds": [
+          "DELTA-YOUNG-S-1828-PETITION"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I25"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-PATRICK",
+      "name": "Patrick Young",
+      "givenName": "Patrick",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I25",
+      "birth": {
+        "date": "About 1811 (from passenger age)",
+        "place": "",
+        "year": 1811
+      },
+      "summary": "Matthew’s older brother. An 1840 land petition names them both as sons of Francis Young.",
+      "sourceIds": [
+        "S24",
+        "S43",
+        "S23",
+        "DELTA-YOUNG-S-1851-INQUEST"
+      ],
+      "notes": [
+        "Newport, County Tipperary was the household’s former residence. A birth town has yet to be established.",
+        "The 1825 return gives Patrick’s age as 14. His reported age in Matthew’s 1900 obituary conflicts with that record."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1811 (from passenger age)",
+          "place": "",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "Before May 1825",
+          "place": "Newport, County Tipperary, Ireland",
+          "description": "Former residence in the John Barry return.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Emigration",
+          "date": "May 1825",
+          "place": "Cobh, County Cork, Ireland",
+          "description": "Listed aboard the John Barry in the embarkation return dated 21 May 1825, part of the Peter Robinson settlement in what is now Ontario.",
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "type": "Land petition",
+          "date": "1840",
+          "place": "Smith Township, Peterborough, Ontario, Canada",
+          "description": "Patrick and his brother Matthew asked to purchase land associated with their late father Francis.",
+          "sourceIds": [
+            "S43"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Matthew’s obituary reports that Patrick was still alive in April 1900. The identification of Patrick in a later probate record remains open.",
+        "sourceIds": [
+          "S43",
+          "S23",
+          "DELTA-YOUNG-S-1851-INQUEST"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I25"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-MACPHERSON-JAMES",
+      "name": "James J. MacPherson",
+      "givenName": "James J.",
+      "surname": "MacPherson",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I22",
+      "motherId": "I23",
+      "birth": {
+        "date": "24 November 1874 (1901 census reported)",
+        "place": "Ontario, Canada",
+        "year": 1874
+      },
+      "summary": "Child of Angus MacPherson and Mary Young in the 1901 Peterborough household.",
+      "sourceIds": [
+        "S25",
+        "S22"
+      ],
+      "notes": [
+        "The 1901 census calls him James and lists him as a bricklayer. His mother’s death notice prints James J."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "24 November 1874 (1901 census reported)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "S25"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1901",
+          "place": "Peterborough, Ontario, Canada",
+          "description": "In the household of Angus and Mary MacPherson.",
+          "sourceIds": [
+            "S25"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Named among Mary Young McPherson’s surviving children in 1903. The death date and place have yet to be established.",
+        "sourceIds": [
+          "S22"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I22",
+        "I23"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-MACPHERSON-FRANCIS",
+      "name": "Francis MacPherson",
+      "givenName": "Francis",
+      "surname": "MacPherson",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I22",
+      "motherId": "I23",
+      "birth": {
+        "date": "6 February 1878 (1901 census reported)",
+        "place": "Ontario, Canada",
+        "year": 1878
+      },
+      "summary": "Child of Angus MacPherson and Mary Young in the 1901 Peterborough household.",
+      "sourceIds": [
+        "S25",
+        "S22"
+      ],
+      "notes": [
+        "The 1901 census calls him Francis. His mother’s death notice lists a child by the initials F. R. J. in the corresponding group of six."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "6 February 1878 (1901 census reported)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "S25"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1901",
+          "place": "Peterborough, Ontario, Canada",
+          "description": "In the household of Angus and Mary MacPherson.",
+          "sourceIds": [
+            "S25"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Named among Mary Young McPherson’s surviving children in 1903. The death date and place have yet to be established.",
+        "sourceIds": [
+          "S22"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I22",
+        "I23"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-MACPHERSON-MARY",
+      "name": "Mary A. MacPherson",
+      "givenName": "Mary A.",
+      "surname": "MacPherson",
+      "sex": "F",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I22",
+      "motherId": "I23",
+      "birth": {
+        "date": "25 September 1881 (1901 census reported)",
+        "place": "Ontario, Canada",
+        "year": 1881
+      },
+      "summary": "Child of Angus MacPherson and Mary Young in the 1901 Peterborough household.",
+      "sourceIds": [
+        "S25",
+        "S22"
+      ],
+      "notes": [
+        "The 1901 census calls her Mary A. Her mother’s death notice names May, the other daughter alongside Katie."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "25 September 1881 (1901 census reported)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "S25"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1901",
+          "place": "Peterborough, Ontario, Canada",
+          "description": "In the household of Angus and Mary MacPherson.",
+          "sourceIds": [
+            "S25"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Named among Mary Young McPherson’s surviving children in 1903. The death date and place have yet to be established.",
+        "sourceIds": [
+          "S22"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I22",
+        "I23"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-MACPHERSON-WILLIAM",
+      "name": "William J. MacPherson",
+      "givenName": "William J.",
+      "surname": "MacPherson",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I22",
+      "motherId": "I23",
+      "birth": {
+        "date": "6 January 1889 (1901 census reported)",
+        "place": "Ontario, Canada",
+        "year": 1889
+      },
+      "summary": "Child of Angus MacPherson and Mary Young in the 1901 Peterborough household.",
+      "sourceIds": [
+        "S25",
+        "S22"
+      ],
+      "notes": [
+        "The 1901 census calls him William. His mother’s death notice lists a child by the initials W. J."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "6 January 1889 (1901 census reported)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "S25"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1901",
+          "place": "Peterborough, Ontario, Canada",
+          "description": "In the household of Angus and Mary MacPherson.",
+          "sourceIds": [
+            "S25"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Named among Mary Young McPherson’s surviving children in 1903. The death date and place have yet to be established.",
+        "sourceIds": [
+          "S22"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I22",
+        "I23"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-DAVID",
+      "name": "David Young",
+      "givenName": "David",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I24",
+      "motherId": "I50",
+      "birth": {
+        "date": "About 1861 (records differ)",
+        "place": "Ontario, Canada",
+        "year": 1861
+      },
+      "death": {
+        "date": "15 April 1889 (cemetery reported)",
+        "place": "",
+        "year": 1889
+      },
+      "summary": "David appears with Matthew and Mary in the 1861 and 1871 censuses. He is named on the same Young’s Point memorial as Mary.",
+      "sourceIds": [
+        "S40",
+        "DA-I-S-MARYSTONE1881"
+      ],
+      "notes": [
+        "The 1861 and 1871 ages and the memorial’s reported age of 27 suggest an early 1860s birth. The stone records 15 April 1889; the place of death remains open."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1861 (records differ)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "S40",
+            "DA-I-S-MARYSTONE1881"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "15 April 1889 (cemetery reported)",
+          "place": "",
+          "sourceIds": [
+            "DA-I-S-MARYSTONE1881"
+          ]
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Saint Marys Roman Catholic Cemetery, Young’s Point, Ontario, Canada",
+          "description": "David is commemorated on the same face of the family memorial as Mary.",
+          "sourceIds": [
+            "DA-I-S-MARYSTONE1881"
+          ]
+        }
+      ],
+      "living": false,
+      "parents": [
+        "I24",
+        "I50"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-MATTHEW-JR",
+      "name": "Matthew Young",
+      "givenName": "Matthew",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I24",
+      "motherId": "I50",
+      "birth": {
+        "date": "About 1865 (from census age)",
+        "place": "Ontario, Canada",
+        "year": 1865
+      },
+      "summary": "Matthew Young’s son of the same name. The 1871 household lists him aged six and the 1900 will calls him a son.",
+      "sourceIds": [
+        "S40",
+        "S45",
+        "S23"
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Matthew was named among his father’s surviving children at Young’s Point in April 1900. His own death record has yet to be established.",
+        "sourceIds": [
+          "S23"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I24",
+        "I50"
+      ],
+      "spouses": [],
+      "children": [],
+      "notes": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1865 (from census age)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "S40",
+            "S45",
+            "S23"
+          ]
+        }
+      ],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-MAGGIE",
+      "name": "Maggie Young",
+      "givenName": "Maggie",
+      "surname": "Young",
+      "aliases": [
+        "Margret Young",
+        "Margaret Young"
+      ],
+      "sex": "F",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I24",
+      "motherId": "I50",
+      "birth": {
+        "date": "About 1867 (from census age)",
+        "place": "Ontario, Canada",
+        "year": 1867
+      },
+      "summary": "Matthew Young’s daughter Maggie was a sister in religion in Kingston when he wrote his will in 1900.",
+      "sourceIds": [
+        "S40",
+        "S45"
+      ],
+      "notes": [
+        "The 1871 household lists Margret age four. Matthew’s will calls her Maggie and says she and Betsey were sisters in religion. Maggie’s religious name remains to be independently established."
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Named in her father’s 16 March 1900 will. Her death date and place have yet to be established.",
+        "sourceIds": [
+          "S45"
+        ]
+      },
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I24",
+        "I50"
+      ],
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1867 (from census age)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "S40",
+            "S45"
+          ]
+        }
+      ],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-YOUNG-NORA-WILSON",
+      "name": "Nora Young Wilson",
+      "givenName": "Nora",
+      "surname": "Wilson",
+      "aliases": [
+        "Nora Wilson",
+        "Nora Young"
+      ],
+      "sex": "F",
+      "lifeStatus": "deceased",
+      "branch": "paternal",
+      "fatherId": "I24",
+      "summary": "Matthew Young named his daughter Nora Wilson of Michigan in his 1900 will.",
+      "sourceIds": [
+        "S45"
+      ],
+      "notes": [
+        "Her father’s will establishes her recorded married name and the parent link. Her mother’s name and identity in other records remain open."
+      ],
+      "events": [
+        {
+          "type": "Residence",
+          "date": "March 1900",
+          "place": "Michigan, USA",
+          "description": "The state appears next to Nora’s name in her father’s will.",
+          "sourceIds": [
+            "S45"
+          ]
+        }
+      ],
+      "deathResearch": {
+        "status": "not-found",
+        "note": "Named in her father’s 16 March 1900 will. Her death date and place have yet to be established.",
+        "sourceIds": [
+          "S45"
+        ]
+      },
+      "living": false,
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I24"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "P-JOAN-AHEARN1839",
+      "name": "Joan Ahearn",
+      "givenName": "Joan",
+      "surname": "Ahearn",
+      "aliases": [
+        "Joan Ahern"
+      ],
+      "sex": "F",
+      "branch": "paternal",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I31",
+      "motherId": "I32",
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "sourceIds": [
+        "S37"
+      ],
+      "summary": "Baptized in the Ballymacoda–Ladysbridge Catholic parish on 13 March 1839.",
+      "notes": [
+        "The baptism names Jn Ahern and Joan Walsh as her parents. Their family is identified with John Ahearn and Joanna Welsh through the controlled Irish and American family evidence.",
+        "The baptism date is not a documented birthday. Her later adult identity and exact death date are not established; she is not merged with a later Nora or Groton Joan."
+      ],
+      "events": [
+        {
+          "type": "Baptism",
+          "date": "13 March 1839",
+          "place": "Ballymacoda–Ladysbridge Catholic parish, County Cork, Ireland",
+          "sourceIds": [
+            "S37"
+          ]
+        }
+      ],
+      "parents": [
+        "I31",
+        "I32"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "P-MICHAEL-AHEARN1843",
+      "name": "Michael Ahearn",
+      "givenName": "Michael",
+      "surname": "Ahearn",
+      "aliases": [
+        "Michl Ahern",
+        "Michael Ahern"
+      ],
+      "sex": "M",
+      "branch": "paternal",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I31",
+      "motherId": "I32",
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "sourceIds": [
+        "S37",
+        "DELTA-AO-S-AHEARN1860"
+      ],
+      "summary": "Baptized in East Cork in 1843; recorded with the Ahearn family in Branford in 1860.",
+      "notes": [
+        "The parish register records his baptism on 8 February 1843 to John Ahern and Joana Walsh. This is not an independently documented birthday.",
+        "The 1860 household records Michael aged 16, Ireland-born, drilling in stone. The Irish baptism would require age at least 17 at that census, so the one-year discrepancy remains explicit.",
+        "A proposed identification with the later New Haven officer or Groton family remains unresolved. No adult spouse, grave or death date from those candidates is attached."
+      ],
+      "events": [
+        {
+          "type": "Baptism",
+          "date": "8 February 1843",
+          "place": "Ballymacoda–Ladysbridge Catholic parish, County Cork, Ireland",
+          "sourceIds": [
+            "S37"
+          ]
+        },
+        {
+          "type": "Census",
+          "date": "4 July 1860",
+          "place": "Branford, New Haven, Connecticut, USA",
+          "description": "Recorded aged 16, born Ireland, drilling in stone, in dwelling 693/family 775 with the controlled Ahearn family.",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
+        }
+      ],
+      "parents": [
+        "I31",
+        "I32"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "P-JOHN-AHEARN1859",
+      "name": "John Ahearn",
+      "givenName": "John",
+      "surname": "Ahearn",
+      "sex": "M",
+      "branch": "paternal",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I29",
+      "motherId": "I30",
+      "birth": {
+        "date": "About 1859 (census estimate)",
+        "place": "Maine, USA",
+        "year": 1859
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "sourceIds": [
+        "DELTA-AO-S-AHEARN1860"
+      ],
+      "summary": "Recorded aged one and born in Maine with James and Bridget Ahearn in 1860.",
+      "notes": [
+        "The census records John aged one and born Maine, immediately after James and Bridget in their controlled household. It does not name a Maine town or provide an exact birthday.",
+        "There is no relationship column in this schedule. His place in the controlled couple’s household supports the child relationship cumulatively; no later same-name adult or exact death is selected."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1859 (census estimate)",
+          "place": "Maine, USA",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
+        },
+        {
+          "type": "Census",
+          "date": "4 July 1860",
+          "place": "Branford, New Haven, Connecticut, USA",
+          "description": "Recorded aged one, born Maine, in dwelling 693/family 775 with James and Bridget Ahearn.",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
+        }
+      ],
+      "parents": [
+        "I29",
+        "I30"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "P-OBRIEN-JOANNA-1828",
+      "name": "Joanna O’Brien",
+      "givenName": "Joanna",
+      "surname": "O’Brien",
+      "sex": "F",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I33",
+      "motherId": "I34",
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "aliases": [
+        "Joannam OBrien"
+      ],
+      "sourceIds": [
+        "DELTA-AO-S-JOANNA1828",
+        "S36",
+        "DELTA-AO-S-MARRIAGE1827"
+      ],
+      "notes": [
+        "Joanna is recorded as a daughter of Demetrius O’Brien and Mary Morony in the same parish family as Bridget O’Brien Ahearn.",
+        "The recorded 31 March 1828 is a baptism date, not an exact birthday. No later adult identity, death date or burial has been securely connected."
+      ],
+      "events": [
+        {
+          "type": "Baptism",
+          "date": "31 March 1828",
+          "place": "Bulgaden/Ballinvana Catholic parish, County Limerick, Ireland",
+          "sourceIds": [
+            "DELTA-AO-S-JOANNA1828"
+          ]
+        }
+      ],
+      "branch": "paternal",
+      "summary": "Bridget O’Brien Ahearn’s sister; baptized 31 March 1828 in Bulgaden/Ballinvana.",
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date or burial has been established for this daughter; no later namesake has been adopted.",
+        "sourceIds": [
+          "DELTA-AO-S-JOANNA1828"
+        ]
+      },
+      "parents": [
+        "I33",
+        "I34"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "P-OBRIEN-ELLEN-1836",
+      "name": "Ellen O’Brien",
+      "givenName": "Ellen",
+      "surname": "O’Brien",
+      "sex": "F",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I33",
+      "motherId": "I34",
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "aliases": [
+        "Ellenam OBrien"
+      ],
+      "sourceIds": [
+        "DELTA-AO-S-ELLEN1836",
+        "S36",
+        "DELTA-AO-S-MARRIAGE1827"
+      ],
+      "notes": [
+        "Ellen is recorded as a daughter of Demetrius O’Brien and Mary Morony in the same parish family as Bridget O’Brien Ahearn.",
+        "The recorded 24 February 1836 is a baptism date, not an exact birthday. No later adult identity, death date or burial has been securely connected."
+      ],
+      "events": [
+        {
+          "type": "Baptism",
+          "date": "24 February 1836",
+          "place": "Bulgaden/Ballinvana Catholic parish, County Limerick, Ireland",
+          "sourceIds": [
+            "DELTA-AO-S-ELLEN1836"
+          ]
+        }
+      ],
+      "branch": "paternal",
+      "summary": "Bridget O’Brien Ahearn’s sister; baptized 24 February 1836 in Bulgaden/Ballinvana.",
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date or burial has been established for this daughter; no later namesake has been adopted.",
+        "sourceIds": [
+          "DELTA-AO-S-ELLEN1836"
+        ]
+      },
+      "parents": [
+        "I33",
+        "I34"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "P-OBRIEN-MARY-1839",
+      "name": "Mary O’Brien",
+      "givenName": "Mary",
+      "surname": "O’Brien",
+      "sex": "F",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I33",
+      "motherId": "I34",
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "aliases": [
+        "Mariam OBrien"
+      ],
+      "sourceIds": [
+        "DELTA-AO-S-MARY1839",
+        "S36",
+        "DELTA-AO-S-MARRIAGE1827"
+      ],
+      "notes": [
+        "Mary is recorded as a daughter of Demetrius O’Brien and Mary Morony in the same parish family as Bridget O’Brien Ahearn.",
+        "The recorded 17 March 1839 is a baptism date, not an exact birthday. No later adult identity, death date or burial has been securely connected."
+      ],
+      "events": [
+        {
+          "type": "Baptism",
+          "date": "17 March 1839",
+          "place": "Bulgaden/Ballinvana Catholic parish, County Limerick, Ireland",
+          "sourceIds": [
+            "DELTA-AO-S-MARY1839"
+          ]
+        }
+      ],
+      "branch": "paternal",
+      "summary": "Bridget O’Brien Ahearn’s sister; baptized 17 March 1839 in Bulgaden/Ballinvana.",
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date or burial has been established for this daughter; no later namesake has been adopted.",
+        "sourceIds": [
+          "DELTA-AO-S-MARY1839"
+        ]
+      },
+      "parents": [
+        "I33",
+        "I34"
+      ],
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-DENNIS-FAY",
+      "name": "Dennis Fay",
+      "givenName": "Dennis",
+      "surname": "Fay",
+      "aliases": [
+        "Denis Fay"
+      ],
+      "sex": "M",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I38",
+      "motherId": "I39",
+      "spouses": [],
+      "children": [],
+      "branch": "paternal",
+      "birth": {
+        "date": "20 February 1864 (1917 declaration reported; later ages differ)",
+        "place": "County Monaghan, Ireland",
+        "year": 1864
+      },
+      "death": {
+        "date": "23 April 1920",
+        "place": "Providence, Rhode Island, USA",
+        "year": 1920
+      },
+      "sourceIds": [
+        "DELTA-FAY-S-DENNIS1917",
+        "DELTA-FAY-S-DENNIS1920",
+        "DELTA-FAY-S-BLACKBURN1920",
+        "DELTA-FAY-S-MARGARET1890BANK",
+        "DELTA-FAY-S-HOUSE1899",
+        "S33"
+      ],
+      "summary": "A County Monaghan-born fireman, recorded in Providence with the Blackburn family; brother of John Fay and Margaret Fay Blackburn.",
+      "notes": [
+        "Dennis, Margaret and the existing John Fay/Foy are accepted as siblings by cumulative original evidence: John/Ann parental reports, independent County Monaghan lifetime reports, the exact 174 Messer address in the separate 1890/1894 signed bank entries, repeated 1899 household association, and the Blackburn uncle/niece records. No single document explicitly calls all three siblings. Only John’s controlled originals supply Ann’s maiden surname Deaghan/Deighan; it is not silently inserted into the collateral transcriptions.",
+        "The selected birthday is Dennis’s signed 1917 lifetime report, not a located Irish birth registration. Death age 55 and January 1920 census age 54 differ from that birthday.",
+        "His 1917 declaration records last foreign residence Barrow-in-Furness. It does not establish that he belonged to a particular English census household or that Barrow was his birthplace. The Samaria and about 1 May 1890 Boston arrival are his retrospective report, not a matched manifest.",
+        "The declaration does not establish final naturalization. The 1920 original names burial destination St Ann’s; a cemetery database row dated 1912 is not assigned to him. No Irish grave is proved."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "20 February 1864 (1917 declaration reported; later ages differ)",
+          "place": "County Monaghan, Ireland",
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1917"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "21 April 1917",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1917"
+          ],
+          "description": "He gave Barrow-in-Furness, England, as his last foreign residence."
+        },
+        {
+          "type": "Occupation",
+          "date": "21 April 1917",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1917"
+          ],
+          "description": "Fireman."
+        },
+        {
+          "type": "Naturalization",
+          "date": "21 April 1917",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1917"
+          ],
+          "description": "Declaration of intention 20087; completed naturalization is not established."
+        },
+        {
+          "type": "Death",
+          "date": "23 April 1920",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1920"
+          ]
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "St Ann’s Cemetery",
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1920"
+          ],
+          "description": "Burial destination stated; exact date and grave unresolved."
+        }
+      ],
+      "parents": [
+        "I38",
+        "I39"
+      ],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-MARGARET-FAY-BLACKBURN",
+      "name": "Margaret Fay Blackburn",
+      "givenName": "Margaret",
+      "surname": "Fay",
+      "aliases": [
+        "Margaret Blackburn"
+      ],
+      "sex": "F",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "I38",
+      "motherId": "I39",
+      "spouses": [
+        "DELTA-P-JOHN-BLACKBURN"
+      ],
+      "children": [
+        "DELTA-P-MARY-ANN-BLACKBURN",
+        "DELTA-P-HARRIETTE-GRACE-BLACKBURN"
+      ],
+      "branch": "paternal",
+      "birth": {
+        "date": "1 May 1855 (1905 census reported; other ages differ)",
+        "place": "County Monaghan, Ireland",
+        "year": 1855
+      },
+      "death": {
+        "date": "6 June 1912",
+        "place": "Providence, Rhode Island, USA",
+        "year": 1912
+      },
+      "sourceIds": [
+        "DELTA-FAY-S-MARGARET1890BANK",
+        "DELTA-FAY-S-MARGARET1905",
+        "DELTA-FAY-S-MARGARET1874",
+        "DELTA-FAY-S-MARGARET1912",
+        "DELTA-FAY-S-HOUSE1899",
+        "DELTA-FAY-S-DIRECTORY1888",
+        "DELTA-FAY-S-BLACKBURN1920",
+        "S33"
+      ],
+      "summary": "Born in County Monaghan, Margaret married John Blackburn in Rhode Island in 1874 and was part of the same Providence family network as John and Dennis Fay.",
+      "notes": [
+        "Dennis, Margaret and the existing John Fay/Foy are accepted as siblings by cumulative original evidence: John/Ann parental reports, independent County Monaghan lifetime reports, the exact 174 Messer address in the separate 1890/1894 signed bank entries, repeated 1899 household association, and the Blackburn uncle/niece records. No single document explicitly calls all three siblings. Only John’s controlled originals supply Ann’s maiden surname Deaghan/Deighan; it is not silently inserted into the collateral transcriptions.",
+        "The 1905 original reports 1 May 1855. Her 1874 marriage age 21 and 1912 death age 59 suggest about 1853; the signed 1890 bank age 39 suggests 1850–1851; the 1912 obituary says about 65. The exact birthday remains unresolved; the selected complete date retains its reported grade.",
+        "Her signed bank entry establishes County Monaghan, not Monaghan town or a particular parish. The original 1874 marriage gives Ireland only.",
+        "Her 1874 Woonsocket marriage establishes presence in Rhode Island before the later census’s reported immigration year 1875. A first-arrival date, vessel, shared voyage, Irish home and Irish grave remain unproved.",
+        "The originals name seven children living in 1905. Mary Ann and Harriette are the two daughters identified here through explicit parent and sibling records. The 1912 register states St Ann’s; the exact American plot remains a qualified database lead."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 May 1855 (1905 census reported; other ages differ)",
+          "place": "County Monaghan, Ireland",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1905",
+            "DELTA-FAY-S-MARGARET1890BANK"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "23 November 1874",
+          "place": "Woonsocket, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1874"
+          ],
+          "description": "Married John Blackburn; both reported first marriages."
+        },
+        {
+          "type": "Residence",
+          "date": "8 April 1890",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1890BANK"
+          ],
+          "description": "Signed bank entry reports widow of John, née Fay."
+        },
+        {
+          "type": "Death",
+          "date": "6 June 1912",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1912"
+          ]
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "St Ann’s Cemetery",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1912"
+          ],
+          "description": "Burial destination stated; no interment date or final plot identity established."
+        }
+      ],
+      "parents": [
+        "I38",
+        "I39"
+      ],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-JOHN-BLACKBURN",
+      "name": "John Blackburn",
+      "givenName": "John",
+      "surname": "Blackburn",
+      "sex": "M",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "DELTA-P-MARGARET-FAY-BLACKBURN"
+      ],
+      "children": [
+        "DELTA-P-MARY-ANN-BLACKBURN",
+        "DELTA-P-HARRIETTE-GRACE-BLACKBURN"
+      ],
+      "branch": "paternal",
+      "birth": {
+        "date": "About 1844 (marriage age; later ages differ)",
+        "place": "England",
+        "year": 1844
+      },
+      "death": {
+        "date": "22 July 1887",
+        "place": "Providence, Rhode Island, USA",
+        "year": 1887
+      },
+      "sourceIds": [
+        "DELTA-FAY-S-MARGARET1874",
+        "DELTA-FAY-S-JOHNBLACKBURN1887",
+        "DELTA-FAY-S-DIRECTORY1888",
+        "DELTA-FAY-S-MARY1877",
+        "DELTA-FAY-S-MARY1938"
+      ],
+      "summary": "An England-born wool sorter who married Margaret Fay in Woonsocket in 1874.",
+      "notes": [
+        "The 1874 original marriage names parents William and Jane Blackburn, England birthplace, wool-sorting work and age 30. His own birthday and an English birthplace below country level remain unknown. No unreviewed earlier Blackburn profiles are added.",
+        "The 1887 death names William and Jane and the same occupation; the following directory ties the exact death date and address to widow Margaret. Death age 44 differs slightly from the 1874/1880 age progression.",
+        "William and Jane are his named parents, not additional direct ancestors of John Fay’s descendants through this marriage."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1844 (marriage age; later ages differ)",
+          "place": "England",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1874",
+            "DELTA-FAY-S-JOHNBLACKBURN1887"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "23 November 1874",
+          "place": "Woonsocket, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1874"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "23 November 1874",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1874"
+          ],
+          "description": "Wool sorter."
+        },
+        {
+          "type": "Death",
+          "date": "22 July 1887",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-JOHNBLACKBURN1887",
+            "DELTA-FAY-S-DIRECTORY1888"
+          ]
+        }
+      ],
+      "parents": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-MARY-ANN-BLACKBURN",
+      "name": "Mary Ann Blackburn",
+      "givenName": "Mary Ann",
+      "surname": "Blackburn",
+      "aliases": [
+        "Mary Blackburn",
+        "Mary A. Blackburn"
+      ],
+      "sex": "F",
+      "living": false,
+      "lifeStatus": "deceased",
+      "fatherId": "DELTA-P-JOHN-BLACKBURN",
+      "motherId": "DELTA-P-MARGARET-FAY-BLACKBURN",
+      "spouses": [],
+      "children": [],
+      "branch": "paternal",
+      "birth": {
+        "date": "11 August 1877",
+        "place": "Providence, Rhode Island, USA",
+        "year": 1877
+      },
+      "death": {
+        "date": "21 January 1938",
+        "place": "Providence, Rhode Island, USA",
+        "year": 1938
+      },
+      "sourceIds": [
+        "DELTA-FAY-S-MARY1877",
+        "DELTA-FAY-S-MARY1938",
+        "DELTA-FAY-S-BLACKBURN1920",
+        "DELTA-FAY-S-CONROY1930"
+      ],
+      "summary": "A Providence millinery proprietor whose records identify Margaret Fay as her mother and Dennis Fay as her uncle.",
+      "notes": [
+        "The contemporary birth return and her 1938 certificate agree on 11 August 1877 and the John/Margaret parent pair; the later certificate explicitly names mother Margaret Fay.",
+        "The 1920 census calls Dennis her uncle. The 1930 census calls Mary sister-in-law to John F. Conroy; her 1938 informant is explicitly her sister Mrs John Conroy. These relationship-bearing records identify the Blackburn family.",
+        "Census ages are younger than her matched original birthday. The 1938 sister’s surname was initially read Cooney, then corrected to Conroy using the original and the controlled marriage/household records.",
+        "St Ann’s, Cranston, is her stated burial destination. The cemetery database date 22 January 1936 conflicts with the original 21 January 1938 death and is not used to establish a final plot."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "11 August 1877",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARY1877"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1938",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARY1938"
+          ],
+          "description": "Proprietor of a millinery shop; certificate says last worked in 1934."
+        },
+        {
+          "type": "Death",
+          "date": "21 January 1938",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARY1938"
+          ]
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "St Ann’s Cemetery, Cranston, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-MARY1938"
+          ],
+          "description": "Burial destination stated; no interment day or exact grave is established."
+        }
+      ],
+      "parents": [
+        "DELTA-P-JOHN-BLACKBURN",
+        "DELTA-P-MARGARET-FAY-BLACKBURN"
+      ],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-HARRIETTE-GRACE-BLACKBURN",
+      "name": "Harriette Grace Blackburn",
+      "givenName": "Harriette Grace",
+      "surname": "Blackburn",
+      "aliases": [
+        "Harriet G. Conroy",
+        "Harriet Blackburn Conroy"
+      ],
+      "sex": "F",
+      "living": false,
+      "lifeStatus": "unknown",
+      "fatherId": "DELTA-P-JOHN-BLACKBURN",
+      "motherId": "DELTA-P-MARGARET-FAY-BLACKBURN",
+      "spouses": [
+        "DELTA-P-JOHN-FRANCIS-CONROY"
+      ],
+      "children": [],
+      "branch": "paternal",
+      "birth": {
+        "date": "About 1882 (marriage age estimate; records differ)",
+        "place": "Providence, Rhode Island, USA",
+        "year": 1882
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "sourceIds": [
+        "DELTA-FAY-S-CONROY1914",
+        "DELTA-FAY-S-CONROY1930",
+        "DELTA-FAY-S-MARY1938"
+      ],
+      "summary": "Mary Ann Blackburn’s sister, identified by her original Conroy marriage, the 1930 household and Mary’s sister-informant record.",
+      "notes": [
+        "The original 1914 return names Harriette Grace Blackburn, age 32, born Providence, parents John and Margaret. The original 1930 census identifies Mary Blackburn as her husband’s sister-in-law; Mary’s 1938 certificate names Mrs John Conroy as sister at their matching address.",
+        "The approximate birth comes from her marriage age. The 1930 age 47 varies slightly; a separate 27 March 1879 printed birth/memorial claim remains unjoined to an underlying original. No precise birthday is selected from it.",
+        "She is a historical adult recorded in 1914–1938. Her own death record is not established in this packet; no present-day living claim or invented death date is made.",
+        "The 1914 secondary index pairs her groom with the preceding bride Mary McNiff in error. This profile follows final original row 17, not that pairing."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1882 (marriage age estimate; records differ)",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-CONROY1914",
+            "DELTA-FAY-S-CONROY1930"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "30 June 1914",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-CONROY1914"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1930",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-CONROY1930"
+          ]
+        }
+      ],
+      "parents": [
+        "DELTA-P-JOHN-BLACKBURN",
+        "DELTA-P-MARGARET-FAY-BLACKBURN"
+      ],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "DELTA-P-JOHN-FRANCIS-CONROY",
+      "name": "John Francis Conroy",
+      "givenName": "John Francis",
+      "surname": "Conroy",
+      "aliases": [
+        "John F. Conroy"
+      ],
+      "sex": "M",
+      "living": false,
+      "lifeStatus": "unknown",
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [
+        "DELTA-P-HARRIETTE-GRACE-BLACKBURN"
+      ],
+      "children": [],
+      "branch": "paternal",
+      "birth": {
+        "date": "About 1884 (marriage age estimate)",
+        "place": "Ireland",
+        "year": 1884
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "sourceIds": [
+        "DELTA-FAY-S-CONROY1914",
+        "DELTA-FAY-S-CONROY1930"
+      ],
+      "summary": "An electrician who married Harriette Grace Blackburn in Providence in 1914.",
+      "notes": [
+        "The original marriage gives age 30, electrician, born Roscommon Ireland, parents Thomas and Mary. It does not distinguish Roscommon town from county; the place field stays at Ireland while the literal wording is preserved. No further parent profiles are added.",
+        "The 1930 census records wife Harriet G. and sister-in-law Mary A. Blackburn. A separate 1897 John Fay witness with a Cooney/Coony reading is not identified with this man.",
+        "He is a historical adult recorded in 1914 and 1930. The retained cemetery and memorial candidates differ between 4 and 5 March 1947 and were not joined to an original death. His exact death remains unresolved; no present-day living claim is made."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1884 (marriage age estimate)",
+          "place": "Ireland",
+          "sourceIds": [
+            "DELTA-FAY-S-CONROY1914"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "30 June 1914",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-CONROY1914"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "30 June 1914",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-CONROY1914"
+          ],
+          "description": "Electrician."
+        },
+        {
+          "type": "Residence",
+          "date": "1930",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "DELTA-FAY-S-CONROY1930"
+          ]
+        }
+      ],
+      "parents": [],
+      "generation": null,
+      "researchOnly": false
     }
   ],
   "sources": [
@@ -18039,28 +20058,78 @@
       "title": "Mrs. Angus McPherson senior: Peterborough death notice",
       "url": "https://archive.org/download/peterboroughexaminer/Peterborough%20Examiner%201903%2004%2003-1903%2006%2017.pdf#page=413",
       "type": "Obituary",
-      "detail": "Daily Examiner, 4 June1903, front page, retained PDF page413"
+      "detail": "Daily Examiner, 4 June1903, front page, retained PDF page413",
+      "reading": {
+        "summary": "The Peterborough Daily Examiner reported that Mrs. Angus McPherson died on 3 June 1903 at age 50 and left six children.",
+        "details": [
+          "The paper lists Angus junior, James J., F. R. J., W. J., Katie and May. The 1901 household gives the corresponding names Angus, James, Francis, Catharine, Mary A. and William.",
+          "The newspaper identifies her by her married name. Her 1871 church marriage to Angus supplies the name Mary Young."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-young-mary-obituary.png",
+            "title": "Mary Young McPherson’s death notice",
+            "page": "Daily Examiner, 4 June 1903, front page"
+          }
+        ]
+      }
     },
     {
       "id": "S23",
       "title": "Mathew Young: Peterborough death notice",
       "url": "https://archive.org/download/morningtimes1900060619001030/Morning%20Times%201900%2003%2001-1900%2006%2005.pdf#page=290",
       "type": "Obituary",
-      "detail": "Morning Times, 24 April1900, retained PDF page290"
+      "detail": "Morning Times, 24 April1900, retained PDF page290",
+      "reading": {
+        "summary": "The Morning Times links Matthew’s 1825 arrival with Peter Robinson to the man who later lived at Young’s Point. It identifies Patrick as his surviving brother and Mrs. Angus McPherson as one of his daughters.",
+        "details": [
+          "The 24 April issue reports his death the previous Saturday evening. This gives 21 April 1900, the date also recorded in the civil entries.",
+          "The obituary describes his work in the hotel and lumber businesses, farming, and as lockmaster at Lovesick. His brother’s age is given as 98, which conflicts with Patrick’s age of 14 in the 1825 passenger return."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-young-matthew-obituary.png",
+            "title": "Matthew Young’s death notice",
+            "page": "Morning Times, 24 April 1900, PDF page 290"
+          }
+        ]
+      }
     },
     {
       "id": "S24",
-      "title": "Young family17: John Barry emigrant return",
+      "title": "The Young household in the 1825 John Barry passenger return",
       "url": "https://www.ancestry.com/imageviewer/collections/3709/images/41411_307305-00605",
       "type": "Family research",
-      "detail": "The National Archives, Colonial Office CO384/13. Right leaf printed221, manuscript445. Parent observed viewer position256/523."
+      "detail": "The National Archives, Colonial Office CO 384/13. Return headed Cove of Cork, 21 May 1825. Household 17 crosses two leaves, ending on printed page 221 (folio 445).",
+      "reading": {
+        "summary": "Farmer Francis Young, 44, heads a group of ten from Newport, County Tipperary. The return places the family on the John Barry for the Peter Robinson settlement, with Matthew listed at eight.",
+        "details": [
+          "The first leaf lists Francis, 44, William, 24, Eliza, 22, John, 20, Samuel, 18, and Honora, 16. The continuation lists Patrick, 14, Francis, 12, Robert, 10, and Matthew, 8.",
+          "The ship heading is on a separate leaf. The date belongs to the embarkation return. Newport appears under former residence, and ages are the figures reported in 1825."
+        ],
+        "images": []
+      }
     },
     {
       "id": "S25",
       "title": "Angus and Mary: Peterborough 1901 household",
       "url": "https://data2.collectionscanada.gc.ca/1901/z/z002/jpg/z000096595.jpg",
       "type": "Census",
-      "detail": "Peterborough family60, p7; distinct from Thorah family95 p10"
+      "detail": "Library and Archives Canada, 1901 Census of Canada, Peterborough, Ontario, page 7, household 60, lines 25–32.",
+      "reading": {
+        "summary": "Angus McPherson, Mary and their six children share one Peterborough household. The relationships and birth information appear on the same page.",
+        "details": [
+          "The census records Mary as the Ontario-born wife and gives 1 July 1852. The children are Angus, James, Francis, Catharine, Mary A. and William, all born in Ontario.",
+          "This is the household in Peterborough. The listed birthdays are census reports."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-young-macpherson-census.png",
+            "title": "Angus and Mary McPherson and their six children",
+            "page": "1901 Census of Canada, Peterborough, page 7, lines 25–32"
+          }
+        ]
+      }
     },
     {
       "id": "S26",
@@ -18071,10 +20140,26 @@
     },
     {
       "id": "S27",
-      "title": "Ahearn family records",
-      "url": "",
-      "type": "Family research",
-      "detail": "A documented family connection reviewed against the cited records."
+      "title": "James Ahern and Bridget O’Brien: original Providence marriage, 1857",
+      "url": "https://sosri.access.preservica.com/download/file/IO_bc976b94-a931-4a3d-a4b7-5b1d73512ce2",
+      "type": "Original marriage register",
+      "detail": "Providence marriage return, 20 August 1857, printed pages 666–667. Retained original-register row independently reread; the saved wide crop contains the couple, ages, residences, birthplaces and parents. The year follows the retained register identification.",
+      "reading": {
+        "summary": "James Ahern and Bridget O’Brien married on 20 August 1857. Both lived in Providence and were recorded as born in Ireland; their parents are John and Joanna, and Darby and Mary.",
+        "details": [
+          "James is recorded aged 26 and a laborer. Bridget is aged 25. These are reported ages and do not establish exact birthdays.",
+          "The original names James’s parents as John and Joanna and Bridget’s as Darby and Mary. The mothers’ maiden surnames are supplied by other cited records, not by this row.",
+          "This civil return is not the unread sacramental marriage entry and does not establish a specific Irish home or birthplace.",
+          "James’s selected November 1834 birth report and Bridget’s selected About 1834 tree report remain visible as owner-tree reports; the original marriage ages differ."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-ao-james-bridget1857-row.jpg",
+            "title": "James and Bridget’s original Providence marriage row",
+            "page": "20 August 1857; printed pages 666–667; retained wide crop"
+          }
+        ]
+      }
     },
     {
       "id": "S28",
@@ -18206,17 +20291,62 @@
     },
     {
       "id": "S36",
-      "title": "Bridget O’Brien: Bulgaden parish records",
-      "url": "",
+      "title": "Bridget O’Brien: original Bulgaden/Ballinvana baptism, 1830",
+      "url": "https://www.ancestry.com/imageviewer/collections/61039/images/02428_01_0085",
       "type": "Church record",
-      "detail": "A church register or parish record used in the family research."
+      "detail": "NLI film 02428/01, Ancestry image 02428_01_0085, right leaf, September 1830, entry 2054, day 13; NLI parish 0864, digital volume vtls000634924. Retained complete original and unchanged native detail independently visually re-read on 22 December 2026.",
+      "reading": {
+        "summary": "Bridget was baptized on 13 September 1830, daughter of Demetrius O’Brien and Mary Morony, in the Bulgaden/Ballinvana parish register.",
+        "details": [
+          "The heading reads September 1830. Entry 2054, day 13, names Brigidam, legitimate daughter of Demetrii OBrien and Mariae Morony; sponsors Gulielmus Clanchy and Honora Morony.",
+          "The date is her baptism. The entry supplies neither an explicit birthday nor a townland, house or physical chapel.",
+          "The identification with Bridget Ahearn is cumulative: her American first marriage names Darby and Mary; her lifetime bank entry gives County Limerick and Jeremiah O’Brien/Mary Moroney; her death identifies wife of James and parents Jeremiah/Mary. The same parish parent pair married in 1827 and appears in the other daughters’ baptisms.",
+          "Demetrius, Darby and Jeremiah are retained as contextual name variants; Maria/Mary and Morony/Moroney are also retained. The variants alone would not establish identity.",
+          "The American ages and the owner-tree About 1834 birth report conflict with the earlier 1830 baptism. The tree report remains visible as a differing report; the baptism is not converted to an exact birthday.",
+          "The established connection is to the parish community. The entry does not identify a present church building, an exact ancestral home or a family grave."
+        ],
+        "images": []
+      }
     },
     {
       "id": "S37",
-      "title": "John and Johanna Ahearn: Irish parish records",
+      "title": "John Ahern and Joanna Walsh: Ballymacoda–Ladysbridge family baptisms",
       "url": "https://registers.nli.ie/registers/vtls000632385",
       "type": "Church record",
-      "detail": "A church register or parish record used in the family research."
+      "detail": "Ballymacoda and Ladysbridge Catholic baptism register, Diocese of Cloyne, National Library of Ireland microfilm 04991/05. Joan: 13 March 1839, vtls000632385_016; Michael: 8 February 1843, vtls000632385_030. Retained complete openings and unchanged row details independently reread.",
+      "reading": {
+        "summary": "The combined parish register records Joan baptized on 13 March 1839 to Jn Ahern and Joan Walsh, and Michael on 8 February 1843 to John Ahern and Joana Walsh. Cumulative Irish and American family evidence identifies this as James Ahearn’s parental family.",
+        "details": [
+          "Joan’s row is under March 1839 on the right-hand page: 13, Joan, Jn Ahern and Joan Walsh. The register records a baptism, not an exact birth date.",
+          "Michael’s row is near the top of the left page headed February Continues 1843: 8th, Michl, John Ahern and Joana Walsh. The rightmost J.B. is not a named chapel.",
+          "James’s own 1857 marriage and 1892 bank entry name John and Joanna/Johanna as his parents; the bank supplies the maternal Welsh spelling and County Cork origin. The Irish originals use Walsh, and both spellings are retained.",
+          "The controlled 1860 Branford household places older John and Johana with James’s family and a teenage Michael. The full parent pair, maternal surname, Cork origin and compatible family group support the Irish parental-family identification cumulatively.",
+          "The census gives Michael age 16 in July 1860; his February 1843 baptism requires at least 17. This discrepancy is not hidden or treated as an exact age match.",
+          "This establishes the parental family’s association with the combined Catholic parish at the baptism events. It does not identify James’s own baptism, an exact townland or home, a particular chapel, or any Irish grave. Joan’s adult life and the proposed later American identity of Michael remain unresolved."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-ao-joan1839-full.jpg",
+            "title": "Complete parish opening containing Joan’s baptism",
+            "page": "NLI 04991/05, vtls000632385_016; March 1839, right page, day 13"
+          },
+          {
+            "src": "assets/delta-ao-joan1839-detail.png",
+            "title": "Joan’s named parents in the baptism entry",
+            "page": "13 March 1839; unchanged retained row detail"
+          },
+          {
+            "src": "assets/delta-ao-michael1843-full.jpg",
+            "title": "Complete parish opening containing Michael’s baptism",
+            "page": "NLI 04991/05, vtls000632385_030; February 1843, left page, day 8"
+          },
+          {
+            "src": "assets/delta-ao-michael1843-detail.png",
+            "title": "Michael’s named parents in the baptism entry",
+            "page": "8 February 1843; unchanged retained row detail"
+          }
+        ]
+      }
     },
     {
       "id": "S38",
@@ -18305,21 +20435,45 @@
       "title": "Patrick and Mathew Young: 1840 petition",
       "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3HH-29L3-G",
       "type": "Family research",
-      "detail": "RG1 L3 vol551 Y22/3; DGS8631466 images737–742, six pages;736 cover and743–745 boundary material are separate."
+      "detail": "Upper Canada Land Petitions, RG 1 L 3, vol. 551, Young Y22/3. FamilySearch DGS 8631466, images 737–742. Petition with May 1834 receipts and a 12 May 1840 office docket.",
+      "reading": {
+        "summary": "Patrick and Matthew Young of Smith Township petitioned over land their father Francis had acquired. The petition describes Francis as deceased.",
+        "details": [
+          "The attached receipt is dated 8 May 1834 and the bond 15 May 1834. The 12 May 1840 docket bounds Francis’s death. His place of death and burial are still unknown.",
+          "The petition concerns land on the south part of the east half of lot 33, concession 12, Smith Township. It asks for permission to purchase and records no completed Crown patent."
+        ],
+        "images": []
+      }
     },
     {
       "id": "S44",
       "title": "Mathew Young: 1900 death registrations",
       "url": "https://www.ancestry.com/imageviewer/collections/8946/images/ONMS935_98-0613?pId=1623242",
       "type": "Death or burial record",
-      "detail": "Ancestry8946::1623242 and1623247; imageONMS935_98-0613; first022535, second unnumbered after022539."
+      "detail": "Ancestry8946::1623242 and1623247; imageONMS935_98-0613; first022535, second unnumbered after022539.",
+      "reading": {
+        "summary": "Two Smith Township entries record Matthew Young’s death on 21 April 1900. Both give age 82 and an Irish birthplace.",
+        "details": [
+          "The entries differ in occupation and cause of death. The passenger list places his family’s former residence in Newport, County Tipperary. The town where he was born remains unknown."
+        ],
+        "images": []
+      }
     },
     {
       "id": "S45",
-      "title": "Matthew Young: will and probate, 1900",
-      "url": "",
+      "title": "Matthew Young’s will and probate, 1900",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C39L-8V66",
       "type": "Probate record",
-      "detail": "Peterborough RegisterIX pp534–536; DGS8483259 images305–306."
+      "detail": "Peterborough Surrogate Court, estate 1732, Register IX, pages 534–536, FamilySearch DGS 008483259, images 305–306.",
+      "reading": {
+        "summary": "Matthew Young’s will of 16 March 1900 gives the names of eight children and records property in Smith Township.",
+        "details": [
+          "It names sons Francis, William James and Matthew, and daughters Nora Wilson, Betsey (Sister Mary Frances Regis), Maggie (a sister in religion), Mary McPhearson and Ella Carrol. Mary received a strip of land in lot 37, concession 12.",
+          "The grant gives death on or about 25 April 1900, four days after the date in the civil entries and newspaper. The earlier civil date is shown on Matthew’s profile.",
+          "Nora is Wilson in the will. Newspaper death notices also mention a Mrs. Theison or Thiesen in Michigan. A separate record linking those names has yet to be found."
+        ],
+        "images": []
+      }
     },
     {
       "id": "S46",
@@ -25508,6 +27662,421 @@
           }
         ]
       }
+    },
+    {
+      "id": "DELTA-YOUNG-S-1828-PETITION",
+      "title": "William, John and Samuel Young’s petition to Peter Robinson, 1828",
+      "url": "https://trentvalleyarchives.com/wp-content/uploads/2018/12/V8.3-May-2003.pdf#page=21",
+      "type": "Published petition extract",
+      "detail": "Heritage Gazette of the Trent Valley, volume 8, no. 1, May 2003, PDF page 21. The article quotes the sons’ 1828 petition.",
+      "reading": {
+        "summary": "William, John and Samuel identified themselves as Francis Young’s sons, said they came from Ireland with him, and explained that they had worked with him since their arrival.",
+        "details": [
+          "The published extract and the original 1825 passenger return independently identify the three young men in Francis’s family. The petition manuscript has yet to be inspected."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-YOUNG-S-1851-INQUEST",
+      "title": "William, Matthew and Patrick Young in an 1851 inquest account",
+      "url": "https://trentvalleyarchives.com/wp-content/uploads/2019/08/HGTV-August-2018-v-23-n-2-a.pdf#page=9",
+      "type": "Archived local history",
+      "detail": "Heritage Gazette of the Trent Valley, vol. 23, no. 2, August 2018, PDF page 9. Inquest catalogued in Peterborough County Court fonds 71-007, MG 8-2 III, no. 2.",
+      "reading": {
+        "summary": "The archival article names William, Matthew and Patrick Young as jurors for a 23 May 1851 inquest in Young’s Point and describes William’s dam.",
+        "details": [
+          "The three men and the locality match the documented immigrant family. The archive lists the court file. This description comes from the published account."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-YOUNG-S-COVE-PRINT",
+      "title": "The Cove and Harbour, County Cork, about 1872",
+      "url": "https://www.loc.gov/pictures/item/2012647525/",
+      "type": "Historical print",
+      "detail": "Library of Congress, Popular Graphic Arts, digital ID pga.03179. Drawn by J. Brenann and printed by J. Rau. No known restrictions on publication.",
+      "reading": {
+        "summary": "This later lithograph shows the hillside and waterfront at Cobh, the port named in the Young family’s 1825 embarkation record.",
+        "details": [
+          "The print was published decades after the Young family’s voyage and shows the port in a later era."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-young-cove-harbour.jpg",
+            "title": "The Cove and Harbour, County Cork",
+            "page": "Library of Congress, pga.03179, about 1872"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DELTA-AO-S-AHEARN1860",
+      "title": "The Ahearn family in Branford, Connecticut, 1860",
+      "url": "https://archive.org/details/populationschedu085unit/page/n140/mode/1up",
+      "type": "Original census",
+      "detail": "1860 United States population schedule, Branford, New Haven County, Connecticut; enumerated 4 July 1860, dwelling 693, family 775, rows 30–36. Internet Archive item populationschedu085unit, leaf n140. Complete retained page and faithful household crop independently reread.",
+      "reading": {
+        "summary": "James and Bridget Ahearn appear with one-year-old John, born Maine, followed by the older John and Johana Ahearn and teenage Michael. The adults and Michael are recorded as Ireland-born.",
+        "details": [
+          "Rows 30–35: James Ahearn, 23, stonecutter; Bridget, 26; John, 1, born Maine; John Ahearn, 54, drilling in stone; Johana, 50; and Michael, 16, drilling in stone. The next row is Patrick Downey, 26, also drilling in stone; he is not added as a relative.",
+          "The schedule has no relationship column. The shared household, matching older parental names, trade and the controlled couple’s independent marriage and bank declarations establish the family grouping cumulatively.",
+          "John’s age 54 suggests birth about 1805–1806 and Johana’s age 50 about 1809–1810. Approximate 1806 and 1810 are census-based estimates, not exact birthdays.",
+          "James’s age 23 differs from the age 26 in his 1857 marriage and his selected owner-tree birth report of November 1834. Those observations remain separate.",
+          "Michael’s 1843 Irish baptism would make him at least 17 by this census, whereas the schedule says 16. The one-year discrepancy is preserved. No later New Haven officer or Groton estate identity is selected from this household alone."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-ao-ahearn1860-full.jpg",
+            "title": "Complete 1860 Branford census page",
+            "page": "4 July 1860; dwelling 693, family 775; rows 30–36"
+          },
+          {
+            "src": "assets/delta-ao-ahearn1860-detail.jpg",
+            "title": "The two Ahearn generations and the Maine-born child",
+            "page": "Faithful retained crop of rows 30–36"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DELTA-AO-S-MARRIAGE1827",
+      "title": "Demetrius O’Brien and Maria Morony: parish marriage, 1827",
+      "url": "https://www.ancestry.com/imageviewer/collections/61039/images/02428_01_0119",
+      "type": "Original Catholic parish register",
+      "detail": "NLI film 02428/01, Ancestry image 02428_01_0119, right leaf, Februarius 1827, entry 365, day 22. Faithful original and native crop retained in the Delta research workspace and independently visually re-read on 22 December 2026. This is a reused historical original, not a new acquisition.",
+      "reading": {
+        "summary": "Demetrius O’Brien and Maria Morony married in the Bulgaden/Ballinvana parish register on 22 February 1827.",
+        "details": [
+          "The full right-hand page is headed Februarius 1827. Entry 365 gives day 22 and the spouses Demetrius O Brien and Maria Morony.",
+          "The wording de nostris identifies the parish community. It does not name a townland, home, street or physical chapel.",
+          "Witnesses are best read as Thos. Luby and Edm. Burke; the abbreviation Edm. is less distinct. The final phrase reports other witnesses without identifying them.",
+          "The same distinctive parent pair appears in the parish baptisms of Joanna, Bridget, Ellen and Mary. The American Bridget’s parental-name reports and County Limerick origin provide the cumulative family identification; a name variant alone is not the proof.",
+          "No ages or parents of the spouses, exact birthdays, deaths or burials are supplied."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-AO-S-JOANNA1828",
+      "title": "Joanna O’Brien: parish baptism, 1828",
+      "url": "https://www.ancestry.com/imageviewer/collections/61039/images/02428_01_0071",
+      "type": "Original Catholic parish register",
+      "detail": "NLI film 02428/01, Ancestry image 02428_01_0071, bottom right leaf, Martius 1828, day 31; margin numeral uncertain (1920 or 1720). Faithful original and native crop retained in the Delta research workspace and independently visually re-read on 22 December 2026. This is a reused historical original, not a new acquisition.",
+      "reading": {
+        "summary": "Joanna was baptized on 31 March 1828, daughter of Demetrius O’Brien and Mary Morony.",
+        "details": [
+          "The bottom row on the right leaf records Joannam, daughter of Demetrii O Brien and Maria Morony. The full-page heading is Martius 1828 and the row day is 31.",
+          "The irregular margin numeral may read 1920 or 1720. Image 02428_01_0071, the date and bottom-right position are the controlling locator; no disputed numeral is used to establish identity.",
+          "James Clanchy is the best sponsor reading. The second sponsor is clipped and is not expanded into a person or relationship.",
+          "The exact parent pair and parish connect Joanna with Bridget’s controlled parish family. This is a baptism date, not an explicit birthday. No adult identity, specific residence, death or burial is established."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-AO-S-ELLEN1836",
+      "title": "Ellen O’Brien: parish baptism, 1836",
+      "url": "https://www.ancestry.com/imageviewer/collections/61039/images/02428_02_0016",
+      "type": "Original Catholic parish register",
+      "detail": "NLI film 02428/02, Ancestry image 02428_02_0016, right leaf, February 1836, entry 479, day 24. Faithful original and native crop retained in the Delta research workspace and independently visually re-read on 22 December 2026. This is a reused historical original, not a new acquisition.",
+      "reading": {
+        "summary": "Ellen was baptized on 24 February 1836, daughter of Demetrius O’Brien and Mary Morony.",
+        "details": [
+          "The right leaf is headed February 1836. Entry 479 gives day 24, Ellenam, father Dimitrii/Demetrii O Brien and mother Mariæ Morony. The father’s precise Latin ending is less certain than the family-name reading.",
+          "Sponsors are best read as Michl Sullivan and Ellen/Ellina OBrien. No relationship is stated for the sponsors.",
+          "The date is 24 February; a preliminary broad-page reading of 27 was corrected against the native detail. Neither 27 February nor a birthday is selected.",
+          "The exact parent pair and parish connect Ellen with Bridget’s controlled parish family. Later Ellen Carroll, Keane or Quigley identities remain unjoined; this entry supplies no exact home, adult identity, death or grave."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-AO-S-MARY1839",
+      "title": "Mary O’Brien: parish baptism, 1839",
+      "url": "https://www.ancestry.com/imageviewer/collections/61039/images/02428_02_0027",
+      "type": "Original Catholic parish register",
+      "detail": "NLI film 02428/02, Ancestry image 02428_02_0027, right leaf, Martius 1839, entry 1929, day 17; collection 61039 record 2742649. Faithful original and native crop retained in the Delta research workspace and independently visually re-read on 22 December 2026. This is a reused historical original, not a new acquisition.",
+      "reading": {
+        "summary": "Mary was baptized on 17 March 1839, daughter of Demetrius O’Brien and Mary Morony.",
+        "details": [
+          "The right leaf is headed Martius 1839. Entry 1929 gives day 17 and Mariam, legitimate daughter of Demetrii O Brien and Maria Morony.",
+          "Sponsors are Joannes OBrien and Honora Clanchy; the priest is J. Walsh. Sponsor names do not by themselves establish additional relatives.",
+          "The exact parent pair and parish connect Mary with Bridget’s controlled parish family. The date is a baptism, not an explicit birthday, and no residence is written.",
+          "The 1871 Mary O’Brien–Patrick Barrett marriage names the bride’s father Eugene O’Brien and is not adopted as this daughter’s later identity. Other Mary O’Brien or Mary Barrett death candidates remain unjoined."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-MARGARET1890BANK",
+      "title": "Margaret Fay Blackburn: signed 1890 bank entry",
+      "url": "https://www.ancestry.com/search/collections/62959/records/92384/",
+      "type": "Original signed bank register",
+      "detail": "Providence Institution for Savings, volume 15, image osbsb_15_1888-90_454, row 11, stamped 8 April 1890. Retained original acquired and independently read 11 December; visually reread 22 December 2026. Reused original, not a new acquisition.",
+      "reading": {
+        "summary": "Margaret Blackburn signed as the widow of John, née Fay, and reported County Monaghan and 174 Messer Street.",
+        "details": [
+          "The original row gives age 39, residence 174 Messer Street, birthplace Co Monaghan, and the remark Widow of John nee Fay. It does not name her parents.",
+          "John Fay/Foy’s separately controlled 1894 bank entry gives the same precise address and County Monaghan, with parents John and Ann Deaghan. The 1899 directory again associates John, Dennis and Margaret at a different address. Together with the Blackburn uncle/niece records and matching parental names, this supports the sibling relationship cumulatively.",
+          "The two bank entries are separate lifetime reports from the same institution, not wholly independent kinds of evidence. The relationship does not rest on matching county or ordinary parent forenames alone.",
+          "Age 39 in April 1890 suggests 1850–1851. The 1905 card reports 1 May 1855; the 1874 marriage and 1912 death ages suggest about 1853. These alternatives remain visible. No Irish village or parish appears."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-HOUSE1899",
+      "title": "John Fay, Dennis Fay and Margaret Blackburn in the 1899 house directory",
+      "url": "https://archive.org/details/providencehouse00unkngoog",
+      "type": "Contemporary city house directory",
+      "detail": "The Providence House Directory and Family Address Book (1899), printed page 782, Internet Archive image n743; 138 Union Avenue. Retained native page and faithful crop.",
+      "reading": {
+        "summary": "The house directory lists Margaret Blackburn, widow, with John Fay, wool sorter, and Dennis Fay, laborer, as boarders.",
+        "details": [
+          "The four entries at 138 Union Avenue are Margaret Blackburn, widow and householder; William J. Blackburn, clerk and boarder; Dennis Fay, laborer and boarder; and John Fay, wool sorter and boarder.",
+          "The directory supplies association and occupation, not an explicit sibling statement. Its repeated association is assessed with Margaret’s signed 1890 bank, John’s 1894 bank and the later Blackburn kinship records.",
+          "A shared address at different dates does not prove simultaneous residence. This page gives no Irish village, parents, age, wife or arrival information."
+        ],
+        "images": [
+          {
+            "src": "assets/delta-fay-house1899.jpg",
+            "title": "The complete 1899 directory page",
+            "page": "Printed 782; 138 Union Avenue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-DENNIS1917",
+      "title": "Dennis Fay: signed 1917 declaration of intention",
+      "url": "https://www.ancestry.com/imageviewer/collections/61208/images/007765231_00374",
+      "type": "Original naturalization declaration",
+      "detail": "United States District Court, District of Rhode Island, declaration of intention 20087, 21 April 1917, printed page 487; Ancestry 61208 record 208645, image 007765231_00374. Retained original, visually reread 22 December 2026.",
+      "reading": {
+        "summary": "Dennis reported birth on 20 February 1864 in County Monaghan and Barrow-in-Furness as his last foreign residence.",
+        "details": [
+          "The signed declaration identifies Dennis, 53, a fireman, unmarried, residing at 49 Linwood Avenue in Providence. It reports birth 20 February 1864, Co Monaghan, Ireland.",
+          "He reported emigrating from Liverpool on the Samaria, arriving at Boston on or about 1 May 1890, and last foreign residence Barrow in Furness, England. These are his retrospective statements, not a matched passenger manifest.",
+          "This document is a declaration of intention. It does not establish completed naturalization, name parents or siblings, or place the family in a particular earlier English census household.",
+          "The declared birthday would make him 56 at his April 1920 death; the death register says 55 and the January census says 54. Exact birth registration remains unlocated. County Monaghan is the birthplace precision; Barrow is an English residence clue."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-DENNIS1920",
+      "title": "Dennis Fay: original Providence death register, 1920",
+      "url": "https://www.ancestry.com/search/collections/62906/records/573218/",
+      "type": "Original municipal death register",
+      "detail": "Providence deaths, 1920, image i3813034-00256, target row 39 across both faces; outer left 213, ruled spread 42. Day 23, April by preceding-row continuity and 1920 header.",
+      "reading": {
+        "summary": "Dennis died on 23 April 1920 in Providence. The register names parents John and Ann, and informant M. Blackburn, niece.",
+        "details": [
+          "The row records Dennis Fay, single, 55, engineer, born Ireland, with death at 49 Linwood Avenue. Parents are literally John and Ann; no maternal maiden surname is written.",
+          "The informant is M Blackburn, Niece. St Ann’s is the cemetery stated; the row does not supply an interment date or exact grave.",
+          "The 1917 declaration and 1920 household match name, address, occupation and marital status. The cumulative sibling conclusion connects him with John Fay and Margaret Fay Blackburn; Ann Deighan’s maiden surname comes from John’s controlled family, not this literal row.",
+          "Do not use the conflicting St Ann database entry dated 7 June 1912 for this Dennis: he appears in later original records. Its date and exact grave identity remain unresolved."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-BLACKBURN1920",
+      "title": "The Blackburn household and Uncle Dennis in 1920",
+      "url": "https://www.ancestry.com/search/collections/6061/records/21859719/",
+      "type": "Original federal census",
+      "detail": "Providence, Rhode Island, ward 8, ED 272, sheet 14A, 16 January 1920, household at 49 Linwood Avenue, rows 6–9; image 4384812_00875.",
+      "reading": {
+        "summary": "Mary Blackburn’s household lists Dennis Fay as her uncle.",
+        "details": [
+          "Mary Blackburn, single head, appears with sister Helen, brother Charles H. and Dennis Fay, uncle. Dennis is an Irish-born fireman, aged 54.",
+          "Mary’s original birth and 1938 death connect her with parents John Blackburn and Margaret Fay. Dennis’s death names a Blackburn niece and the same John/Ann parent forenames as Margaret’s death. These are relationship-bearing records, not a surname-only inference.",
+          "Mary’s census age 40 is younger than her independently matched 11 August 1877 birth. Faint immigration/naturalization numerals are not used. Household reports may repeat the same family knowledge and are not counted as independent witnesses for every repetition."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-MARGARET1874",
+      "title": "Margaret Fay and John Blackburn: original 1874 marriage return",
+      "url": "https://www.ancestry.com/search/collections/62800/records/40931/",
+      "type": "Original civil marriage return",
+      "detail": "Woonsocket marriages registered for year ending 31 December 1874, printed 736–737, eighth marriage row; image marriages_1874_139. Retained full original independently read 11 December 2026.",
+      "reading": {
+        "summary": "John Blackburn and Margaret Fay married on 23 November 1874 in the Woonsocket return.",
+        "details": [
+          "The groom was 30, a wool sorter residing Providence, born England, parents William and Jane Blackburn. The bride was 21, residing Woonsocket, born Ireland, parents John and Anne. Both reported a first marriage.",
+          "The bride’s initial in the return is F/T-shaped. Margaret’s later signed bank explicitly says née Fay. The exact groom parent pair, wool-sorting work, nativities, later family and widow records control the couple despite the letter ambiguity.",
+          "Owen Kiernan, assistant Catholic priest, officiated. No church building, Irish parish, mother’s maiden surname or Irish village is given.",
+          "This establishes Margaret’s presence in Rhode Island by November 1874. The 1905 immigration year 1875 cannot be treated as a proved first-ever United States arrival. No shared voyage with John or Dennis is inferred."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-MARGARET1905",
+      "title": "Margaret Blackburn: both faces of her 1905 census card",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-61Y9-JQR",
+      "type": "Original state census card",
+      "detail": "Rhode Island census 1905, Schedule 2, Margaret Blackburn, images 1721–1722 of 2277; reverse https://www.familysearch.org/ark:/61903/3:1:S3HT-61Y9-ZL3. Retained two original faces.",
+      "reading": {
+        "summary": "The card reports Margaret’s birthday as 1 May 1855 and both her parents as Ireland-born.",
+        "details": [
+          "Margaret Blackburn is a 50-year-old widow at 49 Linwood in Providence. The card reports birth 1 May 1855, seven children born and seven living, immigration 1875, and Catholic religion.",
+          "The reverse literally records Ireland for both parents. A derivative Canada French parental index is contradicted by this original.",
+          "Her birthday is a census report, not a near-birth registration. Age 39 in the 1890 bank suggests 1850–1851; age 21 at her 1874 marriage and 59 at her 1912 death suggest about 1853; the obituary says about 65. The displayed census date is qualified and these alternatives are retained.",
+          "Seven children in the card is a count, not a list of names. No unnamed child profiles or Irish parish are inferred."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-MARGARET1912",
+      "title": "Margaret Fay Blackburn: original 1912 death register",
+      "url": "https://www.ancestry.com/search/collections/62906/records/515418/",
+      "type": "Original municipal death register",
+      "detail": "Providence deaths, 1912, image i3813028-00251, row 7, right upper margin 161. This is a line register, not an individual certificate.",
+      "reading": {
+        "summary": "Margaret Blackburn, widow of John, died on 6 June 1912 in Providence; her parents are recorded as John and Ann Fay.",
+        "details": [
+          "The original gives death 6 June 1912 at 583 Cranston Street, residence 49 Linwood Avenue, age 59, birthplace Ireland, widow of John, and parents John and Ann Fay. It names St Ann’s as burial destination but supplies no burial date.",
+          "There is no informant column in this whole spread. It does not call John Fay a brother or informant. The parent phrase supplies joint family surname, not Ann’s literal maiden surname.",
+          "The 7 June Evening Tribune notice, printed page 10, confirms death on the 6th, late husband John and the same residence; the 8 June obituary, printed page 2, supplies a conflicting age about 65. They were read in the retained research; the original register remains the selected death source.",
+          "The current cemetery database’s 7 June 1912 DOD differs. It is not silently reclassified as an interment date to erase the conflict. An Irish grave and a final United States plot are not established by these records."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-JOHNBLACKBURN1887",
+      "title": "John Blackburn: original Providence death register, 1887",
+      "url": "https://www.ancestry.com/imageviewer/collections/62906/images/i3813004-00177",
+      "type": "Original municipal death register",
+      "detail": "Providence death register 1887, image i3813004-00177, sixth row from bottom. The index’s 17:5 is a reference to a different copy, not an independently readable folio here.",
+      "reading": {
+        "summary": "John Blackburn, an England-born wool sorter, died on 22 July 1887 in Providence.",
+        "details": [
+          "The original records John Blackburn, 44, married, wool sorter, 130 Messer, born England, parents William and Jane. The record itself does not name a wife.",
+          "The 1888 directory explicitly lists John died July 22, 1887 and Margaret widow of John at 130 Messer. Together with the exact groom parent pair, occupation and country in the 1874 return, it identifies the husband of Margaret Fay.",
+          "The groom age 30 in 1874 and death age 44 in 1887 differ slightly; birth is only approximate. His parents William and Jane are named in the reading without importing an unreviewed English pedigree."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-DIRECTORY1888",
+      "title": "The Blackburn death and widow in the 1888 Providence directory",
+      "url": "https://t93c12bb2a2098924.starter1ua.preservica.com/uncategorized/IO_766c8cb5-20e8-4f53-9d87-30b91eb4589a/",
+      "type": "Contemporary city directory",
+      "detail": "The Providence Directory and Rhode Island Business Directory, No. XLVIII, year commencing 1 July 1888 (Sampson, Murdock & Co.), printed 65, PDF 48, right column. Retained original page.",
+      "reading": {
+        "summary": "The directory records John’s death on 22 July 1887 and Margaret as his widow at the matching address.",
+        "details": [
+          "The separate entries read John, died July 22, 1887 and Margaret, widow of John, h 130 Messer. This matches the death register’s date and residence.",
+          "The next year’s directory says 170 Messer, while the 1890 bank gives 174. Nearby street numbers are not treated as identical."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-MARY1877",
+      "title": "Mary Blackburn: original Providence birth return, 1877",
+      "url": "https://www.ancestry.com/search/collections/62824/records/117968/",
+      "type": "Original municipal birth return",
+      "detail": "Providence births for year ending 31 December 1877, handwritten 434–435, Mary Blackburn near bottom, 11 August row; image i3718702-00222.",
+      "reading": {
+        "summary": "Mary was born on 11 August 1877 in Providence to John and Margaret Blackburn.",
+        "details": [
+          "The birth is 11 August 1877, female, second child, 71 Messer Street. Parents John and Margaret reside Ward VIII; father is a wool sorter born England; mother is Ireland-born. Registration is January 1878 by ditto.",
+          "The address is Messer, not Walker, and the child number is 2. No maternal maiden surname is written. Mary’s 1938 certificate repeats this exact birthday and supplies Margaret Fay as her mother."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-MARY1938",
+      "title": "Mary Ann Blackburn: original 1938 death certificate",
+      "url": "https://www.ancestry.com/imageviewer/collections/62906/images/i3814301-00121",
+      "type": "Original death certificate",
+      "detail": "Rhode Island certificate, Providence city number 230, image i3814301-00121. Retained original visually reread 22 December 2026; corrected informant reading is Conroy, not Cooney.",
+      "reading": {
+        "summary": "Mary Ann Blackburn died on 21 January 1938; the certificate names parents John Blackburn and Margaret Fay and a sister as informant.",
+        "details": [
+          "Mary Ann was single, born Providence 11 August 1877, and died in Providence on 21 January 1938. Her exact birth date matches the contemporary 1877 return.",
+          "Father John Blackburn was England-born; mother Margaret Fay was Ireland-born. The informant is Mrs John Conroy, explicitly sister, at the same address. The earlier Cooney reading is superseded by the original’s letter forms and independently controlled Conroy household.",
+          "She was proprietor of a millinery shop, last worked 1934, and had worked in that occupation 25 years. Burial is St Ann’s, Cranston; no interment date or exact grave is supplied.",
+          "The cemetery database’s Mary A. Blackburn DOD 22 January 1936 conflicts with the controlled original. It is not used to overwrite the date or establish a final plot."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-CONROY1914",
+      "title": "Harriette Grace Blackburn and John Francis Conroy: original 1914 marriage",
+      "url": "https://www.ancestry.com/imageviewer/collections/62800/images/marriages_1914_348",
+      "type": "Original civil marriage return",
+      "detail": "Providence marriages 1914, printed 248–249, image 347 of 531, final entry 17. Ancestry 62800 record 200402 incorrectly pairs the groom with the preceding bride; the actual row is retained.",
+      "reading": {
+        "summary": "Harriette Grace Blackburn married John Francis Conroy on 30 June 1914.",
+        "details": [
+          "The actual final row names John Francis Conroy, 30, electrician, born Roscommon Ireland, parents Thomas and Mary; bride Harriette Grace Blackburn, 32, born Providence, parents John and Margaret. Both reside Providence and report a first marriage. J. F. Haney, Roman Catholic, officiated.",
+          "The preceding row belongs to John Abel Mellors and Mary McNiff. Its bride, age, birthplace and parents do not belong to Harriette. No facts are imported from that erroneous index pairing.",
+          "The wife’s original maiden name, the 1930 sister-in-law household and Mary’s 1938 sister-informant record identify her cumulatively. No exact birthday is established here. Her marriage and census ages suggest about 1882; the separate 27 March 1879 birth/memorial remains an unjoined date claim.",
+          "Roscommon is not distinguished as town or county in the groom’s wording, so his geographic field is kept at Ireland and the literal qualifier is preserved here. No church building or Fay Irish origin is inferred from the groom’s birthplace."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-CONROY1930",
+      "title": "The Conroys and Mary Blackburn in the 1930 census",
+      "url": "https://www.ancestry.com/imageviewer/collections/6224/images/4547307_00967",
+      "type": "Original federal census",
+      "detail": "Providence city, ED 4-55, sheet 26B, lines 59–61, block 309, 107 Alabama Avenue; image 4547307_00967; reference date 1 April 1930.",
+      "reading": {
+        "summary": "Mary Blackburn is recorded as sister-in-law in John F. and Harriet G. Conroy’s household.",
+        "details": [
+          "The household lists electrician John F. Conroy, 46, head; Harriet G., 47, wife; and Mary A. Blackburn, 49, single sister-in-law, working in millinery. Mary’s 1938 certificate explicitly identifies her sister as Mrs John Conroy at the same address.",
+          "Both women’s mother is written North Ireland. Margaret’s own 1890 signed report gives County Monaghan. Both reports are retained without inventing a border, family movement or clerical explanation.",
+          "Mary’s census age 49 differs from the exact 1877 birth and matching 1938 certificate. Harriette’s age and age-at-first-marriage vary slightly across this census and the original 1914 return.",
+          "No exact death date is added for either Conroy. A later directory continues this couple; the retained public memorial and official cemetery John F. dates differ by a day and were not independently joined to an original death."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-ROOSKY1879",
+      "title": "The unjoined John Fay of Rooskey: original 1879 death",
+      "url": "https://www.irishgenealogy.ie/view/?record_id=cide-6275791",
+      "type": "Original civil death register; unjoined research lead",
+      "detail": "Irish civil death return, 3 June 1879, Rooskey, no. 191, original 4873323.pdf. Retained native rendering. This record is contextual and is not identified with the existing John Fay father profile.",
+      "reading": {
+        "summary": "A married farmer named John Fay died in Rooskey in 1879, but this return does not identify his wife or connect him to the Providence siblings.",
+        "details": [
+          "The original gives John Fay, married farmer, age 53, died 3 June 1879 at Rooskey. A John Fay of Rooskey, signing by mark, was present; registration was 8 July. The informant’s relationship and the wife’s name are not supplied.",
+          "The 1860 Griffith valuation separately lists a John Fay at Roosky, Drumsnat, plot 12d, sheet 13, printed 129, under Henry T. Hope; the five-shilling assessment is building valuation, not rent. Exact entry https://griffiths.librariesireland.ie/record/1049574. The retained land comparison never joins that occupier to John and Ann Deighan.",
+          "The repeatedly unmarried local John Faye in later Irish censuses is distinct from the married John Fay who died in Providence in 1950. No Roosky birthplace, family house or Irish grave is added to any established Fay profile."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "DELTA-FAY-S-BARROW1881",
+      "title": "A separate Monaghan-born Fay family in Barrow, 1881",
+      "url": "https://www.ancestry.com/search/collections/7572/",
+      "type": "Original census; unjoined comparison",
+      "detail": "England census 1881, RG11/4287, folio 119, printed 27, schedule 108, 55 Napier Street, Barrow-in-Furness. Retained original and 21 December independent reading. The collection landing URL is only a route; the archival reference identifies the exact retained source.",
+      "reading": {
+        "summary": "This Barrow household names James and Mary Fay and seven children. It is not joined to John and Ann Deighan’s family.",
+        "details": [
+          "James Fay, 35, foundry laborer, and wife Mary, 30, were recorded born in County Monaghan. Patrick, James, John, Francis, Mary, Bridget and infant Andrew were recorded born in Barrow.",
+          "The later Andrew of the Annaghervy cemetery research is supported as this James-and-Mary son. James’s own parent generation remains unproved. He is distinct from the younger James Fay who married Margaret Hughes in 1878.",
+          "Dennis’s separately established last foreign residence in Barrow does not by itself join him, his brother John, or their parents to this or another English household. Plot 103 in Threemilehouse identifies Andrew and Susan Clerkin, not a confirmed grave for the Providence siblings or their parents."
+        ],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -28016,6 +30585,402 @@
         }
       ],
       "bodyTemplate": "Walter Edwin Ahearn grew up in Providence with his brother Charles. West Point led to an Army career, and Walter later returned to Providence as its director of civil defense. {{family:I26}}"
+    },
+    {
+      "id": "delta-young-newport-to-ontario",
+      "title": "The Young family from Newport to Young’s Point",
+      "subtitle": "County Tipperary · Cobh · Ontario",
+      "body": "Matthew Young was eight when his name appeared on the John Barry’s 1825 passenger return. The same family turns up in Ontario land petitions. Decades later, a Peterborough newspaper recalled where Matthew settled and what he did there.",
+      "personIds": [
+        "I25",
+        "I24",
+        "I23",
+        "DELTA-P-YOUNG-WILLIAM",
+        "DELTA-P-YOUNG-JOHN",
+        "DELTA-P-YOUNG-SAMUEL",
+        "DELTA-P-YOUNG-PATRICK",
+        "I22",
+        "P-FRANK-YOUNG",
+        "P-BETSEY-YOUNG",
+        "P-WILLIAM-JAMES-YOUNG",
+        "P-ELLEN-JANE-CARROLL",
+        "DELTA-P-YOUNG-MATTHEW-JR",
+        "DELTA-P-YOUNG-MAGGIE",
+        "DELTA-P-YOUNG-NORA-WILSON",
+        "I20",
+        "P-KATHERINE-MAY-MACPHERSON",
+        "DELTA-P-MACPHERSON-JAMES",
+        "DELTA-P-MACPHERSON-FRANCIS",
+        "DELTA-P-MACPHERSON-MARY",
+        "DELTA-P-MACPHERSON-WILLIAM"
+      ],
+      "sourceIds": [
+        "S24",
+        "S43",
+        "S23",
+        "DELTA-YOUNG-S-COVE-PRINT",
+        "DELTA-YOUNG-S-1828-PETITION",
+        "S20",
+        "S45",
+        "S25",
+        "S22"
+      ],
+      "relatedStoryIds": [
+        "DA-P-STORY-YOUNG-RECORDS",
+        "H1-STORY-PATTERSON"
+      ],
+      "scenes": [
+        {
+          "id": "newport-passengers",
+          "title": "Ten names from Newport",
+          "text": "The passenger return lists Francis Young, a farmer of 44, at the head of a group from Newport, County Tipperary. William, Eliza, John, Samuel and Honora follow on the first page. The second page adds Patrick, Francis, Robert and eight-year-old Matthew.",
+          "personIds": [
+            "I25",
+            "I24",
+            "DELTA-P-YOUNG-WILLIAM",
+            "DELTA-P-YOUNG-JOHN",
+            "DELTA-P-YOUNG-SAMUEL",
+            "DELTA-P-YOUNG-PATRICK"
+          ],
+          "sourceIds": [
+            "S24"
+          ]
+        },
+        {
+          "id": "cove-may-1825",
+          "title": "A ship out of Cork Harbour",
+          "text": "At Cove, today’s Cobh, the family boarded the John Barry for Quebec. The return dated 21 May 1825 names the ship and Peter Robinson’s settlement program. The harbor print comes from a later generation and shows the waterfront the family left through.",
+          "personIds": [
+            "I25",
+            "I24"
+          ],
+          "sourceIds": [
+            "DELTA-YOUNG-S-COVE-PRINT",
+            "S24"
+          ],
+          "image": {
+            "src": "assets/delta-young-cove-harbour.jpg",
+            "alt": "A nineteenth-century view of Cobh and Cork Harbour from above the waterfront",
+            "caption": "Cobh about 1872, almost fifty years after the Youngs’ crossing. Library of Congress."
+          }
+        },
+        {
+          "id": "ontario-land",
+          "title": "Five brothers in the land records",
+          "text": "In 1828, William, John and Samuel wrote to Peter Robinson about their allotments and explained that they had worked with their father since emigrating. In 1840, Patrick and Matthew petitioned over land Francis had acquired. By then their father had died.",
+          "personIds": [
+            "I25",
+            "I24",
+            "DELTA-P-YOUNG-WILLIAM",
+            "DELTA-P-YOUNG-JOHN",
+            "DELTA-P-YOUNG-SAMUEL",
+            "DELTA-P-YOUNG-PATRICK"
+          ],
+          "sourceIds": [
+            "S43",
+            "DELTA-YOUNG-S-1828-PETITION"
+          ]
+        },
+        {
+          "id": "matthew-youngs-point",
+          "title": "A life at Young’s Point",
+          "text": "Matthew went into the hotel business, worked in lumber with a brother and farmed. He also served as lockmaster at Lovesick. When he died in 1900, the local paper named Patrick as his surviving brother and Mrs. Angus McPherson as one of his daughters. Her first name, Mary, comes from her marriage record.",
+          "personIds": [
+            "I24",
+            "DELTA-P-YOUNG-PATRICK",
+            "I23",
+            "I22"
+          ],
+          "sourceIds": [
+            "S23",
+            "S20"
+          ],
+          "image": {
+            "src": "assets/delta-young-matthew-obituary.png",
+            "alt": "The 1900 newspaper obituary for Matthew Young",
+            "caption": "The Morning Times, Peterborough, 24 April 1900."
+          }
+        },
+        {
+          "id": "matthew-will",
+          "title": "The will names eight children",
+          "text": "Matthew’s will gives names the newspaper records differently. It calls the Kingston sisters Betsey and Maggie and names Mary by her married name. Mary received a strip of the family’s land in Smith Township. Her brothers and sisters received their own bequests.",
+          "personIds": [
+            "I24",
+            "I23",
+            "P-FRANK-YOUNG",
+            "P-BETSEY-YOUNG",
+            "P-WILLIAM-JAMES-YOUNG",
+            "P-ELLEN-JANE-CARROLL",
+            "DELTA-P-YOUNG-MATTHEW-JR",
+            "DELTA-P-YOUNG-MAGGIE",
+            "DELTA-P-YOUNG-NORA-WILSON"
+          ],
+          "sourceIds": [
+            "S45"
+          ]
+        },
+        {
+          "id": "mary-household",
+          "title": "Mary Young’s six children",
+          "text": "Mary and Angus’s 1901 household lists Angus, James, Francis, Catharine, Mary and William. James worked as a bricklayer and Catharine as a bookkeeper. Two years later, the local paper named all six again in Mary’s death notice.",
+          "personIds": [
+            "I23",
+            "I22",
+            "I20",
+            "P-KATHERINE-MAY-MACPHERSON",
+            "DELTA-P-MACPHERSON-JAMES",
+            "DELTA-P-MACPHERSON-FRANCIS",
+            "DELTA-P-MACPHERSON-MARY",
+            "DELTA-P-MACPHERSON-WILLIAM"
+          ],
+          "sourceIds": [
+            "S25",
+            "S22"
+          ],
+          "image": {
+            "src": "assets/delta-young-macpherson-census.png",
+            "alt": "The 1901 Peterborough census for Angus and Mary McPherson and their six children",
+            "caption": "Library and Archives Canada, 1901 census, household 60."
+          }
+        }
+      ]
+    },
+    {
+      "id": "DELTA-FAY-SIBLINGS",
+      "title": "Three Fay siblings in Providence",
+      "subtitle": "Signed names, shared addresses and family relationships",
+      "body": "The Fay family can be followed through signed bank entries, a marriage register and a household that called Dennis an uncle. John, Margaret and Dennis each lead back to County Monaghan. Their records also show where certainty ends: the county is established, while a particular Irish house or grave remains unproved.",
+      "personIds": [
+        "I36",
+        "I38",
+        "I39",
+        "DELTA-P-DENNIS-FAY",
+        "DELTA-P-MARGARET-FAY-BLACKBURN",
+        "DELTA-P-JOHN-BLACKBURN",
+        "DELTA-P-MARY-ANN-BLACKBURN",
+        "DELTA-P-HARRIETTE-GRACE-BLACKBURN",
+        "DELTA-P-JOHN-FRANCIS-CONROY"
+      ],
+      "sourceIds": [
+        "S33",
+        "DELTA-FAY-S-MARGARET1890BANK",
+        "DELTA-FAY-S-HOUSE1899",
+        "DELTA-FAY-S-DENNIS1917",
+        "DELTA-FAY-S-DENNIS1920",
+        "DELTA-FAY-S-BLACKBURN1920",
+        "DELTA-FAY-S-MARGARET1874",
+        "DELTA-FAY-S-MARGARET1912",
+        "DELTA-FAY-S-MARY1877",
+        "DELTA-FAY-S-MARY1938",
+        "DELTA-FAY-S-CONROY1914",
+        "DELTA-FAY-S-CONROY1930",
+        "DELTA-FAY-S-ROOSKY1879",
+        "DELTA-FAY-S-BARROW1881",
+        "DELTA-FAY-S-MARGARET1905"
+      ],
+      "scenes": [
+        {
+          "id": "fay-signed-banks",
+          "title": "Margaret signed her own name",
+          "text": "On 8 April 1890, Margaret Blackburn signed a bank register. Beside her name are County Monaghan, the address 174 Messer Street and the words identifying her as John Blackburn’s widow, née Fay. Four years later, John Fay signed his own entry at that precise address and gave the same county. The different dates do not prove that they lived there together, but the two personal records add a second connection beyond a shared surname.",
+          "personIds": [
+            "I36",
+            "DELTA-P-MARGARET-FAY-BLACKBURN"
+          ],
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1890BANK",
+            "S33"
+          ]
+        },
+        {
+          "id": "fay-blackburn-marriage",
+          "title": "A wedding before the later arrival estimate",
+          "text": "The Woonsocket return records Margaret’s marriage to John Blackburn on 23 November 1874. He was an England-born wool sorter; she was Ireland-born and named parents John and Anne. Her presence in Rhode Island by that date means that the later census’s reported 1875 immigration cannot simply be treated as her first arrival. The actual wedding record supplies an event; it does not reveal a shared family voyage or an Irish parish.",
+          "personIds": [
+            "DELTA-P-MARGARET-FAY-BLACKBURN",
+            "DELTA-P-JOHN-BLACKBURN",
+            "I38",
+            "I39"
+          ],
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1874",
+            "DELTA-FAY-S-MARGARET1905"
+          ]
+        },
+        {
+          "id": "fay-uncle-and-niece",
+          "title": "The household called Dennis an uncle",
+          "text": "The 1920 census places Dennis Fay with Mary Blackburn and calls him her uncle. His death register later that year names a Blackburn niece as informant. Mary’s own birth and death records identify her parents as John Blackburn and Margaret Fay. Combined with the parents John and Ann reported for Dennis and Margaret, the signed bank entries and the repeated directory association, these are strong cumulative grounds for linking the three Fay siblings. The dates and ages that differ remain recorded beside the family connection.",
+          "personIds": [
+            "I36",
+            "DELTA-P-DENNIS-FAY",
+            "DELTA-P-MARGARET-FAY-BLACKBURN",
+            "DELTA-P-MARY-ANN-BLACKBURN"
+          ],
+          "sourceIds": [
+            "DELTA-FAY-S-BLACKBURN1920",
+            "DELTA-FAY-S-DENNIS1920",
+            "DELTA-FAY-S-MARY1877",
+            "DELTA-FAY-S-MARY1938",
+            "DELTA-FAY-S-MARGARET1890BANK",
+            "DELTA-FAY-S-HOUSE1899"
+          ]
+        },
+        {
+          "id": "fay-dennis-barrow",
+          "title": "An English residence, an Irish county",
+          "text": "Dennis’s signed 1917 declaration reports birth on 20 February 1864 in County Monaghan and last foreign residence in Barrow-in-Furness, England. It also gives a remembered journey from Liverpool to Boston on the Samaria. The declaration records his intention to become a citizen; it does not establish completed naturalization or a matched passenger manifest. Barrow is an attested part of his own account, while his Irish birthplace remains at county level.",
+          "personIds": [
+            "DELTA-P-DENNIS-FAY",
+            "I36"
+          ],
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1917"
+          ]
+        },
+        {
+          "id": "fay-unjoined-roosky",
+          "title": "Why the tree still stops at the county",
+          "text": "Roosky records contain a John Fay who occupied a house and a married farmer of that name who died in 1879. The death return gives no wife’s name or relationship for the namesake informant. Other records identify local Fay households and an Andrew Fay grave, but the parent generation connecting them to the Providence siblings is still missing. The separate Barrow family headed by James and Mary is another researched household, not a substitute parent family. These clues are retained without labeling a particular Irish home or grave as ancestral.",
+          "personIds": [
+            "I36",
+            "I38",
+            "I39",
+            "DELTA-P-DENNIS-FAY",
+            "DELTA-P-MARGARET-FAY-BLACKBURN"
+          ],
+          "sourceIds": [
+            "DELTA-FAY-S-ROOSKY1879",
+            "DELTA-FAY-S-BARROW1881",
+            "S33",
+            "DELTA-FAY-S-DENNIS1917"
+          ]
+        }
+      ],
+      "bodyTemplate": "The Fay family can be followed through signed bank entries, a marriage register and a household that called Dennis an uncle. John, Margaret and Dennis each lead back to County Monaghan. Their records also show where certainty ends: the county is established, while a particular Irish house or grave remains unproved. {{family: I36}}"
+    },
+    {
+      "id": "delta-ahearn-obrien-parishes",
+      "title": "The Ahearns and O’Briens from Ireland to New England",
+      "subtitle": "County Cork · County Limerick · New England",
+      "body": "Two Irish parish registers record the Ahearn and O’Brien families. A Providence marriage entry brings them together in 1857, and a Connecticut census picks up the household three years later.",
+      "personIds": [
+        "I29",
+        "I30",
+        "I31",
+        "I32",
+        "I33",
+        "I34",
+        "P-JOAN-AHEARN1839",
+        "P-MICHAEL-AHEARN1843",
+        "P-OBRIEN-JOANNA-1828",
+        "P-OBRIEN-ELLEN-1836",
+        "P-OBRIEN-MARY-1839",
+        "P-JOHN-AHEARN1859"
+      ],
+      "sourceIds": [
+        "S37",
+        "S36",
+        "DELTA-AO-S-MARRIAGE1827",
+        "S27",
+        "DELTA-AO-S-AHEARN1860",
+        "DELTA-AO-S-JOANNA1828",
+        "DELTA-AO-S-ELLEN1836",
+        "DELTA-AO-S-MARY1839"
+      ],
+      "relatedStoryIds": [
+        "cork-stonecutter",
+        "ahearn-providence-police"
+      ],
+      "scenes": [
+        {
+          "id": "two-ahearn-baptisms",
+          "title": "Two baptisms in County Cork",
+          "text": "John Ahearn and Joanna Walsh appear in the Ballymacoda–Ladysbridge parish book with two of their children. Joan was baptized in March 1839, and Michael in February 1843. Years later, a Providence clerk recorded John and Joanna as the parents of James Ahearn.",
+          "personIds": [
+            "I29",
+            "I31",
+            "I32",
+            "P-JOAN-AHEARN1839",
+            "P-MICHAEL-AHEARN1843"
+          ],
+          "sourceIds": [
+            "S37",
+            "S27"
+          ],
+          "image": {
+            "src": "assets/delta-ao-michael1843-detail.png",
+            "alt": "Michael Ahearn’s entry in the Ballymacoda–Ladysbridge baptism register",
+            "caption": "Michael’s name, the date and his parents in the parish book. National Library of Ireland."
+          }
+        },
+        {
+          "id": "obrien-family",
+          "title": "The O’Briens in County Limerick",
+          "text": "The Bulgaden–Ballinvana parish register records the 1827 marriage of Demetrius O’Brien and Maria Morony. Their daughters Joanna, Bridget, Ellen and Mary appear in baptisms recorded between 1828 and 1839. The names Demetrius and Darby appear in records of Bridget’s father.",
+          "personIds": [
+            "I30",
+            "I33",
+            "I34",
+            "P-OBRIEN-JOANNA-1828",
+            "P-OBRIEN-ELLEN-1836",
+            "P-OBRIEN-MARY-1839"
+          ],
+          "sourceIds": [
+            "DELTA-AO-S-MARRIAGE1827",
+            "S36",
+            "DELTA-AO-S-JOANNA1828",
+            "DELTA-AO-S-ELLEN1836",
+            "DELTA-AO-S-MARY1839",
+            "S27"
+          ]
+        },
+        {
+          "id": "providence-wedding",
+          "title": "The two families meet in Providence",
+          "text": "James Ahearn and Bridget O’Brien married on 20 August 1857 in Providence. Their marriage entry gives Ireland as the birthplace for both and records their parents’ names. It connects the couple in Rhode Island with the two parish families.",
+          "personIds": [
+            "I29",
+            "I30",
+            "I31",
+            "I32",
+            "I33",
+            "I34"
+          ],
+          "sourceIds": [
+            "S27",
+            "S36",
+            "S37"
+          ],
+          "image": {
+            "src": "assets/delta-ao-james-bridget1857-row.jpg",
+            "alt": "James Ahearn and Bridget O’Brien’s entry in the Providence marriage return",
+            "caption": "Rhode Island State Archives. The marriage entry names both sets of parents."
+          }
+        },
+        {
+          "id": "branford-household",
+          "title": "A stoneworking household in Connecticut",
+          "text": "Three years after the wedding, the census finds James and Bridget in Branford with a one-year-old John, born in Maine. The same household includes the older John and Johana Ahearn and teenage Michael, all recorded as born in Ireland. Michael’s occupation is given as drilling in stone.",
+          "personIds": [
+            "I29",
+            "I30",
+            "I31",
+            "I32",
+            "P-JOHN-AHEARN1859",
+            "P-MICHAEL-AHEARN1843"
+          ],
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ],
+          "image": {
+            "src": "assets/delta-ao-ahearn1860-detail.jpg",
+            "alt": "Three generations of Ahearns on the 1860 Branford census",
+            "caption": "The Branford census names the household on consecutive lines. United States census, via Internet Archive."
+          }
+        }
+      ]
     }
   ],
   "researchLinks": [
@@ -28050,15 +31015,15 @@
     }
   ],
   "stats": {
-    "people": 258,
-    "sources": 413,
+    "people": 282,
+    "sources": 437,
     "mortality": {
-      "deceased": 232,
-      "dated": 167,
+      "deceased": 254,
+      "dated": 172,
       "bounded": 40,
-      "missing": 25,
+      "missing": 42,
       "living": 3,
-      "unknown": 23
+      "unknown": 25
     },
     "ancestorsWithinSix": 90,
     "knownPeopleWithinSix": 91,
@@ -28076,9 +31041,9 @@
     "possibleAncestorSlotsWithinTwelve": 8190,
     "missingAncestorSlotsWithinTwelve": 8065,
     "researchAncestorSlotsWithinTen": 126,
-    "factualPeople": 240,
+    "factualPeople": 264,
     "researchPeople": 18,
-    "collateralPeople": 114,
+    "collateralPeople": 138,
     "generationCounts": [
       {
         "generation": 0,
