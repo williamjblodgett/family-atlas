@@ -12,7 +12,8 @@ const saved = readSaved(), params = new URLSearchParams(location.search);
 const state = { viewerId: params.get('person') || saved.viewerId || 'I1', focusId: params.get('focus') || '', view: params.get('view') || 'tree', branch: 'both', generations: Math.max(2, Math.min(12, Number(params.get('depth') || saved.generations) || 10)), treeMode: params.get('mode') === 'chart' ? 'chart' : 'family', includeResearch: params.has('research') ? params.get('research') === '1' : saved.includeResearch === true, familyGeneration: 2, peopleScope: 'all', lifeFilter: 'all', trail: [], profileHistory: [], zoom: 1, expanded: new Set(), mediaFilter: 'all', selectedId: null };
 let family, people, sources, media = [], layout, lastProfileTrigger, toastTimer, reader;
 let placesView;
-const storyState = { id: params.get('story') || '', page: Math.max(0, Math.floor(Number(params.get('scene')) || 1) - 1), all: params.get('reading') === 'all', branch: 'both', query: '', returnScroll: 0, returnStory: '' };
+const readWholeStory = query => query.get('reading') === 'all' || (!query.has('reading') && !query.has('scene'));
+const storyState = { id: params.get('story') || '', page: Math.max(0, Math.floor(Number(params.get('scene')) || 1) - 1), all: readWholeStory(params), branch: 'both', query: '', returnScroll: 0, returnStory: '' };
 let identityMatches = [], identityActiveIndex = -1;
 let searchMatches = [], searchActiveIndex = -1;
 let familySignature = '', checkingFamily = false, lastFamilyCheck = 0;
@@ -112,8 +113,10 @@ function remember(push = false) {
   if (state.includeResearch) query.set('research', '1');
   if (state.view === 'stories' && storyState.id) {
     query.set('story', storyState.id);
-    if (storyState.page > 0) query.set('scene', String(storyState.page + 1));
-    if (storyState.all) query.set('reading', 'all');
+    if (!storyState.all) {
+      query.set('reading', 'pages');
+      if (storyState.page > 0) query.set('scene', String(storyState.page + 1));
+    }
   }
   const next = `${location.pathname}?${query}`;
   if (next !== `${location.pathname}${location.search}`) history[push ? 'pushState' : 'replaceState']({}, '', next);
@@ -348,7 +351,7 @@ function storyScenes(story) {
 }
 function storyPicture(scene) {
   const item = media.find(item => item.id === scene.mediaId);
-  if (item && asset(item.src)) return {src:item.src, alt:item.title, caption:scene.image?.caption || item.caption || item.title, action:`data-media="${h(item.id)}"`, label:'Read this image and its notes'};
+  if (item && asset(item.src)) return {src:item.src, alt:item.title, caption:scene.image?.caption || item.caption || item.title, action:`data-media="${h(item.id)}"`, label:'Read this image and its notes', photograph:item.kind === 'photo'};
   const image = scene.image;
   if (image && asset(image.src)) {
     const source = (scene.sourceIds || []).map(id=>sources.get(id)).find(source=>source?.reading?.images?.some(page=>page.src === image.src)) || sources.get(scene.sourceIds?.[0]);
@@ -370,6 +373,7 @@ function storyInBranch(story, branch) {
 function renderStories() {
   const stories = availableStories(), opened = stories.find(story=>story.id === storyState.id);
   if (!opened) storyState.id = '';
+  $('story-hero').hidden = Boolean(opened);
   $('stories-browse').hidden = Boolean(opened);
   $('story-reader').hidden = !opened;
   if (opened) { renderStoryReader(opened); return; }
@@ -379,7 +383,7 @@ function renderStories() {
     if (!needle) return true;
     const names = (story.personIds || []).map(id => people.get(id)?.name);
     const pages = (story.scenes || []).flatMap(scene => [scene.title, personalizeStory(scene.textTemplate || scene.text, storyConnection)]);
-    return [story.title, story.subtitle, personalizeStory(story.bodyTemplate || story.body, storyConnection), ...names, ...pages]
+    return [story.title, story.subtitle, story.excerpt, personalizeStory(story.bodyTemplate || story.body, storyConnection), ...names, ...pages]
       .join(' ').toLocaleLowerCase().includes(needle);
   }).sort((a,b)=>storyDistance(a)-storyDistance(b));
   if (!needle && storyState.branch === 'both') {
@@ -392,26 +396,28 @@ function renderStories() {
   document.querySelectorAll('[data-story-branch]').forEach(button=>{const active=button.dataset.storyBranch===storyState.branch;button.classList.toggle('is-active',active);button.setAttribute('aria-pressed',String(active));});
   $('stories-grid').innerHTML = found.map(story=>{
     const scenes = storyScenes(story);
-    const illustration = scenes.map(storyPicture).find(Boolean);
+    const pictures = scenes.map(storyPicture).filter(Boolean);
+    const illustration = pictures.find(picture => picture.photograph) || pictures[0];
     const primary = (story.personIds || []).map(id=>people.get(id)).find(Boolean);
     const fallback = !illustration && primary && media.find(item=>item.personIds?.includes(primary.id) && story.sourceIds?.includes(item.sourceId) && asset(item.src));
     const picture = story.id === 'carol-bill-family'
       ? {src:'assets/atlas-waldoboro-postcard.jpg',alt:'Friendship Street, Waldoboro, circa 1920. Public-domain postcard via Wikimedia Commons.'}
       : illustration || (fallback ? {src:fallback.src,alt:fallback.title} : null);
-    const copy = personalizeStory(story.bodyTemplate || story.body || scenes[0]?.textTemplate || scenes[0]?.text, storyConnection);
-    const excerpt = story.id === 'carol-bill-family'
-      ? 'Carol Ann Ahearn and William Blodgett made their home in Waldoboro, Maine.'
-      : copy.length > 200 ? copy.slice(0,197).replace(/\s+\S*$/,'') + '…' : copy;
-    const topic = story.id === 'carol-bill-family' ? 'Waldoboro, Maine' : story.subtitle;
+    const copy = personalizeStory(story.bodyTemplate || story.body, storyConnection);
+    const excerpt = story.excerpt || copy;
+    const topic = story.subtitle;
     return `<article class="story-card${picture ? ' has-illustration' : ''}">${picture ? `<button type="button" class="story-image" data-story="${h(story.id)}" aria-label="Read story: ${h(story.title)}"><img src="${h(asset(picture.src))}" alt="${h(picture.alt)}" loading="lazy"></button>` : ''}<div class="story-body">${topic ? `<p class="eyebrow">${h(topic)}</p>` : ''}<h3>${h(story.title)}</h3>${story.researchOnly ? '<span class="research-badge">Possible connection</span>' : ''}<p>${h(excerpt)}</p><button type="button" class="primary-button story-read-button" data-story="${h(story.id)}">Read story</button></div></article>`;
   }).join('') || '<div class="empty-state"><h3>No stories match this search</h3><p>Try another name or include both sides of the family.</p><button type="button" class="secondary-button" data-reset-stories>Show all stories</button></div>';
 }
-function storySceneMarkup(scene, index, total) {
+function storySceneMarkup(scene, index) {
   const picture = storyPicture(scene);
   const paragraphs = personalizeStory(scene.textTemplate || scene.text, storyConnection).split(/\n\s*\n/).filter(Boolean);
   const image = picture ? `<figure class="story-scene-figure">${picture.action ? `<button type="button" class="story-scene-image" ${picture.action} aria-label="${h(picture.label)}: ${h(picture.alt)}">` : '<div class="story-scene-image">'}<img src="${h(asset(picture.src))}" alt="${h(picture.alt)}" loading="lazy">${picture.action ? '<span>Read original and notes</span></button>' : '</div>'}${picture.caption ? `<figcaption>${h(picture.caption)}</figcaption>` : ''}</figure>` : '';
   const headingId = scene.title ? `story-scene-${index}-title` : 'story-reader-title';
-  return `<article class="story-scene" aria-labelledby="${headingId}"><div class="story-scene-copy">${total > 1 ? `<p class="story-page-label">Page ${index+1} of ${total}</p>` : ''}${scene.title ? `<h4 id="${headingId}" tabindex="-1">${h(scene.title)}</h4>` : ''}<div class="story-narrative">${paragraphs.map(text=>`<p>${h(text)}</p>`).join('')}</div>${scene.personIds?.length ? storyPeopleMarkup(scene.personIds) : ''}${scene.sourceIds?.length ? `<details class="story-sources"><summary>Sources for this page</summary><ul class="source-list">${sourceMarkup(scene.sourceIds)}</ul></details>` : ''}</div>${image}</article>`;
+  const hasPeople = scene.personIds?.length;
+  const hasSources = scene.sourceIds?.length;
+  const notes = hasPeople || hasSources ? `<details class="story-sources story-scene-notes"><summary>${hasPeople && hasSources ? 'People and sources' : hasPeople ? 'People in this section' : 'Sources'}</summary>${hasPeople ? storyPeopleMarkup(scene.personIds) : ''}${hasSources ? `<ul class="source-list">${sourceMarkup(scene.sourceIds)}</ul>` : ''}</details>` : '';
+  return `<article class="story-scene" aria-labelledby="${headingId}"><div class="story-scene-copy">${scene.title ? `<h4 id="${headingId}" tabindex="-1">${h(scene.title)}</h4>` : ''}<div class="story-narrative">${paragraphs.map(text=>`<p>${h(text)}</p>`).join('')}</div></div>${image}${notes}</article>`;
 }
 function renderStoryReader(story) {
   const scenes = storyScenes(story);
@@ -423,8 +429,8 @@ function renderStoryReader(story) {
   $('story-reader').innerHTML = `
     <div class="story-reader-navigation"><button type="button" class="secondary-button" data-close-story>Back to stories</button><button type="button" class="text-button" data-home-view>My family tree</button></div>
     <header class="story-reader-heading">${story.subtitle ? `<p class="eyebrow">${h(story.subtitle)}</p>` : ''}<h3 id="story-reader-title" tabindex="-1">${h(story.title)}</h3>${connection ? `<p>${h(connection)}</p>` : ''}${story.researchOnly ? '<p class="story-research-note">Possible connection: this story follows the optional research branch.</p>' : ''}</header>
-    ${scenes.length > 1 ? `<div class="story-reading-controls"><div class="story-reading-mode" role="group" aria-label="How to read this story"><button type="button" data-story-mode="pages" aria-pressed="${!storyState.all}">One page at a time</button><button type="button" data-story-mode="all" aria-pressed="${storyState.all}">Read all pages</button></div><span id="story-progress" role="status">${storyState.all ? `Reading all ${scenes.length} pages` : `Page ${storyState.page+1} of ${scenes.length}`}</span></div>` : ''}
-    <div id="story-scenes" class="story-scenes${storyState.all ? ' is-continuous' : ''}">${storyState.all ? scenes.map((scene,index)=>storySceneMarkup(scene,index,scenes.length)).join('') : storySceneMarkup(scenes[storyState.page],storyState.page,scenes.length)}</div>
+    ${scenes.length > 1 ? `<div class="story-reading-controls"><div class="story-reading-mode" role="group" aria-label="How to read this story"><button type="button" data-story-mode="all" aria-pressed="${storyState.all}">Full story</button><button type="button" data-story-mode="pages" aria-pressed="${!storyState.all}">Page by page</button></div>${storyState.all ? '' : `<span id="story-progress" role="status">Page ${storyState.page+1} of ${scenes.length}</span>`}</div>` : ''}
+    <div id="story-scenes" class="story-scenes${storyState.all ? ' is-continuous' : ''}">${storyState.all ? scenes.map(storySceneMarkup).join('') : storySceneMarkup(scenes[storyState.page],storyState.page)}</div>
     ${scenes.length > 1 && !storyState.all ? `<nav class="story-page-navigation" aria-label="Story pages"><button id="story-previous" type="button" class="secondary-button" data-story-step="-1" ${storyState.page===0?'disabled':''}>Previous page</button><span>Page ${storyState.page+1} of ${scenes.length}</span><button id="story-next" type="button" class="primary-button" data-story-step="1" ${storyState.page===scenes.length-1?'disabled':''}>Next page</button></nav>` : ''}
     ${related?.length ? `<section class="story-related"><h4>Read next</h4>${related.map(next => `<button type="button" class="secondary-button" data-story="${h(next.id)}">${h(next.title)}</button>`).join('')}</section>` : ''}
     <footer class="story-reader-footer"><button type="button" class="secondary-button" data-close-story>Back to stories</button><details class="story-sources"><summary>All sources for this story</summary><ul class="source-list">${sourceMarkup(story.sourceIds)}</ul></details></footer>`;
@@ -441,7 +447,7 @@ function openStory(id) {
     storyState.returnScroll = state.view === 'stories' ? window.scrollY : 0;
   }
   if (state.view !== 'stories') { storyState.branch = 'both'; storyState.query = ''; }
-  storyState.id = id; storyState.page = 0; storyState.all = false;
+  storyState.id = id; storyState.page = 0; storyState.all = true;
   setView('stories'); focusStory();
 }
 function closeStory() {
@@ -745,7 +751,7 @@ function bindEvents() {
   window.setInterval(() => { void checkLatestFamily(); }, 300000);
   window.addEventListener('popstate', () => {
     const previous = new URLSearchParams(location.search);
-    storyState.id = previous.get('story') || ''; storyState.page = Math.max(0,Math.floor(Number(previous.get('scene')) || 1)-1); storyState.all = previous.get('reading') === 'all';
+    storyState.id = previous.get('story') || ''; storyState.page = Math.max(0,Math.floor(Number(previous.get('scene')) || 1)-1); storyState.all = readWholeStory(previous);
     if ($('media-dialog').open) $('media-dialog').close();
     state.branch = 'both'; updateBranchControls();
     state.includeResearch = previous.get('research') === '1';

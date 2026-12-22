@@ -39243,7 +39243,7 @@
       "id": "a-family-wedding",
       "title": "Seth Blodgett and Cynthia Poland’s wedding",
       "subtitle": "Maine · 1990",
-      "body": "Seth Charles Blodgett and Cynthia Ann Poland married on 30 June 1990. Their wedding announcement names the Blodgett and Poland families.",
+      "body": "Seth and Cynthia married on 30 June 1990. Their wedding announcement appeared in the Bangor Daily News that October and named relatives from both the Blodgett and Poland families.",
       "personIds": [
         "I2",
         "I53",
@@ -39254,12 +39254,13 @@
         "S2",
         "S54"
       ],
+      "excerpt": "The 1990 wedding announcement brings the Blodgett and Poland families together.",
       "relatedStoryIds": []
     },
     {
       "id": "farmer-and-teacher",
       "title": "Alden and Marion Blodgett in Brooksville",
-      "subtitle": "Brooksville, Maine · 1893",
+      "subtitle": "Brooksville, Maine · 1893–1950",
       "body": "Alden Blodgett farmed and Marion Tapley taught school when they married in West Brooksville in 1893. A year later they had a son, Seth, who would raise his own family in Brooksville.",
       "personIds": [
         "I7",
@@ -39279,7 +39280,7 @@
         {
           "id": "alden-marion-wedding",
           "title": "A farmer marries a schoolteacher",
-          "text": "Alden B. Blodgett and Marion P. Tapley married in West Brooksville on 13 September 1893. He was a farmer and she taught school. The second page of their marriage return names both sets of parents.",
+          "text": "On 13 September 1893, Alden Blodgett and Marion Tapley married in West Brooksville. Alden farmed and Marion taught school. Their marriage return records their occupations and the names of both sets of parents.",
           "personIds": [
             "I7",
             "I8"
@@ -39292,8 +39293,8 @@
         },
         {
           "id": "seth-birth",
-          "title": "Seth is born a year later",
-          "text": "Seth was born in Brooksville on 10 November 1894. His birth return names Alden and Marion as his parents.",
+          "title": "Their first years in Brooksville",
+          "text": "Their son Seth was born in Brooksville on 10 November 1894, a little over a year after the wedding.",
           "personIds": [
             "I5",
             "I7",
@@ -39308,8 +39309,8 @@
         },
         {
           "id": "seth-childhood-photo",
-          "title": "Seth as a child",
-          "text": "This photograph shows Seth as a boy. Will Blodgett shared it with the family archive. The year and location are unknown.",
+          "title": "Seth as a boy",
+          "text": "This photograph shows Seth in a dark coat and hat. The family preserved the photograph and identified him. Its date and location are unknown.",
           "personIds": [
             "I5"
           ],
@@ -39320,8 +39321,8 @@
         },
         {
           "id": "later-brooksville-family",
-          "title": "Another generation in Brooksville",
-          "text": "In 1950, the census shows Seth and his wife Rosamond living in Brooksville with their son William.",
+          "title": "Seth raises a family of his own",
+          "text": "Seth and Rosamond made their home in Brooksville. The 1950 census shows them there with their son William.",
           "personIds": [
             "I5",
             "I6",
@@ -39333,16 +39334,20 @@
             "S10"
           ],
           "mediaId": "doc-blodgett-1950",
-          "textTemplate": "In 1950, the census shows Seth and his wife Rosamond living in Brooksville with their son William. {{family: I3}}"
+          "textTemplate": "Seth and Rosamond made their home in Brooksville. The 1950 census shows them there with their son William. {{family: I3}}"
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "Alden farmed, Marion taught school, and their son Seth raised a family of his own in the same Maine town.",
+      "relatedStoryIds": [
+        "B22-R-STORY-WEST-BROOKSVILLE-WORK",
+        "ontario-to-maine"
+      ]
     },
     {
       "id": "ontario-to-maine",
       "title": "From Ontario to the Maine coast",
-      "subtitle": "Rosamond Kathleen MacPherson · 1908–1988",
-      "body": "Rosamond Kathleen MacPherson was born in Peterborough, Ontario, in 1908 to Joseph Angus McPherson and Rose Shannon. By 1950, she and her husband Seth Blodgett were living in Brooksville, Maine, with their son William. Her obituary also names their son Charles Shannon Blodgett.",
+      "subtitle": "Peterborough, Ontario · Brooksville, Maine",
+      "body": "Rosamond Kathleen MacPherson was born in Peterborough, Ontario, in 1908 to Joseph Angus McPherson and Rose Shannon. By 1950 she was living in Brooksville, Maine, with her husband, Seth Blodgett, and their son William. Her obituary names another son, Charles Shannon Blodgett.",
       "personIds": [
         "I6",
         "I20",
@@ -39354,13 +39359,14 @@
         "S7",
         "S6"
       ],
+      "excerpt": "Rosamond MacPherson was born in Ontario and later raised a family with Seth Blodgett in coastal Maine.",
       "relatedStoryIds": []
     },
     {
       "id": "round-pond-and-waldoboro",
       "title": "Gail Dyer and James Poland",
-      "subtitle": "James Poland & Gail Dyer · 1955",
-      "body": "When Gail Dyer and James Poland announced their engagement in 1955, Gail’s family lived in Waldoboro and James’s in Round Pond. He was serving in the Navy in Philadelphia. They married that August.",
+      "subtitle": "Lincoln County, Maine · 1955",
+      "body": "In 1955, Gail Dyer’s family lived in Waldoboro and James Poland’s in Round Pond. When they announced their engagement, James was serving in the Navy in Philadelphia. They married that August.",
       "personIds": [
         "I54",
         "I55",
@@ -39371,12 +39377,13 @@
         "S53",
         "S54"
       ],
+      "excerpt": "Gail’s family was in Waldoboro and James’s was in Round Pond. He was serving in Philadelphia when they announced their engagement.",
       "relatedStoryIds": []
     },
     {
       "id": "cork-stonecutter",
       "title": "James and Bridget Ahearn in Providence",
-      "subtitle": "Atwells Avenue · 1892",
+      "subtitle": "Providence, Rhode Island · 1892",
       "body": "James Ahearn worked stone in Providence. The bank page he shared with Bridget records where in Ireland they were born and names their parents.",
       "personIds": [
         "I29",
@@ -39399,8 +39406,8 @@
       "scenes": [
         {
           "id": "ahearn-joint-account",
-          "title": "An address on Atwells Avenue",
-          "text": "On 29 April 1892, James and Bridget Ahearn were listed together in a Providence savings-bank account. They lived at 426 Atwells Avenue. The clerk recorded James as 56 and Bridget as 57.",
+          "title": "A home on Atwells Avenue",
+          "text": "On 29 April 1892, James and Bridget Ahearn were listed together in a Providence savings-bank account. Their address was 426 Atwells Avenue. James was recorded as fifty-six and Bridget as fifty-seven.",
           "personIds": [
             "I29",
             "I30"
@@ -39417,8 +39424,8 @@
         },
         {
           "id": "ahearn-trade-counties",
-          "title": "From Cork and Limerick",
-          "text": "The bank clerk listed James as a stonecutter born in County Cork. Bridget was born in County Limerick. Those are the Irish places the page gives us. Their towns remain open.",
+          "title": "A stonecutter from Cork",
+          "text": "The clerk recorded James as a stonecutter from County Cork and Bridget as coming from County Limerick. The entry gives their counties of birth.",
           "personIds": [
             "I29",
             "I30"
@@ -39435,8 +39442,8 @@
         },
         {
           "id": "ahearn-parent-names",
-          "title": "Four parents on one page",
-          "text": "The bank names James’s parents as John Ahearn and Johanna Welsh, and Bridget’s as Jeremiah O’Brien and Mary Moroney. The clerk marked them as deceased. A later death return calls James’s mother Mary, so both names remain on record. In Providence, the next generation’s marriage records name James and Bridget again.",
+          "title": "Four parents named in the ledger",
+          "text": "The bank register names James’s parents as John Ahearn and Johanna Welsh and Bridget’s as Jeremiah O’Brien and Mary Moroney. All four were marked deceased by 1892. A later death return gives James’s mother’s name as Mary. In Providence, their sons’ marriage entries carry the names of James and Bridget forward.",
           "personIds": [
             "I29",
             "I30",
@@ -39463,12 +39470,13 @@
       ],
       "relatedStoryIds": [
         "ahearn-providence-police"
-      ]
+      ],
+      "excerpt": "James cut stone in Providence. A savings-bank entry gives his and Bridget’s Atwells Avenue address and names both families back in Ireland."
     },
     {
       "id": "captain-poland-home",
       "title": "A captain’s home in Friendship",
-      "subtitle": "Frank Poland & Helen Simmons · 1892",
+      "subtitle": "Friendship, Maine · 1882–1892",
       "body": "An 1892 local history includes Captain Frank Poland and Helen M. Simmons and pictures their home in Friendship. It reports that Frank bought the house from Captain Samuel Poland in 1882. The seller is not identified as Frank’s father. Later records connect this household to Harry Poland and the Round Pond branch of the family.",
       "personIds": [
         "I68",
@@ -39486,8 +39494,8 @@
       "scenes": [
         {
           "id": "friendship-house",
-          "title": "A home pictured in 1892",
-          "text": "A local history published in 1892 shows this house and identifies it as the home of Captain Frank Poland. Its account says he bought it from Captain Samuel Poland in 1882 and had since made it his home. The seller is named, but the page does not call him Frank's father.",
+          "title": "A house in Friendship",
+          "text": "The house pictured here belonged to Captain Frank Poland. According to a local history published in 1892, he bought it from Captain Samuel Poland in 1882 and made his home there. The account names Samuel as the seller.",
           "personIds": [
             "I68",
             "I69"
@@ -39503,8 +39511,8 @@
         },
         {
           "id": "poland-children",
-          "title": "Harry, Eva and Floyd",
-          "text": "The same page names Frank's wife Helen M. Simmons and reports their marriage in August 1882. It lists three children: Harry H., Eva M. and Floyd G. Those names connect the pictured household to Harry's later family records. Harry's birth year is 1885 in both this book and a later cemetery index, although their reported months differ.",
+          "title": "Helen, Harry, Eva and Floyd",
+          "text": "Frank and Helen Simmons married in August 1882, according to the same history. By the time it was published, the household included Harry, Eva and Floyd. Harry’s branch of the family later settled in Round Pond.",
           "personIds": [
             "I68",
             "I69",
@@ -39525,8 +39533,8 @@
         },
         {
           "id": "jennie-lockwood",
-          "title": "A life at sea",
-          "text": "The biographer says Frank began going to sea at fourteen and took command of the schooner Jennie Lockwood at twenty-eight. This was an account published during his lifetime. It adds a working life to the household's names, while his much later death certificate supplies a separate record of his seaman occupation and Friendship burial destination.",
+          "title": "A captain at twenty-eight",
+          "text": "The biographer says Frank first went to sea at fourteen and took command of the schooner Jennie Lockwood at twenty-eight. Decades later, his death certificate still gave his occupation as seaman.",
           "personIds": [
             "I68"
           ],
@@ -39541,12 +39549,16 @@
           }
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "Frank Poland went to sea at fourteen. An 1892 local history also pictures the Friendship home he shared with Helen Simmons and their children.",
+      "relatedStoryIds": [
+        "eva-poland-fiske-working-life",
+        "round-pond-and-waldoboro"
+      ]
     },
     {
       "id": "carol-bill-family",
       "title": "Carol and Bill Blodgett in Waldoboro",
-      "subtitle": "The Ahearn and Blodgett families",
+      "subtitle": "Waldoboro, Maine",
       "body": "Carol Ann Ahearn and William “Bill” Blodgett made their home in Waldoboro, Maine. Carol’s obituary remembers their life together and names their four children, Seth, John, Theresa and Kathleen.",
       "personIds": [
         "I3",
@@ -39566,8 +39578,8 @@
       "scenes": [
         {
           "id": "carol-parents-charles-rita",
-          "title": "Carol’s parents, Charles and Rita",
-          "text": "Charles Joseph Ahearn and Rita M. Fay were Carol Ann Ahearn’s parents. Will Blodgett shared this photo of them beside a car. The date and location are unknown.",
+          "title": "Charles and Rita’s only child",
+          "text": "Carol Ann Ahearn grew up in Needham, Massachusetts. Her obituary remembers her as the only child of Charles Ahearn and Rita Fay, pictured here beside a car.",
           "personIds": [
             "I26",
             "I35",
@@ -39579,12 +39591,12 @@
             "S3"
           ],
           "mediaId": "photo-charles-rita-ahearn",
-          "textTemplate": "Charles Joseph Ahearn and Rita M. Fay were Carol Ann Ahearn’s parents. Will Blodgett shared this photo of them beside a car. The date and location are unknown. {{family: I26}}"
+          "textTemplate": "Carol Ann Ahearn grew up in Needham, Massachusetts. Her obituary remembers her as the only child of Charles Ahearn and Rita Fay, pictured here beside a car. {{family: I26}}"
         },
         {
           "id": "carol-bill-waldoboro",
-          "title": "Carol and Bill in Waldoboro",
-          "text": "Carol Ann Ahearn and William “Bill” Blodgett made their home in Waldoboro, Maine. Carol’s obituary remembers their life together and names their four children, Seth, John, Theresa and Kathleen.",
+          "title": "Life in Waldoboro",
+          "text": "Carol and William “Bill” Blodgett made their home in Waldoboro, on the Maine coast. They had four children, Seth, John, Theresa and Kathleen. When Carol died in 2018, her obituary named them alongside the town where she and Bill had made their life together.",
           "personIds": [
             "I3",
             "I4",
@@ -39598,12 +39610,16 @@
           ]
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "Carol grew up in Needham, Massachusetts. She and Bill Blodgett made their home in Waldoboro, Maine, and had four children.",
+      "relatedStoryIds": [
+        "ahearn-providence-police",
+        "farmer-and-teacher"
+      ]
     },
     {
       "id": "penobscot-eight-children",
       "title": "Eight children in a town register",
-      "subtitle": "Captain Seth and Lucy’s Penobscot family",
+      "subtitle": "Penobscot, Maine · 1776–1794",
       "body": "The Penobscot town book brings Captain Seth Blodget and Lucy Johnson’s family together on one page. It lists Seth Jr., William, John, John King, Betsy, Lucy, Israel and Samuel, with births from 1776 to 1794. The municipal record keeps the household and the children’s dates together.",
       "personIds": [
         "I13",
@@ -39624,8 +39640,8 @@
       "scenes": [
         {
           "id": "penobscot-older-children",
-          "title": "Captain Seth, Lucy and the older children",
-          "text": "The town register brings Captain Seth Blodget and Lucy Johnson, his wife, together above their children's names. The handwritten heading records Woburn beside the parents. The first four children are Seth Jr., born 3 September 1776; William, 14 July 1779; John, 14 June 1781; and John King, 3 August 1784. John and John King are recorded as two different children.",
+          "title": "The first four children",
+          "text": "Seth Jr. was born in 1776 and William in 1779. John followed in 1781 and John King in 1784. The town register lists both Johns separately under Captain Seth Blodget and Lucy Johnson, with Woburn written beside their parents’ names.",
           "personIds": [
             "I13",
             "I14",
@@ -39643,12 +39659,12 @@
             "alt": "Handwritten Penobscot family table naming Captain Seth Blodget, Lucy Johnson and their eight children",
             "caption": "An unchanged retained detail of the family block. The complete opening with column headings is also available in the same source reader."
           },
-          "textTemplate": "The town register brings Captain Seth Blodget and Lucy Johnson, his wife, together above their children's names. The handwritten heading records Woburn beside the parents. The first four children are Seth Jr., born 3 September 1776; William, 14 July 1779; John, 14 June 1781; and John King, 3 August 1784. John and John King are recorded as two different children. {{family: I11}}"
+          "textTemplate": "Seth Jr. was born in 1776 and William in 1779. John followed in 1781 and John King in 1784. The town register lists both Johns separately under Captain Seth Blodget and Lucy Johnson, with Woburn written beside their parents’ names. {{family: I11}}"
         },
         {
           "id": "penobscot-younger-children",
-          "title": "Betsey, Lucy, Israel and Samuel",
-          "text": "The family list continues with Betsey, born 13 June 1786; Lucy, 11 August 1789; Israel, 24 August 1791; and Samuel, 25 February 1794. These four younger siblings share the heading with their older brothers. The later town transcription repeats the same family and writes the daughter's name as Betsy. Penobscot and Hancock appear in the children's Town and County columns. Ditto marks carry those places down the list, keeping all eight births together in one family group.",
+          "title": "The family grows in Penobscot",
+          "text": "Betsey, Lucy, Israel and Samuel were born between 1786 and 1794. The town clerk carried Penobscot and Hancock County down the list with ditto marks. A later transcription spells Betsey’s name Betsy.",
           "personIds": [
             "I13",
             "I14",
@@ -39668,12 +39684,13 @@
           }
         }
       ],
+      "excerpt": "Seth and Lucy’s eight children share a page in the Penobscot town book. Two brothers on the list carried nearly the same name.",
       "relatedStoryIds": []
     },
     {
       "id": "woburn-working-connection",
       "title": "The Blodgett family from Woburn to Maine",
-      "subtitle": "The family line in Grace Limeburner’s history and the Blodgett Family Tree on Ancestry",
+      "subtitle": "Woburn, Medford and Penobscot",
       "body": "Grace Grindle Limeburner’s 1933 family history connects Maine’s Captain Seth Blodgett to his father Seth of Medford, then to Caleb and the earlier Woburn family. The Blodgett Family Tree on Ancestry carries the same father–son line. Town records and probate papers add the family’s names, places and relationships.",
       "personIds": [
         "I13",
@@ -39704,14 +39721,14 @@
         "P-S-GREATMIGRATION"
       ],
       "relatedStoryIds": [
-        "medford-seth-tax-and-family",
-        "penobscot-eight-children"
+        "wm-seth-royal-exchange",
+        "blodgett-stowmarket-cambridge"
       ],
       "scenes": [
         {
           "id": "limeburner-father-and-son",
-          "title": "The family book names both Seths",
-          "text": "On page 7, Grace Grindle Limeburner describes Seth of Medford and his wife Elizabeth, then identifies their son Seth Jr. as the man who married Lucy Johnson and came to Brooksville, Maine. The Blodgett Family Tree on Ancestry records the same family connection. This is the father–son line shown in the atlas. The elder Seth stayed connected with Medford; the younger Seth and Lucy began the Maine branch.",
+          "title": "The son who moved to Maine",
+          "text": "Seth of Medford and Elizabeth were the parents of the Seth who married Lucy Johnson. Grace Limeburner’s 1933 family history identifies the younger couple as the ones who came to Brooksville. The family’s Ancestry tree records the same father and son.",
           "personIds": [
             "I13",
             "I14",
@@ -39728,12 +39745,12 @@
             "alt": "Page 7 of Grace Grindle Limeburner’s 1933 Blodgett family history, connecting the Medford Seth and his son in Maine",
             "caption": "The father–son account is in the middle of page 7. Open the source to enlarge and read the complete page."
           },
-          "textTemplate": "On page 7, Grace Grindle Limeburner describes Seth of Medford and his wife Elizabeth, then identifies their son Seth Jr. as the man who married Lucy Johnson and came to Brooksville, Maine. The Blodgett Family Tree on Ancestry records the same family connection. This is the father–son line shown in the atlas. The elder Seth stayed connected with Medford; the younger Seth and Lucy began the Maine branch. {{family: I13}} {{family: P-MEDFORD-SETH}}"
+          "textTemplate": "Seth of Medford and Elizabeth were the parents of the Seth who married Lucy Johnson. Grace Limeburner’s 1933 family history identifies the younger couple as the ones who came to Brooksville. The family’s Ancestry tree records the same father and son. {{family: I13}} {{family: P-MEDFORD-SETH}}"
         },
         {
           "id": "medford-seth-caleb-bond",
-          "title": "An original bond names the earlier father",
-          "text": "The elder Seth’s own father was Captain Caleb Blodgett of Woburn. In 1754, Seth of Medford administered Caleb’s estate. The original bond calls Caleb his father, giving us a direct statement of this relationship in a document from the family’s lifetime. Caleb had died in 1745. The 1754 date belongs to the later administration of his estate.",
+          "title": "Seth takes charge of his father’s estate",
+          "text": "In 1754, Seth of Medford took over the estate of Captain Caleb Blodgett of Woburn, who had died nine years earlier. In the bond, Seth calls Caleb his father.",
           "personIds": [
             "P-MEDFORD-SETH",
             "P-CALEB"
@@ -39748,12 +39765,12 @@
             "alt": "Original 1754 administration bond for Caleb Blodgett’s estate, identifying Seth of Medford as his son",
             "caption": "The bond is dated 15 April 1754. Its date records estate administration, rather than Caleb’s death."
           },
-          "textTemplate": "The elder Seth’s own father was Captain Caleb Blodgett of Woburn. In 1754, Seth of Medford administered Caleb’s estate. The original bond calls Caleb his father, giving us a direct statement of this relationship in a document from the family’s lifetime. Caleb had died in 1745. The 1754 date belongs to the later administration of his estate. {{family: P-CALEB}}"
+          "textTemplate": "In 1754, Seth of Medford took over the estate of Captain Caleb Blodgett of Woburn, who had died nine years earlier. In the bond, Seth calls Caleb his father. {{family: P-CALEB}}"
         },
         {
           "id": "woburn-generations-to-thomas",
-          "title": "Two Samuels lead back to the immigrant family",
-          "text": "The Woburn records connect Caleb with his parents Samuel Blodgett and Huldah Simonds. That Samuel was the son of an earlier Samuel and Ruth Eggleton. Keeping the two Samuels separate lets the family line continue back through the town’s birth and marriage entries. The earlier Samuel crossed the Atlantic as a child with Thomas and Susan in 1635. Thomas was recorded as a glover. His will later named Susan and their children Daniel, Samuel and Susanna, bringing the immigrant household together in another record.",
+          "title": "Back through Woburn to the Atlantic crossing",
+          "text": "Caleb’s parents were Samuel Blodgett and Huldah Simonds. That Samuel’s parents were Samuel Blodgett and Ruth Eggleton. The older Samuel had sailed from England as a small child in 1635 with Thomas, a glover, and Susan. Thomas later named Susan, Daniel, Samuel and Susanna in his Cambridge will.",
           "personIds": [
             "P-CALEB",
             "P-SAMUEL-1658",
@@ -39772,15 +39789,16 @@
             "P-S-GREATMIGRATION",
             "DP-S-LIME-7"
           ],
-          "textTemplate": "The Woburn records connect Caleb with his parents Samuel Blodgett and Huldah Simonds. That Samuel was the son of an earlier Samuel and Ruth Eggleton. Keeping the two Samuels separate lets the family line continue back through the town’s birth and marriage entries. The earlier Samuel crossed the Atlantic as a child with Thomas and Susan in 1635. Thomas was recorded as a glover. His will later named Susan and their children Daniel, Samuel and Susanna, bringing the immigrant household together in another record. {{family: P-THOMAS-IMMIGRANT}}"
+          "textTemplate": "Caleb’s parents were Samuel Blodgett and Huldah Simonds. That Samuel’s parents were Samuel Blodgett and Ruth Eggleton. The older Samuel had sailed from England as a small child in 1635 with Thomas, a glover, and Susan. Thomas later named Susan, Daniel, Samuel and Susanna in his Cambridge will. {{family: P-THOMAS-IMMIGRANT}}"
         }
-      ]
+      ],
+      "excerpt": "One Seth stayed in Medford. His son Seth married Lucy Johnson and settled in Maine. Their relatives’ records reach back to the 1635 crossing."
     },
     {
       "id": "M-STORY-DYER-TEACHER",
-      "title": "A biology teacher in the Dyer family",
-      "subtitle": "Clayton Arthur Dyer, Gail’s brother",
-      "body": "Clayton served as an Air Force radar technician before becoming a biology teacher at South Portland High School. He taught there from 1961 to 1990 and received Maine’s Biology Teacher of the Year award in 1969. His obituary recalls long family camping trips, including a nine-week journey across the United States in 1972.",
+      "title": "Clayton Dyer’s years in the classroom",
+      "subtitle": "South Portland, Maine · 1961–1990",
+      "body": "Clayton Arthur Dyer worked as an Air Force radar technician before becoming a biology teacher at South Portland High School. He taught there from 1961 to 1990 and was named Maine’s Biology Teacher of the Year in 1969. His obituary remembers another side of his life at home. The family took long camping trips, including a nine-week trip across the United States in 1972.",
       "personIds": [
         "M-CLAYTON-DYER",
         "I55"
@@ -39788,12 +39806,13 @@
       "sourceIds": [
         "M-S-CLAYTON-OBIT"
       ],
+      "excerpt": "Clayton Dyer went from Air Force radar work to a biology classroom. He spent nearly thirty years teaching at South Portland High School.",
       "relatedStoryIds": []
     },
     {
       "id": "M-STORY-JUDSON-PARENTS",
       "title": "Judson Philbrook’s island family",
-      "subtitle": "From Islesboro to an Appleton farm",
+      "subtitle": "Islesboro and Appleton, Maine",
       "body": "Judson Philbrook was an Appleton farmer born in Islesboro. His death card names island-born parents Elbridge and Angelia and describes Elbridge as a seaman. Published family histories carry their story into the earlier Philbrook and Pendleton generations.",
       "personIds": [
         "I79",
@@ -39814,8 +39833,8 @@
       "scenes": [
         {
           "id": "judson-appleton",
-          "title": "An Appleton farmer, born on an island",
-          "text": "Judson Philbrook died in Appleton on 6 February 1917. His death card records a farmer whose life had begun in Islesboro. The card names his parents as Elbridge and Angelia Philbrook, both born on the island. The searchable database misaligns those parent fields; the saved image preserves the names as written.",
+          "title": "An island childhood and a mainland farm",
+          "text": "Judson Philbrook was born in Islesboro and became a farmer on the mainland. When he died in Appleton in 1917, his death card named his parents as Elbridge and Angelia. Both were born on Islesboro.",
           "personIds": [
             "I79"
           ],
@@ -39826,8 +39845,8 @@
         },
         {
           "id": "judson-parents",
-          "title": "A seaman’s son",
-          "text": "Judson became a farmer in Appleton, while his father’s occupation on the card is seaman. Elbridge and Angelia were both recorded as born in Islesboro. These details place two generations on the island before Judson’s later life on the mainland. Their names also appear in Chapman’s published family genealogy.",
+          "title": "His father went to sea",
+          "text": "The card calls Elbridge a seaman. His son Judson chose a different trade, farming in Appleton.",
           "personIds": [
             "I79",
             "M-ELBRIDGE-PHILBROOK",
@@ -39841,8 +39860,8 @@
         },
         {
           "id": "island-family-book",
-          "title": "A family history adds the earlier names",
-          "text": "Sinnett’s 1911 family history gives the fuller names Captain Elbridge Gerry Philbrook and Angelia Furbish Philbrook. It names Elbridge’s parents as Job Philbrook Jr. and Sylvina Pendleton, then reaches back to the older Job and Dolly Hinckley. These earlier relationships come from published genealogy, with conflicting dates preserved in the source notes. Captain Judson elsewhere in the book was Angelia’s brother, a different man from her son.",
+          "title": "The family Elbridge grew up in",
+          "text": "Sinnett’s 1911 family history names Job Philbrook Jr. and Sylvina Pendleton as Elbridge’s parents, and the older Job and Dolly Hinckley as his grandparents. It identifies Captain Judson as Angelia’s brother, the uncle who shared her son’s name.",
           "personIds": [
             "I79",
             "M-ELBRIDGE-PHILBROOK",
@@ -39864,13 +39883,14 @@
           }
         }
       ],
+      "excerpt": "Judson Philbrook farmed in Appleton. His parents came from Islesboro, where his father made his living at sea.",
       "relatedStoryIds": []
     },
     {
       "id": "M-STORY-ISLAND-MARINERS",
       "title": "Blacksmiths, shipwrights and island mariners",
-      "subtitle": "Working lives across the Philbrook generations",
-      "body": "Shipbuilding, blacksmithing and seafaring recur in the Philbrook family histories. Jonathan was described as a shipwright, his grandson Job Jr. as a blacksmith and later a mariner, and Elbridge as another mariner. Judson’s 1917 death card preserves that last connection by calling his father Elbridge a seaman.",
+      "subtitle": "Islesboro, Maine",
+      "body": "The Philbrook family history describes Jonathan as a shipwright and his grandson Job Jr. as a blacksmith who later went to sea. The next generation carried on the connection to the water. Elbridge’s son Judson became a farmer, but his 1917 death record still gives his father’s occupation as seaman.",
       "personIds": [
         "M-WILLIAM-PHILBROOK",
         "M-MARY-NEAL",
@@ -39884,13 +39904,14 @@
         "M-S-CHAPMAN1886",
         "M-S-JUDSON1917"
       ],
+      "excerpt": "The Philbrook family history follows a shipwright, a blacksmith who went to sea, and a seaman whose son took up farming.",
       "relatedStoryIds": []
     },
     {
       "id": "M-STORY-CAPTAIN-JUDSON",
-      "title": "Two relatives named Judson",
-      "subtitle": "A sea captain and an Appleton farmer",
-      "body": "Angelia’s brother Judson was a sea captain, a different man from her son Judson, the Appleton farmer born in 1848. Sinnett’s1911 family history says the older Judson commanded vessels for more than 25 years and that his wife and young son accompanied him on some Atlantic voyages. It recounts his death on 30 January 1868 when he was knocked overboard from the brig Julia Arey during a gale. This is an attributed family-history account; it has not yet been checked against a contemporary shipping report.",
+      "title": "The sea captain and the farmer named Judson",
+      "subtitle": "Islesboro, Maine · 1868",
+      "body": "Angelia Philbrook had two Judsons in her family. Her brother was a sea captain. Her son, born in 1848, became a farmer in Appleton. Sinnett’s 1911 family history says the captain commanded ships for more than twenty-five years. His wife and young son joined him on some Atlantic voyages. The same account says he was knocked overboard from the brig Julia Arey in a gale on 30 January 1868. That account comes from the later family history.",
       "personIds": [
         "M-CAPTAIN-JUDSON-PHILBROOK",
         "M-JANE-PENDLETON",
@@ -39900,12 +39921,13 @@
       "sourceIds": [
         "M-S-PERRY1911"
       ],
+      "excerpt": "Angelia’s brother commanded ships. Her son, who shared his uncle’s name, became a farmer in Appleton.",
       "relatedStoryIds": []
     },
     {
       "id": "DA-P-STORY-YOUNG-RECORDS",
       "title": "The Young siblings in Ontario and Michigan",
-      "subtitle": "Four original death returns reconnect a nurse, a lumber worker and an electrician with their family.",
+      "subtitle": "Ontario and Michigan · 1890–1952",
       "body": "Three siblings’ death records bring the Young family into clearer view. Elizabeth, called Betsey in her father’s estate, became Sister M. Francis Regis and worked as a nurse. Her 1936 Kingston return names parents Matthew Young and Mary Scolland. Brother Frank worked in Michigan’s lumber industry. His 1937 certificate and wife Mary Murphy’s 1938 certificate name each other; both name George Young as informant. William James Young worked as an electrician in Ontario; his 1952 statement explicitly names mother Mary Scollard, although the searchable index had reduced her name to Mary Young. Together, the original pages reveal the family connection across occupations and borders. The documents retain different spellings and, for William, conflicting birth dates.",
       "personIds": [
         "I24",
@@ -39927,8 +39949,8 @@
       "scenes": [
         {
           "id": "regis-young",
-          "title": "Betsey, Elizabeth and Sister Regis",
-          "text": "The Young family used more than one name for the same daughter. Her father's estate calls her Betsey, or Sister Mary Frances Regis. The 1936 Kingston death return records Elizabeth Young, Sister M. Francis Regis, a nurse and religious sister. It names Matthew Young and Mary Scolland as her parents and Young's Point as her birthplace. Those family details bring the names together.",
+          "title": "Betsey becomes Sister Regis",
+          "text": "Matthew Young’s will calls his daughter Betsey, or Sister Mary Frances Regis. Her 1936 death return in Kingston records Elizabeth Young as Sister M. Francis Regis, a nurse and religious sister born at Young’s Point.",
           "personIds": [
             "P-BETSEY-YOUNG",
             "I24",
@@ -39942,8 +39964,8 @@
         },
         {
           "id": "michigan-wedding",
-          "title": "A wedding across the border",
-          "text": "Frank Young and Mary Murphy married at Mount Pleasant, Michigan, on 18 November 1890. Both were born in Canada. The marriage return describes Frank as a farmer living in Isabella Township and Mary as living in Denver Township. Frank's parents are written Mathew Young and Mary Scolland. The page places this part of the family in Michigan while preserving its Canadian connections.",
+          "title": "A wedding in Mount Pleasant",
+          "text": "Betsey’s brother Frank and Mary Murphy, both born in Canada, married at Mount Pleasant, Michigan, in 1890. Frank was farming in Isabella Township, while Mary lived in neighboring Denver Township.",
           "personIds": [
             "P-FRANK-YOUNG",
             "P-MARY-MURPHY",
@@ -39961,8 +39983,8 @@
         },
         {
           "id": "frank-young",
-          "title": "Frank's working life in Michigan",
-          "text": "By the time of his death on 24 March 1937, Frank had worked in the lumber industry. His Isabella County certificate names wife Mary Murphy and parents Matthew Young and Mary Scolland. George Young supplied the information. The record reports many years in Michigan, although its late account of Frank's birth remains separate from the family's earlier evidence.",
+          "title": "From farming to lumber",
+          "text": "Frank had worked in the lumber industry by the time he died in Isabella County in 1937. George Young gave the details for his death certificate and named Frank’s wife, Mary Murphy.",
           "personIds": [
             "P-FRANK-YOUNG",
             "P-MARY-MURPHY"
@@ -39974,8 +39996,8 @@
         },
         {
           "id": "mary-murphy",
-          "title": "Mary's record completes the couple",
-          "text": "Mary died on 7 December 1938 in Chippewa Township. Her certificate calls her the widow of Frank Young, and George Young is again the informant. Read together, the two death returns and their marriage connect the same couple across nearly half a century. The handwritten 1938 death and filing dates matter: the printed form number begins with 37.",
+          "title": "Mary stays in Michigan",
+          "text": "Mary died the next year in Chippewa Township. George Young gave the information for her death record, too. It calls her Frank’s widow, nearly half a century after the couple’s wedding in Mount Pleasant.",
           "personIds": [
             "P-MARY-MURPHY",
             "P-FRANK-YOUNG"
@@ -39989,8 +40011,8 @@
         },
         {
           "id": "william-young",
-          "title": "An electrician and his mother's name",
-          "text": "William James Young's 1952 Peterborough statement records his trade as electrician, with about forty years in that occupation and last work in 1945. His niece Katherine M. Young supplied the family information. The original explicitly writes his mother's maiden name as Scollard, where the searchable index only says Mary Young. The certificate reports a 21 May 1873 birth; an earlier delayed declaration gives 12 May 1872. Both readings remain visible.",
+          "title": "William works as an electrician",
+          "text": "William James Young spent about forty years working as an electrician in Ontario. When he died in 1952, his niece Katherine gave his mother’s name as Mary Scollard and his birthday as 21 May 1873. An earlier birth declaration gives 12 May 1872.",
           "personIds": [
             "P-WILLIAM-JAMES-YOUNG",
             "I50"
@@ -40002,12 +40024,13 @@
           "mediaId": "ancestry-william-young-1952"
         }
       ],
+      "excerpt": "Betsey became a nurse and religious sister. Frank worked in Michigan lumber, while William made his living as an electrician in Ontario.",
       "relatedStoryIds": []
     },
     {
       "id": "H1-STORY-PATTERSON",
-      "title": "Katherine’s family: Patterson Street to Youngs Point",
-      "subtitle": "A daughter’s birth, John’s death and Katherine’s later household extend the family story.",
+      "title": "Katherine MacPherson’s two homes",
+      "subtitle": "Peterborough and Youngs Point, Ontario · 1908–1938",
       "body": "The 1908 wedding and 1911 Patterson Street census first place Katherine MacPherson with husband John Robert Buchanan and her father Angus. Their daughter Mary Isabell was born that December; John reported the same 525 Patterson address and exact wedding date. Three years later John died at that address, aged 34. In 1921 the widow Katherine Buchanan married Walter Young; the original again names Angus McPherson and Mary Young as her parents. The 1931 census records Walter, Katherine and Mary Buchanan at Youngs Point, where Mary is explicitly Walter’s stepdaughter. A real photograph of their family marker supplies Katherine’s 1978 death year. Later original certificates refine Walter’s death to 7 December 1933 and Mary’s to 20 December 1938. Each stage comes from a readable record, while conflicting reported ages remain alongside the story.",
       "personIds": [
         "P-KATHERINE-MAY-MACPHERSON",
@@ -40034,8 +40057,8 @@
       "scenes": [
         {
           "id": "patterson-wedding",
-          "title": "Katherine's Peterborough wedding",
-          "text": "Katherine May MacPherson and machinist John Robert Buchanan married on 2 June 1908. Her original return explicitly names Angus MacPherson and Mary Young as her parents.",
+          "title": "A wedding in Peterborough",
+          "text": "Katherine May MacPherson married John Robert Buchanan, a machinist, on 2 June 1908. Her parents were Angus MacPherson and Mary Young.",
           "personIds": [
             "P-KATHERINE-MAY-MACPHERSON",
             "P-JOHN-ROBERT-BUCHANAN"
@@ -40051,8 +40074,8 @@
         },
         {
           "id": "patterson-525",
-          "title": "A father in his daughter's household",
-          "text": "The 1911 census records John, Katherine and her widowed father Angus at 525 Patterson Street. John's machinist occupation and the family names help connect this household to the marriage.",
+          "title": "Three adults at number 525",
+          "text": "In 1911, Katherine and John lived at 525 Patterson Street. Katherine’s father Angus, now a widower, lived with them.",
           "personIds": [
             "P-KATHERINE-MAY-MACPHERSON",
             "P-JOHN-ROBERT-BUCHANAN",
@@ -40069,8 +40092,8 @@
         },
         {
           "id": "patterson-533",
-          "title": "Rosamond's family down the street",
-          "text": "The next census family, at 533 Patterson, contains Angus and Rose MacPherson with James, Mary, Bertha and two-year-old Rosamond. This distinctive family group identifies the younger Angus as Rosamond's father Joseph Angus, rather than a new man to add to the tree. Rosamond's retained birth registration independently names Joseph Angus and Rose Shannon at that same 533 Patterson address.",
+          "title": "Rosamond’s family down the street",
+          "text": "At 533 Patterson Street lived another Angus MacPherson with his wife Rose Shannon and their children James, Mary, Bertha and two-year-old Rosamond. Rosamond’s birth record gives her father’s full name as Joseph Angus and records the same address.",
           "personIds": [
             "I20",
             "I21",
@@ -40088,8 +40111,8 @@
         },
         {
           "id": "patterson-mary-birth",
-          "title": "A daughter born in December 1911",
-          "text": "Mary Isabell Buchanan was born 12 December 1911 at St Joseph’s Hospital. Her father John Robert, a machinist, signed from 525 Patterson and supplied the couple’s exact 2 June 1908 Peterborough wedding. This connects the child’s birth to Katherine’s known marriage.",
+          "title": "A daughter born in December",
+          "text": "Mary Isabell Buchanan was born at St Joseph’s Hospital on 12 December 1911. John registered the birth from 525 Patterson Street and gave the date he and Katherine married.",
           "personIds": [
             "P-KATHERINE-MAY-MACPHERSON",
             "P-JOHN-ROBERT-BUCHANAN",
@@ -40107,8 +40130,8 @@
         },
         {
           "id": "patterson-john-death",
-          "title": "John died at the same address",
-          "text": "John Robert Buchanan died at 525 Patterson on 17 September 1914, aged 34. His death return still describes him as a married machinist. The physician recorded tuberculosis lasting 1½ years, with heart failure as the immediate cause.",
+          "title": "John dies at thirty-four",
+          "text": "John died at home on Patterson Street in September 1914. He was thirty-four. His doctor recorded tuberculosis lasting a year and a half, with heart failure as the immediate cause.",
           "personIds": [
             "P-JOHN-ROBERT-BUCHANAN",
             "P-KATHERINE-MAY-MACPHERSON"
@@ -40124,8 +40147,8 @@
         },
         {
           "id": "katherine-young-remarriage",
-          "title": "Katherine married again in 1921",
-          "text": "On 9 August 1921, widow Katherine Buchanan married Wallie Young, who signed Walter Young. The return names her parents Angus McPherson and Mary Young. Walter was a widower from Youngs Point; no kinship is inferred from his surname Young.",
+          "title": "Katherine marries Walter Young",
+          "text": "In August 1921, seven years after John’s death, Katherine married Walter Young, a widower from Youngs Point. The register calls him Wallie, but he signed Walter.",
           "personIds": [
             "P-KATHERINE-MAY-MACPHERSON",
             "P-WALTER-YOUNG"
@@ -40141,8 +40164,8 @@
         },
         {
           "id": "youngs-point-household",
-          "title": "Mary was Walter’s stepdaughter",
-          "text": "In 1931 Walter 67, Katherine 49 and Mary Buchanan 18 lived at Youngs Point. The original calls Mary his stepdaughter. Her birth return supplies the 1911 birthday; the census’s differing age remains visible.",
+          "title": "Mary and her stepfather at Youngs Point",
+          "text": "By 1931, Katherine, Walter and Mary lived together at Youngs Point. The census lists Mary under her birth surname, Buchanan, and calls her Walter’s stepdaughter.",
           "personIds": [
             "P-KATHERINE-MAY-MACPHERSON",
             "P-WALTER-YOUNG",
@@ -40160,8 +40183,8 @@
         },
         {
           "id": "youngs-point-marker",
-          "title": "The names together on a family marker",
-          "text": "The marker names Walter Young 1863–1933 and his wife Katherine MacPherson 1879–1978. It also names Mary Isabel Buchanan, wife of Francis Roddy, 1911–1938. Original certificates now establish Walter’s death 7 December 1933 at Youngs Point and Mary’s 20 December 1938 at Peterborough hospital. Katherine’s death remains a marker-reported 1978 year; her conflicting birth reports are retained.",
+          "title": "Three names on a family marker",
+          "text": "Walter died at Youngs Point in 1933. Mary, who married Francis Roddy, died in Peterborough in 1938. The family marker names Walter, Katherine and Mary together and gives Katherine’s death year as 1978.",
           "personIds": [
             "P-KATHERINE-MAY-MACPHERSON",
             "P-WALTER-YOUNG",
@@ -40179,12 +40202,15 @@
           }
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "Katherine MacPherson had family under her roof and down the street. After John died, she and her daughter Mary started a new household at Youngs Point.",
+      "relatedStoryIds": [
+        "H7-P-STORY-MARY-RODDY"
+      ]
     },
     {
       "id": "eva-poland-fiske-working-life",
-      "title": "Eva Poland: Friendship, Boston and Bristol",
-      "subtitle": "Harry H. Poland's sister followed through original records",
+      "title": "Eva Poland, from Friendship to Hope Street",
+      "subtitle": "Friendship, Boston and Bristol · 1887–1955",
       "body": "Eva M. Poland was named with her brother Harry in the 1892 family biography. Her 1913 Boston marriage supplies the bridge into her adult life: daughter of Frank Poland and Helen M. Simmons, born in Friendship, working as a cashier and marrying clerk Frederick H. Fiske. An original 1950 census finds the couple in Bristol, Rhode Island. Their shared gravestone gives Eva's years as 1887–1955; the later volunteer memorial reports her death on 28 June 1955. The exact day remains identified as cemetery-reported.",
       "personIds": [
         "M-EVA-POLAND",
@@ -40200,8 +40226,8 @@
       "scenes": [
         {
           "id": "eva-boston-marriage",
-          "title": "A cashier and a clerk in Boston",
-          "text": "On 28 May 1913, Eva M. Poland married Frederick H. Fiske in Boston. Eva, a cashier, lived at 81 Worcester Street; Frederick, a clerk, lived at 122 Chandler Street. Her parents, Frank Poland and Helen M. Simmons, and her Friendship birthplace connect this working woman to Harry Poland's sister. The original says May 28; the online index incorrectly reads June 28.",
+          "title": "A cashier marries a clerk",
+          "text": "Eva Poland, a cashier living on Worcester Street in Boston, married Frederick Fiske on 28 May 1913. He was a clerk living on Chandler Street. Her marriage entry gives Friendship as her birthplace and Frank Poland and Helen Simmons as her parents.",
           "personIds": [
             "M-EVA-POLAND",
             "M-FREDERICK-H-FISKE"
@@ -40217,8 +40243,8 @@
         },
         {
           "id": "eva-bristol-household",
-          "title": "Together on Hope Street",
-          "text": "The 1950 census places Fred and Eva M. Fiske on Hope Street in Bristol, Rhode Island, both recorded as 63. Fred was an office manager in the wire industry; Eva was keeping house. Daughter Muriel V. Stone and son-in-law John G. Stone shared Fred's household. This original record follows the couple beyond their wedding and places Eva alive in Bristol in 1950.",
+          "title": "The household on Hope Street",
+          "text": "By 1950, Eva and Fred were living on Hope Street in Bristol, Rhode Island. Fred worked as an office manager in the wire industry and Eva kept house. Their daughter Muriel and her husband John Stone lived with them.",
           "personIds": [
             "M-EVA-POLAND",
             "M-FREDERICK-H-FISKE"
@@ -40234,8 +40260,8 @@
         },
         {
           "id": "eva-fiske-memorial",
-          "title": "The names on their shared stone",
-          "text": "The actual rear of the Fiske monument at North Burial Ground names Frederick H. Fiske, 1886–1959, and beneath HIS WIFE, Eva M. Poland, 1887–1955. The volunteer memorial reports Eva's death as 28 June 1955 in Bristol. The stone supports the years and named couple; the exact day and death place come from that later memorial and still await an original death record.",
+          "title": "Back under the name Poland",
+          "text": "The couple share a monument at North Burial Ground. Below Frederick’s name the stone reads Eva M. Poland, identifies her as his wife, and gives her years as 1887–1955. A later cemetery memorial gives 28 June as her death date.",
           "personIds": [
             "M-EVA-POLAND",
             "M-FREDERICK-H-FISKE"
@@ -40250,12 +40276,13 @@
           }
         }
       ],
+      "excerpt": "Eva grew up in the Poland family in Friendship. She was working as a Boston cashier when she married Fred Fiske.",
       "relatedStoryIds": []
     },
     {
       "id": "josephine-cummings-family",
       "title": "Josephine Cummings and her daughters",
-      "subtitle": "Jossie in Lincoln, Mary J. in Warren · 1880–1928",
+      "subtitle": "Lincoln and Warren, Maine · 1880–1928",
       "body": "Josephine Tash appears as Jossie in Lula Cummings’s childhood household and as Mary J. in later Warren records. Her daughters Lula and Iza formed households of their own, with their mother living in Iza’s home by 1920. Census pages, marriage returns and a widow’s pension follow this family from Lincoln to Warren.",
       "personIds": [
         "I90",
@@ -40283,8 +40310,8 @@
       "scenes": [
         {
           "id": "jossie-lincoln",
-          "title": "Lula at six years old",
-          "text": "In 1880 Sherman and Jossie Cummings lived in Lincoln Centre Village. He was a laborer; she was keeping house. Six-year-old Lula M. appears with an older sister and baby Isa. Lula’s later marriage return names Sherman and Josephine as her parents, connecting this childhood household to her adult life.",
+          "title": "Jossie’s household in Lincoln",
+          "text": "In 1880 Sherman and Jossie Cummings lived in Lincoln Centre Village. He worked as a laborer and she kept house. Six-year-old Lula lived with an older sister and baby Isa, whose name later appears as Iza.",
           "personIds": [
             "I90",
             "I89",
@@ -40303,8 +40330,8 @@
         },
         {
           "id": "henry-lula-first-marriage",
-          "title": "Henry and Lula marry in Warren",
-          "text": "Lula M. Cummings married Henry E. Morey in Warren on 24 January 1894. Both were marrying for the first time. Henry, 24, was a day labourer living in Rockland; Lula, 20, lived in Warren and listed housework as her occupation. The reverse names Henry’s parents as Levi and Eliza Morey, and Lula’s as Sherman and Josephine Cummings.",
+          "title": "Lula and Henry marry in Warren",
+          "text": "Lula was twenty and doing housework when she married Henry Morey in Warren in 1894. Henry was a twenty-four-year-old day laborer from Rockland. The marriage return gives Jossie’s full first name, Josephine.",
           "personIds": [
             "I81",
             "I82",
@@ -40324,8 +40351,8 @@
         },
         {
           "id": "lula-second-marriage",
-          "title": "Lula's later marriage",
-          "text": "By 22 December 1913, Lula was a widow. That day she married William L. Williamson, a stationary engineer, in Lynn, Massachusetts. The register calls her a housekeeper and names her parents Sherman Cummings and Josephine Tach. Her widowed status places Henry’s death before this wedding; it does not resolve the disputed 1912 death candidate.",
+          "title": "Lula remarries in Massachusetts",
+          "text": "By December 1913, Lula was a widow working as a housekeeper. She married William Williamson, a stationary engineer, in Lynn, Massachusetts.",
           "personIds": [
             "I82",
             "M-WILLIAM-L-WILLIAMSON",
@@ -40343,8 +40370,8 @@
         },
         {
           "id": "mary-with-iza",
-          "title": "A mother and grandmother in Warren",
-          "text": "The 1920 census finds Mary J., now a 69-year-old widow, with Charles and Iza Manker in Warren. She is listed as Charles’s mother-in-law. Their sons and Eugene Tash appear in the same household. The recurring family names connect Mary J. with the Jossie who had lived with Sherman and young Lula forty years earlier.",
+          "title": "Josephine moves in with Iza’s family",
+          "text": "The 1920 census records Josephine as Mary J., a widow living in Warren with her daughter Iza and son-in-law Charles Manker. The Mankers’ sons and Eugene Tash were part of the same household.",
           "personIds": [
             "I90",
             "M-IZA-M-CUMMINGS",
@@ -40363,8 +40390,8 @@
         },
         {
           "id": "lula-william-warren1920",
-          "title": "Lula and William in Warren",
-          "text": "Lula and William L. Williamson also lived in Warren in January 1920, on North Waldoboro Road. He was a Scotland-born stationary engineer; she was 45 and born in Maine. Their two-person household begins the census page immediately after the page containing Iza’s family. The adjoining pages place both sisters and their mother in Warren, in separate households.",
+          "title": "Lula is back in Warren, too",
+          "text": "The next page of the January 1920 census shows Lula and William at a separate home on North Waldoboro Road. Both sisters and their mother were living in the same town.",
           "personIds": [
             "I82",
             "M-WILLIAM-L-WILLIAMSON",
@@ -40384,8 +40411,8 @@
         },
         {
           "id": "josephine-shared-stone",
-          "title": "Her final years in Warren",
-          "text": "Mary J.’s widow pension card records her death on 17 August 1928. Warren’s published death table gives the same name and day, aged 77 years, 11 months and 24 days. Her entry belongs to the list of deaths in town; out-of-town deaths followed by burial in Warren appear separately. The shared Blake Cemetery stone gives her years as 1850–1928 beside Sherman. Her reported age has not been converted into an exact birthday.",
+          "title": "Josephine and Sherman’s shared stone",
+          "text": "Josephine died in Warren on 17 August 1928. Her widow’s pension card and the town death list agree on the day. The stone at Blake Cemetery gives her name as Mary J. beside Sherman’s.",
           "personIds": [
             "I90",
             "I89"
@@ -40402,12 +40429,13 @@
           }
         }
       ],
+      "excerpt": "Jossie raised Lula and Iza in Lincoln. Forty years later, the two sisters and their mother were living in Warren.",
       "relatedStoryIds": []
     },
     {
       "id": "ellen-young-carroll-records",
-      "title": "Ellen Young becomes Ellen Carroll",
-      "subtitle": "A wedding, a sister's signature and a later death record",
+      "title": "Ellen Carroll signs for her brother",
+      "subtitle": "Youngs Point, Ontario · 1861–1952",
       "body": "Ellen Jane Young married farmer James Carroll on 27 April 1897. The parish record names Matthew Young and Mary as her parents and places her at Youngs Point. In 1926, now signing Ellen Jane Carroll, she helped register her younger brother William James Young's birth. Her own death statement records 5 October 1952 in Havelock and names Matthew Young, Mary Scollard and husband James. The family connections agree even though the records disagree about her age.",
       "personIds": [
         "P-ELLEN-JANE-CARROLL",
@@ -40428,8 +40456,8 @@
       "scenes": [
         {
           "id": "ellen-young-childhood",
-          "title": "The Young children in Smith",
-          "text": "Ellen J. appears with Mary, Francis, Elizabeth and David Young in the 1861 Smith census. Their parents Matthew and Mary finish the preceding page; both complete pages are saved together. Ellen is listed as 3 at her next birthday. That early childhood record points to a birth around 1858. Her later records give several different ages and years. Keeping those reports beside one another gives a clearer picture of the same person without treating an estimate as an exact birthday.",
+          "title": "Growing up in Smith Township",
+          "text": "In 1861, Ellen was one of the Young children at home in Smith Township with Matthew and Mary. The census gave her age at her next birthday as three, suggesting she was born around 1858.",
           "personIds": [
             "P-ELLEN-JANE-CARROLL",
             "I24",
@@ -40448,8 +40476,8 @@
         },
         {
           "id": "ellen-wedding",
-          "title": "A wedding at Young's Point",
-          "text": "On 27 April 1897 Ellen Jane Young married James Carroll, a farmer from Ennismore. The parish register names her parents Matthew Young and Mary; the mother's surname is difficult to read there. Emma Scollard was one of the witnesses. The civil register records the marriage in Smith Township.",
+          "title": "A wedding at Young’s Point",
+          "text": "Ellen married James Carroll, a farmer from Ennismore, on 27 April 1897. The parish register names her parents, Matthew and Mary Young, and lists Emma Scollard as a witness.",
           "personIds": [
             "P-ELLEN-JANE-CARROLL",
             "P-JAMES-CARROLL",
@@ -40468,8 +40496,8 @@
         },
         {
           "id": "ellen-sisters-signature",
-          "title": "Her brother's elder sister",
-          "text": "In August 1926, Ellen signed a sworn declaration for her younger brother William James Young. She described herself as his elder sister and gave her home as Youngs Point. Her married name, family names and locality connect this signature to the earlier wedding.",
+          "title": "A favor for her younger brother",
+          "text": "When William James Young registered his birth late in 1926, Ellen gave a sworn statement. She signed as Ellen Jane Carroll, listed Youngs Point as her home, and called herself his elder sister.",
           "personIds": [
             "P-ELLEN-JANE-CARROLL",
             "P-WILLIAM-JAMES-YOUNG"
@@ -40486,8 +40514,8 @@
         },
         {
           "id": "ellen-death-record",
-          "title": "The same family names in 1952",
-          "text": "Ellen died at a nursing home in Havelock on 5 October 1952. Her permanent home was still Youngs Point in Smith Township. Her son supplied husband James Carroll and parents Matthew Young and Mary Scollard. The certificate reports an 1858 birth, but the census and marriage give different ages; her birthday remains unresolved.",
+          "title": "A home at Youngs Point",
+          "text": "Ellen died at a nursing home in Havelock in October 1952. Her son gave her permanent home as Youngs Point and named James Carroll, Matthew Young and Mary Scollard. The surviving records differ on her age.",
           "personIds": [
             "P-ELLEN-JANE-CARROLL",
             "P-JAMES-CARROLL"
@@ -40504,12 +40532,13 @@
           }
         }
       ],
+      "excerpt": "Decades after her wedding, Ellen signed a declaration for her younger brother. Her signature connects the Young and Carroll names.",
       "relatedStoryIds": []
     },
     {
       "id": "H4-M-STORY-CUMMINGS-UNION",
       "title": "Richard and Elizabeth: a family takes root in Union",
-      "subtitle": "Richard Cummings and Elizabeth Robbins · 1774–1787",
+      "subtitle": "Walpole and Union · 1774–1787",
       "body": "Richard and Elizabeth married in Walpole before establishing a home in what became Union, Maine. A later family history describes Richard’s house, a barn fire and his work as a tanner. Their son Philip carries the family line toward Sherman and Lula Cummings.",
       "personIds": [
         "M-RICHARD-CUMMINGS-1750",
@@ -40527,8 +40556,8 @@
       "scenes": [
         {
           "id": "marriage",
-          "title": "A wedding in Walpole",
-          "text": "A published Walpole town-record transcription records Richard Cummins and Elisabeth Robins marrying on 8 March 1774. The 1903 family history uses the names Richard Cummings and Elizabeth Robbins but prints the year as 1794. The town transcription supports the earlier year; both readings remain visible.",
+          "title": "A Walpole wedding",
+          "text": "The Walpole town-record transcription puts Richard Cummings and Elizabeth Robbins’s wedding on 8 March 1774. The later family history gives 1794, though it places them together in Maine much earlier.",
           "personIds": [
             "M-RICHARD-CUMMINGS-1750",
             "M-ELIZABETH-ROBBINS"
@@ -40545,8 +40574,8 @@
         },
         {
           "id": "union",
-          "title": "A new home, then a barn fire",
-          "text": "The 1903 family history says Richard built the second house in Stirlington, later Union, in 1776, and his family joined him that fall. Two years later a barn fire destroyed much of the crops. The account also describes him as the town’s first hide tanner. These details are the family historian’s account of their early years in the settlement.",
+          "title": "A new house and a lost harvest",
+          "text": "The 1903 Cummings family history says Richard built the second house in Stirlington, later Union, in 1776, and that his family joined him that fall. Two years later a barn fire destroyed much of their crop. The history remembers Richard as the town’s first hide tanner.",
           "personIds": [
             "M-RICHARD-CUMMINGS-1750",
             "M-ELIZABETH-ROBBINS"
@@ -40562,8 +40591,8 @@
         },
         {
           "id": "philip",
-          "title": "Philip carries the family forward",
-          "text": "Richard and Elizabeth’s child list includes Philip, entry 177, born on 6 May 1787. Philip’s own account on page 202 names his son Ignatius Sherman. Sherman’s daughter Lula later married Henry Morey. The matching family entries connect this early Union household with the later Warren family.",
+          "title": "From Richard and Elizabeth to the Moreys",
+          "text": "The family history gives Richard and Elizabeth a son Philip, born in 1787. Philip’s son Ignatius Sherman was Lula Cummings’s father. Lula later married Henry Morey in Warren.",
           "personIds": [
             "M-RICHARD-CUMMINGS-1750",
             "M-PHILIP-CUMMINGS",
@@ -40582,12 +40611,13 @@
           }
         }
       ],
+      "excerpt": "Richard and Elizabeth married in Walpole. A family history remembers the house they built in what became Union and the fire that cost them much of a harvest.",
       "relatedStoryIds": []
     },
     {
       "id": "sherman-soldier-mail-carrier",
       "title": "Sherman Cummings: soldier and mail carrier",
-      "subtitle": "His service, work and the pension that continued to Mary J.",
+      "subtitle": "Maine · 1862–1928",
       "body": "Sherman Cummings enrolled in the 20th Maine in 1862. His service file records illness and a transfer, alongside absence reports whose outcome remains unexplained. Later census records find him carrying the mail in Warren. After his death, Mary J. received a widow’s pension, linking his military service with the family’s later life.",
       "personIds": [
         "I89",
@@ -40619,8 +40649,8 @@
       "scenes": [
         {
           "id": "sherman-company-return",
-          "title": "A private in Company E",
-          "text": "Sherman enrolled at Union, Maine, on 25 July 1862 for three years and mustered in at Portland on 29 August. His descriptive card records a Waldoboro-born farmer, 5 feet 10 inches tall, with blue eyes and dark hair. The name and Company E, 20th Maine unit connect these cards to the Sherman in Lula’s family records.",
+          "title": "A Waldoboro farmer joins the 20th Maine",
+          "text": "Sherman enrolled at Union in July 1862 and mustered in at Portland the next month. Company E’s descriptive card identifies him as a Waldoboro-born farmer, five feet ten inches tall, with blue eyes and dark hair.",
           "personIds": [
             "I89"
           ],
@@ -40638,8 +40668,8 @@
         },
         {
           "id": "sherman-smallpox-transfer",
-          "title": "Smallpox and a change of service",
-          "text": "A special muster dated 10 April 1863 records Sherman sick in a division hospital since 7 April with smallpox. Other cards continue to report sickness and absence. They place his transfer to the Invalid or Veteran Reserve Corps in September, while disagreeing on the precise day. The file also contains absence-without-leave and deserter-list reports. It does not explain his motives or show how those reports were resolved. His unit's battle history cannot stand in for his own whereabouts.",
+          "title": "Smallpox and a transfer",
+          "text": "The April 1863 muster places Sherman in a division hospital with smallpox. That September he transferred to the corps later known as the Veteran Reserve Corps. His file also contains absence and desertion reports whose outcome remains unknown.",
           "personIds": [
             "I89"
           ],
@@ -40656,7 +40686,7 @@
         {
           "id": "sherman-warren-mail-carrier",
           "title": "Carrying the mail in Warren",
-          "text": "The 25 June 1900 census records Sherman as a mail carrier in Warren. His household included wife Mary J., daughter Isa M. and boarder Eugene Tash. His reported August 1830 birth agrees with the year on his stone. Earlier and later family records also call him a laborer and a farmer, adding to the picture of his working life.",
+          "text": "In June 1900, Sherman lived in Warren with his wife Mary J., their daughter Isa and a boarder named Eugene Tash. The census gives his occupation as mail carrier. Family records from other years call him a laborer and a farmer.",
           "personIds": [
             "I89",
             "I90",
@@ -40676,8 +40706,8 @@
         },
         {
           "id": "sherman-pension-locators",
-          "title": "A pension on the payment rolls",
-          "text": "Sherman applied for an invalid pension in April 1879. The two indexes give different days—the 7th and the 17th—but agree on application 280091 and certificate 322572. His payment card records a $20 monthly rate in 1907, with payments on the reverse continuing through 1910. Its service line follows him from Company E, 20th Maine, to the Veteran Reserve Corps.",
+          "title": "His years on a pension",
+          "text": "Sherman applied for a pension in April 1879. A payment card shows a monthly rate of twenty dollars in 1907 and records continuing payments through 1910. It traces his service from the 20th Maine to the Veteran Reserve Corps.",
           "personIds": [
             "I89"
           ],
@@ -40694,8 +40724,8 @@
         },
         {
           "id": "sherman-shared-stone",
-          "title": "Remembered beside Mary J.",
-          "text": "Sherman died in Warren on 11 August 1910, according to his original civilian death return. The organization pension index records the same day. At Blake Cemetery, his name and years, 1830–1910, share a stone with Mary J.’s, 1850–1928. The inscription includes his military unit. Mary J.’s pension papers continue the family’s story after his death.",
+          "title": "Sherman’s name at Blake Cemetery",
+          "text": "Sherman died in Warren on 11 August 1910. At Blake Cemetery his name shares a stone with Mary J.’s. The inscription gives his years and his military unit.",
           "personIds": [
             "I89",
             "I90",
@@ -40719,8 +40749,8 @@
         },
         {
           "id": "mary-j-widow-payment",
-          "title": "Mary J. carries the story forward",
-          "text": "Mary J. applied for her widow’s pension on 2 September 1910. Her payment card records $12 a month beginning that day and a certificate dated 28 November. Later entries raise the rate to $30 in May 1920 and $40 in June 1928. The continuing card ends with her death on 17 August 1928, also recorded in Warren’s death table. The payment cards survive here; the full supporting claim papers remain to be found.",
+          "title": "Mary J.’s pension continues",
+          "text": "Mary J. applied for a widow’s pension less than a month after Sherman died. It began at twelve dollars a month in 1910 and had risen to forty by June 1928. The card closes with her death on 17 August of that year.",
           "personIds": [
             "I90",
             "I89",
@@ -40741,13 +40771,14 @@
           }
         }
       ],
+      "excerpt": "Sherman Cummings survived smallpox during the Civil War and later carried mail in Warren. After his death, Mary J. received a widow’s pension.",
       "relatedStoryIds": []
     },
     {
       "id": "lucy-blodgett-blue-hill",
       "title": "Lucy Blodgett's Blue Hill family",
-      "subtitle": "A wedding, a remembered house and a teacher's former pupil",
-      "body": "Lucy, the sister of William Blodgett, married Robert Johnson and made a home in Blue Hill. The town transcription records their 7 April 1811 intention, while two family histories report a 15 April wedding. Its separate marriages section gives 3 December 1811; the wedding-day conflict remains visible. Historian R. A. F. Candage remembered their altered house and a humorous hay-cart story about Robert. He also knew their son Captain Samuel and Samuel's wife Susan, who had taught him as a boy. Susan’s original death return now records her death at West Bath in 1895 and names the same parents. A Maine Masonic card and an 1886 institutional death list now report Samuel’s death on 26 October 1885. The card’s exact birthday and shipmaster occupation identify him as this family’s captain.",
+      "subtitle": "Blue Hill, Maine · 1811–1895",
+      "body": "Lucy and her brother William grew up in the Penobscot Blodgett family. After she married Robert Johnson, she made her home in Blue Hill. The historian R. A. F. Candage remembered their house and knew their son Samuel and his wife, Susan Treworgy.",
       "personIds": [
         "P-LUCY1789",
         "P-ROBERT-JOHNSON-LUCY",
@@ -40767,8 +40798,8 @@
       "scenes": [
         {
           "id": "lucy-april-intention",
-          "title": "Three dates around one marriage",
-          "text": "The intention to marry was recorded on 7 April 1811. Candage’s local history and Limeburner’s family history report a wedding on 15 April. A different section of the town transcription lists Robert Johnson of Bluehill and Lucy Johnson Blodgett on 3 December 1811. Its heading identifies marriages performed by Philip Spaulding. The matching names and locality point to the same couple. The intention is a separate event; the two reported wedding days conflict. Both remain visible while the original entry is sought. The records do not explain the difference or establish a second ceremony.",
+          "title": "Lucy and Robert in Blue Hill",
+          "text": "Lucy Blodgett and Robert Johnson declared their intention to marry on 7 April 1811. Two histories put their wedding on 15 April, while a transcription of the town’s marriage entries gives 3 December. The couple made their home in Blue Hill.",
           "personIds": [
             "P-LUCY1789",
             "P-ROBERT-JOHNSON-LUCY"
@@ -40786,8 +40817,8 @@
         },
         {
           "id": "lucy-house-hay",
-          "title": "A house and a quick answer",
-          "text": "Candage described Lucy and Robert's house as a one-story home enlarged with an overhanging upper story. It had already been demolished by the time his account appeared in 1905. He also retold a haying anecdote: Robert boasted he could stack hay as fast as two men pitched it. A jolt tipped him and half the load off the cart. Asked why he was down there, he answered, “After more hay, sir!” This is a remembered family story, preserved as Candage told it.",
+          "title": "The house and the hay cart",
+          "text": "Blue Hill historian R. A. F. Candage remembered Lucy and Robert’s one-story house, which had been enlarged with an overhanging second floor. He also told how Robert once boasted that he could stack hay as fast as two men could pitch it. A jolt tipped him and half the load off the cart. Asked what he was doing on the ground, Robert answered, “After more hay, sir!”",
           "personIds": [
             "P-LUCY1789",
             "P-ROBERT-JOHNSON-LUCY"
@@ -40803,8 +40834,8 @@
         },
         {
           "id": "lucy-captain-teacher",
-          "title": "A sea captain and a teacher",
-          "text": "Lucy and Robert's son Samuel became a sea captain in the coastal, West Indies and European trades. His wife Susan Mary Treworgy had taught Candage in Blue Hill's Tide Mill district. The historian wrote that he knew them both. He reported that a Confederate cruiser captured Samuel and burned his vessel during the Civil War. He also recorded the death of their son Edwin at sea in January 1863. The passage gives no vessel name and does not tie Edwin's death to that capture.",
+          "title": "The sea captain and the schoolteacher",
+          "text": "Lucy’s son Samuel commanded ships trading along the coast, in the West Indies and in Europe. His wife, Susan Mary Treworgy, taught in Blue Hill’s Tide Mill district. Candage was one of her pupils. He remembered that a Confederate cruiser burned Samuel’s vessel and that the couple lost their son Edwin at sea in January 1863.",
           "personIds": [
             "P-SAMUEL-BLODGETT-JOHNSON",
             "P-SUSAN-MARY-TREWORGY",
@@ -40822,8 +40853,8 @@
         },
         {
           "id": "samuel-membership-death",
-          "title": "A small card closes a gap",
-          "text": "A Maine Masonic membership card names Lucy’s son as Samuel B. Johnson, a shipmaster born in Blue Hill on 30 October 1812. His name, exact birthday, birthplace and occupation connect it to the captain in the family histories. It records initiation on 5 May 1865 and calls him a charter member of Lodge 187, Ira Berry. The card gives his death as 26 October 1885. The 1886 proceedings also list Samuel B. Johnson of that lodge with an October 26 death during the reporting year ending 1 March 1886. The two institutional records agree on his death date; neither says where he died.",
+          "title": "Samuel returns to the records in Blue Hill",
+          "text": "A Masonic membership card records Samuel B. Johnson as a Blue Hill-born shipmaster. He joined in 1865 and was a charter member of the Ira Berry lodge. The card and the lodge proceedings give 26 October 1885 as the date of his death.",
           "personIds": [
             "P-SAMUEL-BLODGETT-JOHNSON",
             "P-LUCY1789"
@@ -40842,8 +40873,8 @@
         },
         {
           "id": "susan-west-bath-death",
-          "title": "Susan's death in West Bath",
-          "text": "Lucy’s daughter-in-law Susan died at West Bath on 22 December 1895. The original return describes her as a 75-year-old widow and housewife, born in Blue Hill, daughter of Joseph Treworgy and Susan Dorr. These details connect her later record to the teacher Candage remembered. Her recorded widowhood agrees with Samuel’s membership card, which reports his death ten years earlier, on 26 October 1885. The two records now supply dates that Candage said he did not know.",
+          "title": "Susan’s last years",
+          "text": "Susan died in West Bath on 22 December 1895, ten years after Samuel. Her death return describes a seventy-five-year-old widow born in Blue Hill to Joseph Treworgy and Susan Dorr.",
           "personIds": [
             "P-SUSAN-MARY-TREWORGY",
             "P-SAMUEL-BLODGETT-JOHNSON",
@@ -40863,12 +40894,15 @@
           }
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "A Blue Hill historian remembered Lucy and Robert’s house, Robert’s tumble off a hay cart, and the schoolteacher who married their son.",
+      "relatedStoryIds": [
+        "samuel-johnson-dunkirk"
+      ]
     },
     {
       "id": "H5-M-STORY-ISAAC-WILL",
-      "title": "Isaac’s will: land, a chest and a family’s work",
-      "subtitle": "Three generations in a 1677 estate",
+      "title": "What Isaac Cummings left his grandson",
+      "subtitle": "Massachusetts · 1677",
       "body": "A heifer, a chest, books and a share of the crops: Isaac Cummings’s will records what he wanted his grandson to receive. The estate also names his sons and lists the tools, livestock and household goods left behind. The story follows the published court-file transcription; the handwritten file remains a future source.",
       "personIds": [
         "M-ISAAC-CUMMINGS-1601",
@@ -40881,8 +40915,8 @@
       "scenes": [
         {
           "id": "three-isaacs",
-          "title": "Three people named Isaac",
-          "text": "Three generations share the name Isaac in the will: the grandfather making it, his son and his grandson. The youngest Isaac was to receive a heifer, a small sow, the corn and flax he had planted, a chest and books. Another ten pounds would become payable when he reached seventeen.",
+          "title": "The crops his grandson had planted",
+          "text": "Three generations named Isaac appear in the will. The youngest, the grandson, was to receive a heifer, a small sow, a chest, books, and the corn and flax he had planted. Ten pounds would be paid when he turned seventeen.",
           "personIds": [
             "M-ISAAC-CUMMINGS-1601",
             "M-ISAAC-CUMMINGS-1633"
@@ -40898,8 +40932,8 @@
         },
         {
           "id": "home-and-duties",
-          "title": "A home with duties attached",
-          "text": "Isaac named his son John executor and left him the house and about forty acres, with the land supporting the promised legacies. This was the founder’s son, distinct from the later John born in 1666. The will is dated 8 May 1677. An inventory dated 22 May already calls Isaac deceased, placing his death between those dates.",
+          "title": "John inherits the house and land",
+          "text": "Isaac named his son John executor and left him the house and about forty acres. The estate was to cover the sums Isaac promised the rest of the family. He signed the will on 8 May 1677. An inventory dated 22 May already calls him deceased.",
           "personIds": [
             "M-ISAAC-CUMMINGS-1601",
             "M-ISAAC-CUMMINGS-1633"
@@ -40915,8 +40949,8 @@
         },
         {
           "id": "everyday-things",
-          "title": "The things left behind",
-          "text": "The inventory moves through the household and its work: beds and linen, clothing, kitchenware and books; hoes, forks, a saw and an axe; cattle and swine. The house and about forty acres formed part of an estate valued at £166 1s. 6d., with debts of about £19 16s. 5d. The list preserves a practical picture of what the family owned.",
+          "title": "What the household used",
+          "text": "The inventory lists beds and linen, clothes, books and kitchenware. There were hoes, forks, a saw and an axe, as well as cattle and swine. Along with the land and house, they made up an estate worth a little over 166 pounds before debts.",
           "personIds": [
             "M-ISAAC-CUMMINGS-1601"
           ],
@@ -40930,12 +40964,13 @@
           }
         }
       ],
+      "excerpt": "Isaac left his grandson a heifer, a chest, books, and the crops the boy had planted. The list gives a glimpse of the family’s daily work.",
       "relatedStoryIds": []
     },
     {
       "id": "samuel-johnson-dunkirk",
       "title": "The night Samuel lost the Dunkirk",
-      "subtitle": "Lucy Blodgett's son and a Civil War encounter at sea · 1862",
+      "subtitle": "Atlantic Ocean · 1862",
       "body": "Blue Hill historian Candage remembered that Lucy Blodgett's son Captain Samuel had been captured and his vessel burned by a Confederate cruiser. Contemporary records now strongly identify that vessel as the brig Dunkirk. Samuel's own sworn account tells how the voyage ended, how the crew survived, and how he reached Liverpool. The exact name, Maine county and distinctive incident support the match; the claims summary's printed place name Blackhill remains a spelling caveat.",
       "personIds": [
         "P-LUCY1789",
@@ -40951,8 +40986,8 @@
       "scenes": [
         {
           "id": "dunkirk-night-capture",
-          "title": "A voyage to Lisbon ends in fire",
-          "text": "Dunkirk left New York in late September 1862 carrying flour and staves to Lisbon. At about 7:30 on the evening of 7 October, Samuel saw another vessel approach. It fired a gun. An armed party boarded his brig and declared it a prize of the Confederate cruiser Alabama.\n\nAround nine that night, he collected a few belongings while the boarding crew broke up the cabin furniture and set it alight. Nine people, including Samuel, left the brig. He watched it burn.",
+          "title": "A gunshot off the Dunkirk",
+          "text": "The brig Dunkirk left New York in late September 1862 with flour and staves bound for Lisbon. On the evening of 7 October, a vessel came up alongside and fired a gun. In Samuel’s sworn account, an armed party boarded and declared his brig a prize of the Confederate cruiser Alabama. Around nine that night, Samuel gathered a few belongings while the boarding party broke up the cabin furniture and set it alight. Nine people left the Dunkirk. Samuel watched his ship burn.",
           "personIds": [
             "P-SAMUEL-BLODGETT-JOHNSON"
           ],
@@ -40968,8 +41003,8 @@
         },
         {
           "id": "dunkirk-prisoners-liverpool",
-          "title": "Prisoners, then a passage to Liverpool",
-          "text": "Samuel described three days and nights in irons on Alabama's deck, often wet from rain and spray. He and the surviving prisoners were transferred to the merchant ship Tonawanda. Released on 13 October, that ship carried them to Liverpool.\n\nThis historical engraving pictures Alabama leaving Tonowanda, as the print spells the name. It gives us a period view of the ships. Samuel and his family are not identified in the picture.",
+          "title": "Three nights on deck",
+          "text": "Samuel said he spent three days and nights in irons on the Alabama’s deck, often wet from rain and spray. He and the other prisoners were transferred to the merchant ship Tonawanda. Released on 13 October, he continued aboard it to Liverpool.",
           "personIds": [
             "P-SAMUEL-BLODGETT-JOHNSON"
           ],
@@ -40985,8 +41020,8 @@
         },
         {
           "id": "dunkirk-oath-losses",
-          "title": "His account became part of a larger record",
-          "text": "On 28 October, the day after reaching Liverpool, Samuel gave his sworn account to the United States consul. Four years later a government summary named Samuel B. Johnson of Hancock County, Maine, as Dunkirk's master and listed his claim for $1,514.64 in losses. It records a claim, not a payment.\n\nThe summary prints his home as Blackhill. The exact name, county and unusual capture closely match Candage's Blue Hill captain. A one-day disagreement about departure is kept in the source notes. Nothing here connects the capture to his son Edwin's death at sea in January 1863.",
+          "title": "Samuel tells the consul what happened",
+          "text": "On 28 October, the day after he reached Liverpool, Samuel gave his sworn account to the United States consul. A government summary later put his claim for losses at $1,514.64. The summary prints his home as Blackhill. His name, Hancock County, and the details of the capture closely match the captain from Blue Hill remembered by R. A. F. Candage.",
           "personIds": [
             "P-SAMUEL-BLODGETT-JOHNSON"
           ],
@@ -41002,12 +41037,15 @@
           }
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "In his own sworn account, Captain Samuel Johnson tells how an armed party boarded his brig, set it alight, and held him aboard the Alabama.",
+      "relatedStoryIds": [
+        "lucy-blodgett-blue-hill"
+      ]
     },
     {
       "id": "H7-P-STORY-MARY-RODDY",
-      "title": "Mary Isabel’s wedding and final months",
-      "subtitle": "A teacher’s October wedding and her mother’s December death report, 1938.",
+      "title": "Mary Isabel Buchanan’s wedding and final months",
+      "subtitle": "Youngs Point and Peterborough, Ontario · 1938",
       "body": "Mary Isabel Buchanan was Katherine MacPherson and John Robert Buchanan’s daughter. Her 1911 birth return places the family at 525 Patterson Street. By October 1938, Mary was recorded as a teacher from Youngs Point. She married Thomas Francis Roddy, a farmer from Colbourne, on 8 October. On 20 December she died at St Joseph’s Hospital in Peterborough, eight days after her 27th birthday. Her mother, recorded as Mrs Walter Young of Youngs Point, provided the death information.",
       "personIds": [
         "P-MARY-ISABEL-BUCHANAN",
@@ -41024,8 +41062,8 @@
       "scenes": [
         {
           "id": "mary-teacher-wedding",
-          "title": "A teacher married a farmer",
-          "text": "The 8 October 1938 marriage return records Mary Isabel Buchanan as a 26-year-old teacher from Youngs Point. Her husband was Thos. Francis Roddy, 27, a farmer from Colbourne. Both were Catholic. The 13 October stamp records receipt, not the wedding date.",
+          "title": "The teacher from Youngs Point",
+          "text": "Mary Isabel Buchanan was twenty-six and working as a teacher when she married Thomas Francis Roddy on 8 October 1938. Mary lived in Youngs Point. Francis was a twenty-seven-year-old farmer from Colbourne.",
           "personIds": [
             "P-MARY-ISABEL-BUCHANAN",
             "P-THOMAS-FRANCIS-RODDY"
@@ -41041,8 +41079,8 @@
         },
         {
           "id": "mary-mother-death-report",
-          "title": "Her mother supplied the family details",
-          "text": "Mary died at St Joseph’s Hospital, Peterborough, on 20 December 1938. The certificate repeats 12 December 1911 as her birthday and names John R. Buchanan and Katherine MacPherson as her parents. The informant Mrs Walter Young is explicitly identified as her mother. Mary’s permanent home was Vernonville P.O., Haldimand; the hospital was her place of death.",
+          "title": "Her mother gives the details in December",
+          "text": "Mary died at St Joseph’s Hospital in Peterborough on 20 December, eight days after her twenty-seventh birthday. Her mother, Katherine MacPherson, gave the details for the death certificate under her married name, Mrs Walter Young.",
           "personIds": [
             "P-MARY-ISABEL-BUCHANAN",
             "P-KATHERINE-MAY-MACPHERSON"
@@ -41058,8 +41096,8 @@
         },
         {
           "id": "mary-family-marker",
-          "title": "A shared family marker",
-          "text": "At Saint Marys Roman Catholic Cemetery in Youngs Point, the shared marker names Mary Isabel Buchanan, wife of Francis Roddy, 1911–1938. The wedding now supplies her husband’s fuller name, and her birth and death certificates supply exact dates. The 1931 census’s different reported age remains visible in her profile.",
+          "title": "Her name at Youngs Point",
+          "text": "At Saint Marys Roman Catholic Cemetery, Mary’s name appears on the family marker beside Walter and Katherine. It gives her years as 1911–1938 and remembers her as the wife of Francis Roddy.",
           "personIds": [
             "P-MARY-ISABEL-BUCHANAN",
             "P-THOMAS-FRANCIS-RODDY",
@@ -41078,12 +41116,13 @@
           }
         }
       ],
+      "excerpt": "Mary Buchanan, a teacher from Youngs Point, married Francis Roddy in October. Two months later she died in Peterborough at twenty-seven.",
       "relatedStoryIds": []
     },
     {
       "id": "H7-M-STORY-ARTHUR-BERNICE",
       "title": "Arthur and Bernice: Boston to Maine",
-      "subtitle": "Working lives, children and a signed registration · 1913–1917",
+      "subtitle": "Boston and midcoast Maine · 1913–1917",
       "body": "Arthur Philbrook and Bernice Morey were Gladys Philbrook’s parents. The couple’s Boston marriage record lists Arthur as a hospital nurse and Bernice as a saleswoman. Both gave 11 Cottage Terrace as their address. Three years later Gladys’s birth card places her birth in Union, Maine, and describes Arthur as a farmer residing in Appleton. The documents preserve these moments without telling us how the couple met or why they changed homes and work. In June 1917 Arthur signed a draft card at Appleton, giving his full name as Arthur Lyman and reporting a wife and two young children dependent on him. The card records registration, not military service.",
       "personIds": [
         "I66",
@@ -41099,8 +41138,8 @@
       "scenes": [
         {
           "id": "arthur-bernice-boston",
-          "title": "A nurse and a saleswoman marry",
-          "text": "On 23 April 1913 Arthur L. Philbrook, 24, and Bernice E. Morey, 17, married in Boston. He was a hospital nurse; she was a saleswoman. Both reported 11 Cottage Terrace. Their parents’ names connect the register entry to the Philbrook and Morey families in this tree.",
+          "title": "A nurse and a saleswoman in Boston",
+          "text": "When Arthur Philbrook and Bernice Morey married in Boston in April 1913, he was a hospital nurse and she was a saleswoman. He was twenty-four, she was seventeen, and both gave 11 Cottage Terrace as their address.",
           "personIds": [
             "I66",
             "I67"
@@ -41116,8 +41155,8 @@
         },
         {
           "id": "gladys-birth-maine",
-          "title": "Gladys is born in Union",
-          "text": "Gladys M. Philbrook was born in Union on 24 September 1916. Her birth return names Arthur and Bernice, gives their Maine birthplaces and calls Arthur a farmer living in Appleton. It says Gladys was their second child. The card reached the town clerk the next day.",
+          "title": "Back in Maine with two children",
+          "text": "Their second child, Gladys, was born in Union in September 1916. By then the family lived in Appleton and Arthur was working as a farmer.",
           "personIds": [
             "I66",
             "I67",
@@ -41131,12 +41170,12 @@
             "alt": "Complete original birth card for Gladys M. Philbrook, 24 September 1916",
             "caption": "The birth was on 24 September; the clerk received the return on 25 September. These dates describe separate events."
           },
-          "textTemplate": "Gladys M. Philbrook was born in Union on 24 September 1916. Her birth return names Arthur and Bernice, gives their Maine birthplaces and calls Arthur a farmer living in Appleton. It says Gladys was their second child. The card reached the town clerk the next day. {{family: I59}}"
+          "textTemplate": "Their second child, Gladys, was born in Union in September 1916. By then the family lived in Appleton and Arthur was working as a farmer. {{family: I59}}"
         },
         {
           "id": "arthur-signed-registration",
-          "title": "Arthur signs at Appleton",
-          "text": "On 5 June 1917 Arthur Lyman Philbrook registered at Appleton. He described himself as a self-employed farmer with a wife and two children under 12 dependent on him. His signed card reports 29 July 1888 as his birthday. That date agrees with the later family register and replaces the earlier approximate year.",
+          "title": "Arthur signs the draft register",
+          "text": "When Arthur registered for the draft in Appleton in June 1917, he described himself as a self-employed farmer supporting a wife and two children. The card gives his full name as Arthur Lyman Philbrook and records his birth date as 29 July 1888.",
           "personIds": [
             "I66",
             "I67"
@@ -41152,13 +41191,14 @@
           }
         }
       ],
+      "excerpt": "When they married in Boston, Arthur worked at a hospital and Bernice in sales. Three years later, they were raising children in Maine.",
       "bodyTemplate": "Arthur Philbrook and Bernice Morey were Gladys Philbrook’s parents. {{family: I59}} The couple’s Boston marriage record lists Arthur as a hospital nurse and Bernice as a saleswoman. Both gave 11 Cottage Terrace as their address. Three years later Gladys’s birth card places her birth in Union, Maine, and describes Arthur as a farmer residing in Appleton. The documents preserve these moments without telling us how the couple met or why they changed homes and work. In June 1917 Arthur signed a draft card at Appleton, giving his full name as Arthur Lyman and reporting a wife and two young children dependent on him. The card records registration, not military service.",
       "relatedStoryIds": []
     },
     {
       "id": "H8-B-STORY-MOREY-SISTERS",
       "title": "Bernice and Goldie: the Morey sisters",
-      "subtitle": "Two birth returns and a family on Cedar Street · 1896–1900",
+      "subtitle": "Warren and Rockland, Maine · 1896–1900",
       "body": "Before Bernice Morey married Arthur Philbrook, she and her younger sister Goldie lived with Henry and Lula Morey. The older girl’s birth card names her Eliza B.; later records call her Bernice E., but the same parents and exact 27 February 1896 birthday connect those names. Goldie’s original card records a Rockland birth on 28 January 1899 and calls her the second child. In 1900 the two girls are together at 33 Cedar Street. The documents establish the sisters while preserving their different name forms.",
       "personIds": [
         "I67",
@@ -41176,8 +41216,8 @@
       "scenes": [
         {
           "id": "older-morey-birth",
-          "title": "The first daughter’s birth",
-          "text": "At Warren on 27 February 1896, a birth return names Eliza B. Morey, first child of Henry E. Morey and Lula M. Cummings. The later Bernice E. (Morey) family entry and Bernice Philbrook Social Security record give exactly that birthday. Her parents and the matching dates connect the birth card to Bernice’s later life.",
+          "title": "The baby named Eliza B.",
+          "text": "Henry and Lula Morey’s first child was born in Warren on 27 February 1896. Her birth return calls her Eliza B. The same birthday appears in later records under the name Bernice.",
           "personIds": [
             "I67",
             "I81",
@@ -41196,8 +41236,8 @@
         },
         {
           "id": "younger-morey-birth",
-          "title": "Goldie arrives in Rockland",
-          "text": "Goldie B. was born at Rockland on 28 January 1899. Her card calls her the second child, names her father Edson Morey and mother Lulu Cummings, and repeats the same Deer Isle and Cape Elizabeth parental birthplaces. These controls connect the family despite shortened and variant parent names.",
+          "title": "Goldie arrives three years later",
+          "text": "Goldie was born in Rockland in January 1899. Her birth card calls her the second child and records her parents as Edson Morey and Lulu Cummings, variants of the names used in the family’s other records.",
           "personIds": [
             "M-GOLDIE-B-MOREY",
             "I81",
@@ -41215,8 +41255,8 @@
         },
         {
           "id": "morey-cedar-household",
-          "title": "Both girls on Cedar Street",
-          "text": "The 1900 census places Henry E., Lula M., Bernice E., four, and Goldie M., one, at 33 Cedar Street in Rockland. Both girls are explicitly Henry’s daughters. Their reported February 1896 and January 1899 birth months agree with the two original cards. Lula reported two children born and two living.",
+          "title": "Both girls at 33 Cedar Street",
+          "text": "In 1900, the census found Henry, Lula, four-year-old Bernice and one-year-old Goldie together at 33 Cedar Street in Rockland. Lula told the census taker she had two children born and two living.",
           "personIds": [
             "I67",
             "M-GOLDIE-B-MOREY",
@@ -41235,13 +41275,17 @@
           }
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "Bernice and Goldie grew up on Cedar Street. The older girl appears under a different name on her birth card.",
+      "relatedStoryIds": [
+        "H7-M-STORY-ARTHUR-BERNICE",
+        "josephine-cummings-family"
+      ]
     },
     {
       "id": "H8-STORY-JOHN-LUCY",
-      "title": "John and Lucy: the family behind the names",
-      "subtitle": "William Blodgett’s brother and his family · 1831–1832",
-      "body": "John Blodgett was William’s brother, a child of Captain Seth and Lucy Johnson in the town register. Grace Limeburner’s 1933 history describes his wife Lucy Perkins and eleven children. Its account records several family deaths in 1831–1832. Following each name and date carefully keeps father John, son John Jr. and son Simeon distinct. The story rests on a later family history; it does not name their ship or explain the losses.",
+      "title": "John and Lucy Blodgett’s family losses",
+      "subtitle": "Penobscot, Maine · 1831–1832",
+      "body": "John, the son of Captain Seth and Lucy Johnson, married Lucy Perkins. Grace Limeburner’s family history names their eleven children and recounts the losses the family suffered in 1831 and 1832.",
       "personIds": [
         "I11",
         "P-JOHN1781",
@@ -41256,8 +41300,8 @@
       "scenes": [
         {
           "id": "john-1781-family",
-          "title": "William’s brother, John",
-          "text": "The Penobscot family register lists John Blodget, born 14 June 1781, between William and John King. They are separate children of Captain Seth and Lucy Johnson. The 1933 history repeats John’s exact birthday and names his wife Lucy Perkins.",
+          "title": "John and Lucy Perkins",
+          "text": "John was born in 1781, one of Captain Seth and Lucy Johnson Blodgett’s eight children. Grace Limeburner’s family history names his wife, Lucy Perkins, and lists their eleven children.",
           "personIds": [
             "I11",
             "P-JOHN1781"
@@ -41274,8 +41318,8 @@
         },
         {
           "id": "john-family-1831",
-          "title": "Lucy and the younger John",
-          "text": "The family history reports Lucy Perkins’s death on 18 April 1831. The next month, their son John Jr. died at sea on 20 May. He had been born 30 March 1812. The younger John’s death belongs to 1831; his father was a different man.",
+          "title": "A mother and son die a month apart",
+          "text": "Limeburner reports that Lucy died on 18 April 1831. The next month, their nineteen-year-old son John Jr. died at sea.",
           "personIds": [
             "P-LUCY-PERKINS-JOHN1781",
             "P-JOHN-JR1812",
@@ -41292,8 +41336,8 @@
         },
         {
           "id": "john-simeon-1832",
-          "title": "A father and son in the 1832 account",
-          "text": "The book dates father John’s loss at sea to 21 September 1832. It says Simeon was lost with his father; a later entry gives Simeon’s drowning on that same day. It supplies no birthday for Simeon and no name for their vessel. Those gaps remain part of the story.",
+          "title": "John and Simeon are lost at sea",
+          "text": "In September of the following year, the book records another loss at sea. This time it was the father, John, and another son, Simeon. The family history gives the day as 21 September 1832 and leaves their vessel unnamed.",
           "personIds": [
             "P-JOHN1781",
             "P-SIMEON-JOHN1781"
@@ -41308,12 +41352,13 @@
           }
         }
       ],
+      "excerpt": "A family history records the deaths of Lucy Perkins, her husband John, and two of their sons in less than eighteen months.",
       "relatedStoryIds": []
     },
     {
       "id": "H9-STORY-DYER-BOSTON-MAINE",
       "title": "The Dyers: Montville, Boston and a return to Maine",
-      "subtitle": "Alonzo D. Dyer and his son Alonzo Henry Hale · 1850–1910",
+      "subtitle": "Montville, Boston and Unity · 1850–1910",
       "body": "Alonzo D. Dyer appears as a child in Montville and later as a machinist in Boston. His son Alonzo Henry Hale was born there in 1875 and lost his father before turning three. By 1910 the younger Alonzo was living in Montville and marrying Inez Gould in Unity.",
       "personIds": [
         "I75",
@@ -41336,8 +41381,8 @@
       "scenes": [
         {
           "id": "dyer-montville-census1850",
-          "title": "Alonzo’s childhood in Montville",
-          "text": "In 1850 Henry Dyer, a 42-year-old farmer, and Mary B., 37, shared a Montville household with young Alonzo D. His later death record names Henry and Mary as his parents and Montville as his birthplace. The census handwriting gives Alonzo’s age as two; the index reads zero, while the family tree’s reported 7 March 1847 birthday would make him three. That age difference remains unresolved.",
+          "title": "Alonzo grows up in Montville",
+          "text": "In 1850, Henry and Mary Dyer lived in Montville with young Alonzo. Henry farmed, and Alonzo’s later death record names Montville as his birthplace. The family tree’s reported birthday and the census age differ by about a year.",
           "personIds": [
             "I75",
             "I85",
@@ -41356,8 +41401,8 @@
         },
         {
           "id": "dyer-boston-birth",
-          "title": "A long name in the Boston register",
-          "text": "Alonzo Henry Hale Dyer was born in Boston on 23 September 1875. The register names his father as Alonzo D., a machinist born in Montville, Maine, and his mother as Annie, born in Lincolnville. The long name distinguishes this son from his father while preserving both parents’ Maine connections.",
+          "title": "A son born in Boston",
+          "text": "By September 1875, Alonzo was a machinist in Boston. He and Annie, who had been born in Lincolnville, welcomed a son named Alonzo Henry Hale Dyer.",
           "personIds": [
             "I75",
             "I76",
@@ -41374,8 +41419,8 @@
         },
         {
           "id": "dyer-father-1878",
-          "title": "His father died before his third birthday",
-          "text": "The elder Alonzo D. died in Boston on 17 July 1878, aged 31, from tuberculosis. His death entry again identifies a Montville-born machinist and names his parents Henry and Mary. Alonzo Henry Hale was still two.",
+          "title": "The elder Alonzo dies at thirty-one",
+          "text": "Alonzo died of tuberculosis in Boston in July 1878. His son, also named Alonzo, was still two years old.",
           "personIds": [
             "I75",
             "I76",
@@ -41395,8 +41440,8 @@
         },
         {
           "id": "dyer-unity-wedding",
-          "title": "The next generation marries in Unity",
-          "text": "On 23 July 1910, Alonzo H. H. Dyer married Inez E. Gould in Unity, Maine. He was a millman living in Montville; she lived in Unity. The return names his parents as Alonzo D. Dyer and Annie A. Philbrick, and hers as Roscoe P. Gould and Amy A. Bennett. This wedding begins the next Dyer household followed in the family tree.",
+          "title": "The younger Alonzo returns to Maine",
+          "text": "In July 1910, Alonzo Henry Hale Dyer, a mill worker living in Montville, married Inez Gould in Unity. The marriage return gives his mother’s full name, Annie A. Philbrick.",
           "personIds": [
             "I64",
             "I65",
@@ -41415,12 +41460,15 @@
           }
         }
       ],
-      "relatedStoryIds": []
+      "excerpt": "A machinist from Maine became a father in Boston. His son later returned to Maine and married Inez Gould in Unity.",
+      "relatedStoryIds": [
+        "alonzo-dyer-two-records"
+      ]
     },
     {
       "id": "alonzo-dyer-two-records",
-      "title": "Alonzo Dyer: a life in two records",
-      "subtitle": "Maine family beginnings and a later military burial · 1922–1948",
+      "title": "Alonzo Dyer’s service and burial",
+      "subtitle": "Thorndike, Maine · Long Island, New York",
       "body": "Alonzo D. Dyer was LeRoy Dyer’s younger brother. His original birth return names Alonzo Dyer and Inez E. Gould as his parents. A later Army cemetery form records his death on active duty in 1944 and his interment in New York in 1948. Read the two documents together to follow the events and keep the dates distinct.",
       "personIds": [
         "M-ALONZO-D-DYER",
@@ -41436,8 +41484,8 @@
       "scenes": [
         {
           "id": "alonzo-thorndike-birth",
-          "title": "The sixth child, born in Thorndike",
-          "text": "Alonzo D. Dyer was born on 13 July 1922 in Thorndike, Maine. The birth return names his father, Alonzo Dyer, and his mother, Inez E. Gould, and records him as the sixth child. Those are also the parents named in his older brother LeRoy’s marriage record. The two records place Alonzo in the Dyer family shown in this tree.",
+          "title": "LeRoy’s younger brother",
+          "text": "Alonzo Dyer was born in Thorndike on 13 July 1922. His birth return names Alonzo Dyer and Inez Gould as his parents and calls him their sixth child.",
           "personIds": [
             "M-ALONZO-D-DYER",
             "I58",
@@ -41456,8 +41504,8 @@
         },
         {
           "id": "alonzo-army-death",
-          "title": "A death during World War II",
-          "text": "By World War II, Alonzo was serving in the United States Army. His cemetery form records his rank as Pfc. and marks that he died on active duty. The date-of-death columns read 8 September 1944. Alonzo was 22. The same form repeats his exact 13 July 1922 birthday. It does not identify the circumstances or exact place of his death.",
+          "title": "Death on active duty",
+          "text": "Alonzo served in the Army as a private first class. The military cemetery form records that he died on active duty on 8 September 1944, aged twenty-two. The circumstances and place of his death remain unknown.",
           "personIds": [
             "M-ALONZO-D-DYER"
           ],
@@ -41472,8 +41520,8 @@
         },
         {
           "id": "alonzo-later-interment",
-          "title": "A later burial in New York",
-          "text": "The form records Alonzo’s interment at Long Island National Cemetery on 21 October 1948, more than four years after his death. His grave is recorded as section H, number 9045. Its remarks say that the remains were returned from Champigneul-Chalons-Sur-Marne. That return location is part of the burial history. The record does not say that it was the place where Alonzo died.",
+          "title": "Burial on Long Island",
+          "text": "Alonzo was buried at Long Island National Cemetery on 21 October 1948, in section H, grave 9045. The cemetery form says his remains were returned from Champigneul-Chalons-Sur-Marne.",
           "personIds": [
             "M-ALONZO-D-DYER"
           ],
@@ -41487,12 +41535,13 @@
           }
         }
       ],
+      "excerpt": "LeRoy’s younger brother died on active duty at twenty-two. He was buried on Long Island four years later.",
       "relatedStoryIds": []
     },
     {
       "id": "irving-philbrook-records",
-      "title": "Irving Philbrook: an Appleton son in wartime records",
-      "subtitle": "A family census, an enlistment index and a later interment · 1940–1948",
+      "title": "Irving Philbrook, from Appleton to the Army",
+      "subtitle": "Appleton, Maine · 1940–1948",
       "body": "Irving A. Philbrook was Gladys Philbrook Dyer’s younger brother. The family census places him at home in Appleton at fourteen. Military records then supply a 1944 enlistment, his 1945 death and a separate 1948 interment. These three pages follow the records and preserve the differing date attached to the family tree.",
       "personIds": [
         "M-IRVING-A-PHILBROOK",
@@ -41511,8 +41560,8 @@
       "scenes": [
         {
           "id": "irving-appleton-home",
-          "title": "Fourteen at home in Appleton",
-          "text": "On 10 May 1940, the census enumerator recorded Arthur and Bernice Philbrook with several of their children in Appleton, Maine. Irving appears as Irvin, their son, aged fourteen. The family had lived in the same house in 1935. Gladys, his older sister, had already married LeRoy Dyer. Her marriage return names Arthur Philbrook and Bernice Morey as her parents, connecting the two households.",
+          "title": "Fourteen in Appleton",
+          "text": "In May 1940, Irving appears as fourteen-year-old Irvin in Arthur and Bernice Philbrook’s household. His older sister Gladys had already married LeRoy Dyer by then.",
           "personIds": [
             "M-IRVING-A-PHILBROOK",
             "I59",
@@ -41531,8 +41580,8 @@
         },
         {
           "id": "irving-enlistment1944",
-          "title": "An enlistment recorded in April 1944",
-          "text": "The government-derived Army enlistment index records Irving A. Philbrook entering service on 10 April 1944 at Portland, Maine. It gives Maine birth in 1926, and its service number matches his later cemetery form. The family tree’s attached Military fact instead says 27 March 1946. The attached enlistment record itself says 1944. The profile keeps that disagreement visible without guessing how it arose.",
+          "title": "Into the Army in 1944",
+          "text": "Irving enlisted in Portland on 10 April 1944, according to the Army enlistment index. His service number matches the later cemetery form. The family tree has a separate 1946 entry, while the attached enlistment record gives 1944.",
           "personIds": [
             "M-IRVING-A-PHILBROOK"
           ],
@@ -41549,8 +41598,8 @@
         },
         {
           "id": "irving-later-interment",
-          "title": "A death in 1945, an interment in 1948",
-          "text": "Irving’s original cemetery form gives birth on 28 January 1926 and death on 27 February 1945. He was nineteen. It records a later interment at Long Island National Cemetery on 27 August 1948, section H, grave 9690. The remarks record the return of his remains from Hamm, Luxembourg. Hamm is the return location in this document. The family tree separately reports Germany as his place of death.",
+          "title": "From Luxembourg to Long Island",
+          "text": "Irving died on 27 February 1945 at nineteen. His cemetery form records that his remains were returned from Hamm, Luxembourg. He was buried at Long Island National Cemetery in August 1948, in section H, grave 9690. The family tree records Germany as his place of death.",
           "personIds": [
             "M-IRVING-A-PHILBROOK"
           ],
@@ -41565,12 +41614,13 @@
           }
         }
       ],
+      "excerpt": "At fourteen, Irving lived with his family in Appleton. He entered the Army in 1944 and died the following year.",
       "relatedStoryIds": []
     },
     {
       "id": "medford-seth-tax-and-family",
       "title": "Two Seth Blodgetts and a person left unnamed",
-      "subtitle": "A father in Medford and his son’s family in Maine",
+      "subtitle": "Medford, Massachusetts · 1771",
       "body": "The family book and the Blodgett Family Tree on Ancestry connect Maine’s Captain Seth Blodgett to his father Seth of Medford. The elder captain is the man named in a 1771 Medford tax return that counts one enslaved person aged 14 to 45. The record preserves that person’s presence but leaves their name unrecorded.",
       "personIds": [
         "I13",
@@ -41595,8 +41645,8 @@
       "scenes": [
         {
           "id": "two-seths-family-book",
-          "title": "A father in Medford, a son in Maine",
-          "text": "Grace Limeburner’s family history identifies the elder Seth of Medford and Elizabeth as the parents of Seth Jr., who married Lucy Johnson and moved to Maine. The Blodgett Family Tree on Ancestry carries this same line. The distinction matters when reading their records: the Medford captain in the 1771 tax return is the father. The younger captain is the Seth whose family appears in the Penobscot town register.",
+          "title": "Two captains named Seth",
+          "text": "The father was Captain Seth Blodgett of Medford, Massachusetts. His son, also called Captain Seth, married Lucy Johnson and settled in Maine. Grace Limeburner’s family history names the two generations, and the family’s Ancestry tree follows the same line.",
           "personIds": [
             "P-MEDFORD-SETH",
             "P-ELIZABETH-WOBURN",
@@ -41615,12 +41665,12 @@
             "alt": "Limeburner’s page 7 describing the elder Seth in Medford and the younger Seth who married Lucy Johnson",
             "caption": "This published family history supplies the father–son account used alongside the Blodgett Family Tree on Ancestry."
           },
-          "textTemplate": "Grace Limeburner’s family history identifies the elder Seth of Medford and Elizabeth as the parents of Seth Jr., who married Lucy Johnson and moved to Maine. The Blodgett Family Tree on Ancestry carries this same line. The distinction matters when reading their records: the Medford captain in the 1771 tax return is the father. The younger captain is the Seth whose family appears in the Penobscot town register. {{family: P-MEDFORD-SETH}} {{family: I13}}"
+          "textTemplate": "The father was Captain Seth Blodgett of Medford, Massachusetts. His son, also called Captain Seth, married Lucy Johnson and settled in Maine. Grace Limeburner’s family history names the two generations, and the family’s Ancestry tree follows the same line. {{family: P-MEDFORD-SETH}} {{family: I13}}"
         },
         {
           "id": "medford-tax-assessment",
-          "title": "One enslaved person in the 1771 return",
-          "text": "In 1771, the Medford tax return counted one enslaved person aged 14 to 45 under the elder Captain Seth Blodgett’s name. The count appears beneath the printed heading for servants for life in that age range. The sheet gives no name, sex, exact age or family details for this person. It records one person within a specified age bracket in that year; it cannot tell us how many people the captain enslaved over his lifetime.",
+          "title": "One person, recorded as a number",
+          "text": "The 1771 Medford tax return counts one enslaved person under the elder Seth’s name, in a column for people aged fourteen to forty-five enslaved for life. The clerk recorded a number. The person’s name, family and exact age remain unknown.",
           "personIds": [
             "P-MEDFORD-SETH"
           ],
@@ -41635,8 +41685,8 @@
         },
         {
           "id": "penobscot-former-home",
-          "title": "The younger Seth and Lucy’s move to Maine",
-          "text": "Seth Blodget Jr. and Lucy Johnson married in Medford on 11 October 1774. Both the town and church registers preserve the couple’s names and date. By 1800, Seth’s household was in Penobscot, Maine. The census lists Medford as his former home, while the Penobscot family table brings Seth, Lucy and their eight children together. These records follow the younger family from Massachusetts into Maine.",
+          "title": "The younger couple move to Maine",
+          "text": "Seth Jr. and Lucy married in Medford in October 1774. By 1800 they were in Penobscot, Maine. The census names Medford as Seth’s former home, and the town register records the couple and their eight children on one page.",
           "personIds": [
             "I13",
             "I14"
@@ -41655,8 +41705,8 @@
         },
         {
           "id": "medford-estate-penobscot",
-          "title": "The father’s estate also reached Penobscot",
-          "text": "After the elder Seth died in 1783, his widow Elizabeth administered his estate. Its inventory listed land to the east. Her 1785 petition placed a one-eighth interest in improving a mill stream at Penobscot, where the younger family lived. The estate papers preserve property, debts, creditors and sureties. They do not tell us what became of the person counted in the 1771 tax return. That person’s name and later life remain absent from these records.",
+          "title": "A mill interest in the father’s estate",
+          "text": "When the elder Seth died in 1783, his widow Elizabeth administered his estate. Her 1785 petition lists his one-eighth interest in improving a mill stream at Penobscot, where the younger Seth’s family lived. What became of the person counted in Medford in 1771 remains unknown.",
           "personIds": [
             "P-MEDFORD-SETH",
             "I13"
@@ -41677,12 +41727,13 @@
       "relatedStoryIds": [
         "woburn-working-connection",
         "penobscot-eight-children"
-      ]
+      ],
+      "excerpt": "A Medford tax return counts one person enslaved by the elder Seth Blodgett. The clerk left that person’s name unrecorded."
     },
     {
       "id": "ahearn-providence-police",
       "title": "Two Ahearn brothers in the Providence police",
-      "subtitle": "Providence, Rhode Island · 1887–1925",
+      "subtitle": "Providence, Rhode Island · 1887–1930",
       "body": "Joseph Michael Ahearn and his brother James were Providence police officers. The marriage register puts them on the same page. A city census and a history of the department follow their careers.",
       "personIds": [
         "I27",
@@ -41715,8 +41766,8 @@
       "scenes": [
         {
           "id": "two-police-weddings",
-          "title": "Two marriages on the same day",
-          "text": "On 25 October 1900 the Providence marriage register records two Ahearn weddings in consecutive entries. Joseph Michael married Edith May Swenson. James married Mary Hannah Hines. The register gives both men the same occupation, police officer, and names James and Bridget as their parents.",
+          "title": "Two brothers marry on the same day",
+          "text": "On 25 October 1900, Joseph Michael Ahearn married Edith Swenson and his brother James married Mary Hines. Their entries sit one after the other in the Providence marriage register. Both men gave their occupation as police officer and named James and Bridget Ahearn as their parents.",
           "personIds": [
             "I27",
             "I28",
@@ -41737,8 +41788,8 @@
         },
         {
           "id": "joseph-police-and-family",
-          "title": "Joseph’s household in Providence",
-          "text": "Two years later, the birth register for Joseph and Edith’s son Charles again listed Joseph as a policeman. The 1920 census describes him as a city policeman and shows Charles and Walter still at home.",
+          "title": "Joseph and Edith raise a family",
+          "text": "Joseph was still listed as a policeman when Edith gave birth to Charles in 1902. In 1920, Charles, Walter and their sister Virginia were at home with their parents. Joseph’s sister Mary lived with them, and Joseph was still working for the city police.",
           "personIds": [
             "I27",
             "I28",
@@ -41754,12 +41805,12 @@
             "alt": "1920 Providence census page with the Ahearn household and Joseph’s police occupation",
             "caption": "Read across Joseph’s row to see his occupation and the entry for the city."
           },
-          "textTemplate": "Two years later, the birth register for Joseph and Edith’s son Charles again listed Joseph as a policeman. The 1920 census describes him as a city policeman and shows Charles and Walter still at home. {{family: I26}}"
+          "textTemplate": "Joseph was still listed as a policeman when Edith gave birth to Charles in 1902. In 1920, Charles, Walter and their sister Virginia were at home with their parents. Joseph’s sister Mary lived with them, and Joseph was still working for the city police. {{family: I26}}"
         },
         {
           "id": "joseph-uniform-portrait",
-          "title": "Joseph’s police portrait",
-          "text": "The city’s 1901 directory puts Joseph on night patrol at the Fourth Station on Knight Street. Here he is in uniform in an undated family photograph. The same picture is labeled “Joseph” on his Ancestry profile. The chevrons on his sleeve are consistent with a sergeant’s uniform, and the date of any promotion remains open.",
+          "title": "Joseph on the night patrol",
+          "text": "The city’s 1901 manual lists Joseph on night patrol at the Fourth Station on Knight Street. His family photograph shows him in uniform, with three chevrons on his sleeve consistent with a sergeant’s rank. The date of the portrait is unknown.",
           "personIds": [
             "I27"
           ],
@@ -41772,8 +41823,8 @@
         },
         {
           "id": "james-police-deputy",
-          "title": "James rises to deputy chief",
-          "text": "James had joined the Providence police as a patrolman in 1887. While Joseph’s family was growing, James moved to the detective bureau in 1903. He became a captain and inspector in 1918, chief inspector in 1922, and deputy chief and deputy superintendent in 1925.",
+          "title": "James becomes deputy chief",
+          "text": "James joined the force as a patrolman in 1887. He moved to the detective bureau in 1903, became captain and inspector in 1918, and rose to chief inspector in 1922. In 1925 he became deputy chief and deputy superintendent.",
           "personIds": [
             "P-JAMES-AHEARN-POLICE",
             "I27"
@@ -41790,8 +41841,8 @@
         },
         {
           "id": "broad-street-in-1930",
-          "title": "Joseph and Mary on Broad Street",
-          "text": "By the time the 1930 Providence directory appeared, Joseph was working as a bank guard. He and Edith lived on Broad Street, where the directory also lists their son Charles and Joseph’s sister Mary. Mary worked as a matron at Kenyon Street School. The earlier censuses name her as Joseph’s sister and show her in the family household.",
+          "title": "Joseph, Edith and Mary on Broad Street",
+          "text": "By 1930, Joseph was working as a bank guard. The city directory lists him and Edith at 965 Broad Street. Their son Charles and Joseph’s sister Mary also appear there. Mary worked as a matron at Kenyon Street School.",
           "personIds": [
             "I27",
             "I28",
@@ -41805,7 +41856,8 @@
             "AP-S-JOSEPH-CENSUS1925"
           ]
         }
-      ]
+      ],
+      "excerpt": "Joseph and James Ahearn married on the same day. Both served in the city police, and James went on to become deputy chief."
     },
     {
       "id": "ahearn-walter-west-point",
@@ -41833,8 +41885,8 @@
       "scenes": [
         {
           "id": "walter-providence",
-          "title": "Charles’s younger brother",
-          "text": "Walter was born in Providence on 26 August 1904 to Joseph Michael Ahearn and Edith Swenson. The family census lists Walter with his older brother Charles. Walter’s West Point memorial gives the same birthday and birthplace.",
+          "title": "Growing up in Providence",
+          "text": "Walter was born in Providence in 1904 to Joseph Ahearn and Edith Swenson. The census shows him at home with his older brother Charles. West Point’s alumni magazine later printed this portrait with Walter’s memorial.",
           "personIds": [
             "P-WALTER-AHEARN",
             "I26",
@@ -41852,12 +41904,12 @@
             "alt": "Uniformed portrait of Walter Edwin Ahearn",
             "caption": "West Point’s alumni magazine printed this photo with Walter’s memorial in 1976. The photograph itself is undated."
           },
-          "textTemplate": "Walter was born in Providence on 26 August 1904 to Joseph Michael Ahearn and Edith Swenson. The family census lists Walter with his older brother Charles. Walter’s West Point memorial gives the same birthday and birthplace. {{family: I26}}"
+          "textTemplate": "Walter was born in Providence in 1904 to Joseph Ahearn and Edith Swenson. The census shows him at home with his older brother Charles. West Point’s alumni magazine later printed this portrait with Walter’s memorial. {{family: I26}}"
         },
         {
           "id": "walter-graduation",
-          "title": "The West Point Class of 1930",
-          "text": "Walter entered West Point in July 1926. Four years later, the Congressional Record printed his full name among the cadets, and the Academy’s alumni register lists him in the Class of 1930.",
+          "title": "West Point, Class of 1930",
+          "text": "Walter entered West Point in July 1926. His full name appears in the Congressional Record’s cadet list four years later, and the Academy’s alumni register lists him in the Class of 1930.",
           "personIds": [
             "P-WALTER-AHEARN"
           ],
@@ -41874,8 +41926,8 @@
         },
         {
           "id": "walter-army-finance",
-          "title": "From infantry to Army finance",
-          "text": "By 1940, Walter was an Army captain. The Senate record lists his transfer from the Infantry to the Finance Department, with rank from 12 June.",
+          "title": "From infantry to finance",
+          "text": "By June 1940, Walter was an Army captain. That year the Senate record lists his transfer from the Infantry to the Finance Department, the work that would later take him to Fort Gordon.",
           "personIds": [
             "P-WALTER-AHEARN"
           ],
@@ -41890,8 +41942,8 @@
         },
         {
           "id": "walter-providence-again",
-          "title": "Fort Gordon and a return to Providence",
-          "text": "Walter retired from the Army at Fort Gordon in May 1957 after five years as comptroller there. The Georgia death index places his mother, Edith, at Fort Gordon later that year. More than a year after retiring, Walter took a civil defense job in Providence and served there for three years. He later lived in Florida and returned to Georgia, where he died at Fort Gordon in 1975.",
+          "title": "A return to Providence",
+          "text": "Walter spent five years as comptroller at Fort Gordon and retired from the Army there in 1957. His mother, Edith, died at Fort Gordon later that year. Walter went back to Providence to direct the city’s civil defense program for three years. After living in Florida, he returned to Georgia and died at Fort Gordon in 1975.",
           "personIds": [
             "P-WALTER-AHEARN",
             "I28"
@@ -41902,12 +41954,13 @@
           ]
         }
       ],
+      "excerpt": "Walter graduated from West Point in 1930, made a career in Army finance, and later came home to lead Providence’s civil defense.",
       "bodyTemplate": "Walter Edwin Ahearn grew up in Providence with his brother Charles. West Point led to an Army career, and Walter later returned to Providence as its director of civil defense. {{family:I26}}"
     },
     {
       "id": "delta-young-newport-to-ontario",
       "title": "The Young family from Newport to Young’s Point",
-      "subtitle": "County Tipperary · Cobh · Ontario",
+      "subtitle": "County Tipperary, Ireland · Ontario, Canada",
       "body": "Matthew Young was eight when his name appeared on the John Barry’s 1825 passenger return. The same family turns up in Ontario land petitions. Decades later, a Peterborough newspaper recalled where Matthew settled and what he did there.",
       "personIds": [
         "I25",
@@ -41950,8 +42003,8 @@
       "scenes": [
         {
           "id": "newport-passengers",
-          "title": "Ten names from Newport",
-          "text": "The passenger return lists Francis Young, a farmer of 44, at the head of a group from Newport, County Tipperary. William, Eliza, John, Samuel and Honora follow on the first page. The second page adds Patrick, Francis, Robert and eight-year-old Matthew.",
+          "title": "The Youngs leave Newport",
+          "text": "The passenger return lists Francis Young, a forty-four-year-old farmer from Newport, County Tipperary. Nine members of the group follow across two pages, including eight-year-old Matthew.",
           "personIds": [
             "I25",
             "I24",
@@ -41966,8 +42019,8 @@
         },
         {
           "id": "cove-may-1825",
-          "title": "A ship out of Cork Harbour",
-          "text": "At Cove, today’s Cobh, the family boarded the John Barry for Quebec. The return dated 21 May 1825 names the ship and Peter Robinson’s settlement program. The harbor print comes from a later generation and shows the waterfront the family left through.",
+          "title": "Out of Cork Harbour",
+          "text": "In May 1825 the family boarded the John Barry at Cove, today’s Cobh, bound for Quebec under Peter Robinson’s settlement program. The harbor print shows the waterfront as it looked a generation later.",
           "personIds": [
             "I25",
             "I24"
@@ -41984,8 +42037,8 @@
         },
         {
           "id": "ontario-land",
-          "title": "Five brothers in the land records",
-          "text": "In 1828, William, John and Samuel wrote to Peter Robinson about their allotments and explained that they had worked with their father since emigrating. In 1840, Patrick and Matthew petitioned over land Francis had acquired. By then their father had died.",
+          "title": "Five brothers claim land in Ontario",
+          "text": "In 1828, William, John and Samuel wrote to Peter Robinson about their allotments. They explained that they had been working with their father since emigrating. By 1840 Francis had died, and sons Patrick and Matthew petitioned over land he had acquired.",
           "personIds": [
             "I25",
             "I24",
@@ -42001,8 +42054,8 @@
         },
         {
           "id": "matthew-youngs-point",
-          "title": "A life at Young’s Point",
-          "text": "Matthew went into the hotel business, worked in lumber with a brother and farmed. He also served as lockmaster at Lovesick. When he died in 1900, the local paper named Patrick as his surviving brother and Mrs. Angus McPherson as one of his daughters. Her first name, Mary, comes from her marriage record.",
+          "title": "Matthew at Young’s Point",
+          "text": "As the local paper later recalled, Matthew went into the hotel business, worked in lumber with a brother, farmed and served as lockmaster at Lovesick. When he died in 1900, the paper named his brother Patrick and his daughter, Mrs. Angus McPherson.",
           "personIds": [
             "I24",
             "DELTA-P-YOUNG-PATRICK",
@@ -42021,8 +42074,8 @@
         },
         {
           "id": "matthew-will",
-          "title": "The will names eight children",
-          "text": "Matthew’s will gives names the newspaper records differently. It calls the Kingston sisters Betsey and Maggie and names Mary by her married name. Mary received a strip of the family’s land in Smith Township. Her brothers and sisters received their own bequests.",
+          "title": "Mary inherits a strip of the family land",
+          "text": "Mrs. Angus McPherson was Mary Young. Her father’s will left her a strip of land in Smith Township and made separate bequests to her siblings. It names her sisters in Kingston as Betsey and Maggie.",
           "personIds": [
             "I24",
             "I23",
@@ -42040,8 +42093,8 @@
         },
         {
           "id": "mary-household",
-          "title": "Mary Young’s six children",
-          "text": "Mary and Angus’s 1901 household lists Angus, James, Francis, Catharine, Mary and William. James worked as a bricklayer and Catharine as a bookkeeper. Two years later, the local paper named all six again in Mary’s death notice.",
+          "title": "Mary and Angus’s six children",
+          "text": "The 1901 census lists Angus, James, Francis, Catharine, Mary and William at home with Mary and Angus. James was a bricklayer and Catharine a bookkeeper. The local paper named all six children again when Mary died two years later.",
           "personIds": [
             "I23",
             "I22",
@@ -42062,12 +42115,13 @@
             "caption": "Library and Archives Canada, 1901 census, household 60."
           }
         }
-      ]
+      ],
+      "excerpt": "Eight-year-old Matthew Young sailed with his family in 1825. As an adult in Ontario, he farmed, worked in lumber, and served as a lockmaster."
     },
     {
       "id": "DELTA-FAY-SIBLINGS",
       "title": "Three Fay siblings in Providence",
-      "subtitle": "Signed names, shared addresses and family relationships",
+      "subtitle": "County Monaghan, Ireland · Providence, Rhode Island",
       "body": "The Fay family can be followed through signed bank entries, a marriage register and a household that called Dennis an uncle. John, Margaret and Dennis each lead back to County Monaghan. Their records also show where certainty ends: the county is established, while a particular Irish house or grave remains unproved.",
       "personIds": [
         "I36",
@@ -42100,8 +42154,8 @@
       "scenes": [
         {
           "id": "fay-signed-banks",
-          "title": "Margaret signed her own name",
-          "text": "On 8 April 1890, Margaret Blackburn signed a bank register. Beside her name are County Monaghan, the address 174 Messer Street and the words identifying her as John Blackburn’s widow, née Fay. Four years later, John Fay signed his own entry at that precise address and gave the same county. The different dates do not prove that they lived there together, but the two personal records add a second connection beyond a shared surname.",
+          "title": "Two signatures at 174 Messer Street",
+          "text": "In April 1890, Margaret Blackburn signed a Providence bank register. She gave her birthplace as County Monaghan, her address as 174 Messer Street, and her birth name as Fay. Four years later John Fay signed his own entry and gave the same county and street address.",
           "personIds": [
             "I36",
             "DELTA-P-MARGARET-FAY-BLACKBURN"
@@ -42113,8 +42167,8 @@
         },
         {
           "id": "fay-blackburn-marriage",
-          "title": "A wedding before the later arrival estimate",
-          "text": "The Woonsocket return records Margaret’s marriage to John Blackburn on 23 November 1874. He was an England-born wool sorter; she was Ireland-born and named parents John and Anne. Her presence in Rhode Island by that date means that the later census’s reported 1875 immigration cannot simply be treated as her first arrival. The actual wedding record supplies an event; it does not reveal a shared family voyage or an Irish parish.",
+          "title": "Margaret marries a wool sorter",
+          "text": "Margaret married John Blackburn in Woonsocket on 23 November 1874. He had been born in England and worked as a wool sorter. She was born in Ireland and named her parents as John and Anne. The wedding places her in Rhode Island a year before a later census’s reported immigration date.",
           "personIds": [
             "DELTA-P-MARGARET-FAY-BLACKBURN",
             "DELTA-P-JOHN-BLACKBURN",
@@ -42128,8 +42182,8 @@
         },
         {
           "id": "fay-uncle-and-niece",
-          "title": "The household called Dennis an uncle",
-          "text": "The 1920 census places Dennis Fay with Mary Blackburn and calls him her uncle. His death register later that year names a Blackburn niece as informant. Mary’s own birth and death records identify her parents as John Blackburn and Margaret Fay. Combined with the parents John and Ann reported for Dennis and Margaret, the signed bank entries and the repeated directory association, these are strong cumulative grounds for linking the three Fay siblings. The dates and ages that differ remain recorded beside the family connection.",
+          "title": "Mary’s uncle in the census",
+          "text": "In 1920, Dennis Fay lived with Mary Blackburn. The census calls him her uncle. Mary’s birth and death records name John Blackburn and Margaret Fay as her parents. Dennis’s death record, entered later that year, also names a Blackburn niece as his informant.",
           "personIds": [
             "I36",
             "DELTA-P-DENNIS-FAY",
@@ -42147,8 +42201,8 @@
         },
         {
           "id": "fay-dennis-barrow",
-          "title": "An English residence, an Irish county",
-          "text": "Dennis’s signed 1917 declaration reports birth on 20 February 1864 in County Monaghan and last foreign residence in Barrow-in-Furness, England. It also gives a remembered journey from Liverpool to Boston on the Samaria. The declaration records his intention to become a citizen; it does not establish completed naturalization or a matched passenger manifest. Barrow is an attested part of his own account, while his Irish birthplace remains at county level.",
+          "title": "Dennis remembers his route to America",
+          "text": "In his signed 1917 declaration, Dennis gave his birthplace as County Monaghan and his last foreign residence as Barrow-in-Furness, England. He recalled sailing from Liverpool to Boston on the Samaria. The declaration records what he reported when he applied to become a citizen.",
           "personIds": [
             "DELTA-P-DENNIS-FAY",
             "I36"
@@ -42159,8 +42213,8 @@
         },
         {
           "id": "fay-unjoined-roosky",
-          "title": "Why the tree still stops at the county",
-          "text": "Roosky records contain a John Fay who occupied a house and a married farmer of that name who died in 1879. The death return gives no wife’s name or relationship for the namesake informant. Other records identify local Fay households and an Andrew Fay grave, but the parent generation connecting them to the Providence siblings is still missing. The separate Barrow family headed by James and Mary is another researched household, not a substitute parent family. These clues are retained without labeling a particular Irish home or grave as ancestral.",
+          "title": "The Irish trail reaches County Monaghan",
+          "text": "The Providence siblings’ records lead back to County Monaghan. Roosky has records for other Fays, including a farmer named John, but the surviving records have yet to identify the siblings’ parents in a particular Irish parish.",
           "personIds": [
             "I36",
             "I38",
@@ -42176,13 +42230,14 @@
           ]
         }
       ],
+      "excerpt": "Margaret and John each signed a bank register at the same Providence address. Their niece’s household supplies a clue to where Dennis fits.",
       "bodyTemplate": "The Fay family can be followed through signed bank entries, a marriage register and a household that called Dennis an uncle. John, Margaret and Dennis each lead back to County Monaghan. Their records also show where certainty ends: the county is established, while a particular Irish house or grave remains unproved. {{family: I36}}",
       "relatedStoryIds": []
     },
     {
       "id": "delta-ahearn-obrien-parishes",
       "title": "The Ahearns and O’Briens from Ireland to New England",
-      "subtitle": "County Cork · County Limerick · New England",
+      "subtitle": "Counties Cork and Limerick · New England",
       "body": "Two Irish parish registers record the Ahearn and O’Brien families. A Providence marriage entry brings them together in 1857, and a Connecticut census picks up the household three years later.",
       "personIds": [
         "I29",
@@ -42215,8 +42270,8 @@
       "scenes": [
         {
           "id": "two-ahearn-baptisms",
-          "title": "Two baptisms in County Cork",
-          "text": "John Ahearn and Joanna Walsh appear in the Ballymacoda–Ladysbridge parish book with two of their children. Joan was baptized in March 1839, and Michael in February 1843. Years later, a Providence clerk recorded John and Joanna as the parents of James Ahearn.",
+          "title": "The Ahearns in County Cork",
+          "text": "The Ballymacoda–Ladysbridge parish book lists John Ahearn and Joanna Walsh as the parents of Joan, baptized in 1839, and Michael, baptized in 1843. When James Ahearn married in Providence, the clerk recorded the same parents for him.",
           "personIds": [
             "I29",
             "I31",
@@ -42236,8 +42291,8 @@
         },
         {
           "id": "obrien-family",
-          "title": "The O’Briens in County Limerick",
-          "text": "The Bulgaden–Ballinvana parish register records the 1827 marriage of Demetrius O’Brien and Maria Morony. Their daughters Joanna, Bridget, Ellen and Mary appear in baptisms recorded between 1828 and 1839. The names Demetrius and Darby appear in records of Bridget’s father.",
+          "title": "Bridget’s family in County Limerick",
+          "text": "Demetrius O’Brien and Maria Morony married in Bulgaden–Ballinvana parish in 1827. The same register records the baptisms of their daughters Joanna, Bridget, Ellen and Mary. Bridget’s father also appears in records under the name Darby.",
           "personIds": [
             "I30",
             "I33",
@@ -42257,8 +42312,8 @@
         },
         {
           "id": "providence-wedding",
-          "title": "The two families meet in Providence",
-          "text": "James Ahearn and Bridget O’Brien married on 20 August 1857 in Providence. Their marriage entry gives Ireland as the birthplace for both and records their parents’ names. It connects the couple in Rhode Island with the two parish families.",
+          "title": "James and Bridget marry in Providence",
+          "text": "James Ahearn and Bridget O’Brien married in Providence on 20 August 1857. Both gave Ireland as their birthplace. The parents named in the entry connect the couple with the Cork and Limerick parish families.",
           "personIds": [
             "I29",
             "I30",
@@ -42280,8 +42335,8 @@
         },
         {
           "id": "branford-household",
-          "title": "A stoneworking household in Connecticut",
-          "text": "Three years after the wedding, the census finds James and Bridget in Branford with a one-year-old John, born in Maine. The same household includes the older John and Johana Ahearn and teenage Michael, all recorded as born in Ireland. Michael’s occupation is given as drilling in stone.",
+          "title": "A household of three generations in Branford",
+          "text": "In 1860, James and Bridget lived in Branford, Connecticut, with their one-year-old son John, born in Maine. The older John and Johana Ahearn shared the household, along with teenage Michael, who worked drilling stone.",
           "personIds": [
             "I29",
             "I30",
@@ -42299,12 +42354,13 @@
             "caption": "The Branford census names the household on consecutive lines. United States census, via Internet Archive."
           }
         }
-      ]
+      ],
+      "excerpt": "James Ahearn and Bridget O’Brien married in Providence in 1857. Three years later, they shared a Connecticut household with several of James’s relatives."
     },
     {
       "id": "blodgett-stowmarket-cambridge",
       "title": "Thomas and Susan Blodgett from Suffolk to Cambridge",
-      "subtitle": "Stowmarket, London and Massachusetts · 1631–1672",
+      "subtitle": "Suffolk, England · Massachusetts · 1631–1672",
       "body": "A Suffolk parish register names their boys Daniel and Samuel. Four years after Daniel’s baptism, a London sailing list carries the household across the Atlantic. The Cambridge will and Chelmsford records pick up the family after they settled.",
       "personIds": [
         "P-THOMAS-IMMIGRANT",
@@ -42336,8 +42392,8 @@
       "scenes": [
         {
           "id": "two-boys-in-suffolk",
-          "title": "Two boys in the Stowmarket register",
-          "text": "Daniel was baptized on 14 May 1631 and Samuel on 12 July 1633. Both Stowmarket entries name Thomas as their father. The earlier family records also list John and Nathaniel, who were buried in Stowmarket before the crossing.",
+          "title": "Daniel and Samuel in Stowmarket",
+          "text": "Thomas’s son Daniel was baptized in Stowmarket in 1631, and Samuel followed in 1633. Two other boys, John and Nathaniel, were buried there before the family sailed.",
           "personIds": [
             "P-THOMAS-IMMIGRANT",
             "P-SUSAN-IMMIGRANT",
@@ -42353,8 +42409,8 @@
         },
         {
           "id": "on-the-increase",
-          "title": "Four passengers on the Increase",
-          "text": "In April 1635 the London list put Thomas and Susan with Daniel, four, and Samuel, one and a half. It records Thomas’s trade as glove making. The boys’ ages and their order in the list match the Suffolk household.",
+          "title": "Four aboard the Increase",
+          "text": "In April 1635, the London passenger list recorded Thomas and Susan with four-year-old Daniel and eighteen-month-old Samuel. The clerk gave Thomas’s trade as glove making.",
           "personIds": [
             "P-THOMAS-IMMIGRANT",
             "P-SUSAN-IMMIGRANT",
@@ -42374,8 +42430,8 @@
         },
         {
           "id": "the-cambridge-will",
-          "title": "Thomas’s will names his children",
-          "text": "By 1639 Thomas held Cambridge property in the West Field, the West End and at the Cow Common. In his 1641 will he entrusted the estate to Susan and made provision for Daniel, Samuel and Susanna.",
+          "title": "A home and land in Cambridge",
+          "text": "By 1639, Thomas held land in Cambridge’s West Field, West End and Cow Common. In his 1641 will, he put Susan in charge of his estate and made provision for Daniel, Samuel and Susanna.",
           "personIds": [
             "P-THOMAS-IMMIGRANT",
             "P-SUSAN-IMMIGRANT",
@@ -42395,8 +42451,8 @@
         },
         {
           "id": "two-woburn-marriages",
-          "title": "The family joins the Thompsons in Woburn",
-          "text": "Susan married James Thompson in 1644. In 1655 her daughter Susanna married James’s son Jonathan. The two marriages appear next to one another in the Woburn compilation.",
+          "title": "Two marriages join the Thompsons and Blodgetts",
+          "text": "Susan married James Thompson in 1644. Eleven years later, Susan’s daughter Susanna married James’s son Jonathan. Both marriages appear in the Woburn town-record compilation.",
           "personIds": [
             "P-SUSAN-IMMIGRANT",
             "P-SUSANNA-IMMIGRANT",
@@ -42415,8 +42471,8 @@
         },
         {
           "id": "daniels-chelmsford-household",
-          "title": "Daniel starts a family in Chelmsford",
-          "text": "Daniel married Mary Butterfield in 1653 and, after Mary’s death, Sarah Underwood. After Daniel died in 1672, Sarah and her father administered the estate. The recorded guardians include Daniel’s brother Samuel, Jonathan Butterfield and Jonathan Thompson.",
+          "title": "Daniel settles in Chelmsford",
+          "text": "Daniel married Mary Butterfield in 1653 and, after her death, Sarah Underwood. When he died in 1672, Sarah and her father administered the estate. Daniel’s brother Samuel was among the guardians named in the estate records.",
           "personIds": [
             "P-DANIEL-IMMIGRANT",
             "P-SAMUEL-1633",
@@ -42435,12 +42491,13 @@
             "caption": "Chelmsford vital records, printed p. 188, detail"
           }
         }
-      ]
+      ],
+      "excerpt": "A glover, his wife and their two young sons sailed from London in 1635. Four years later, Thomas held land in Cambridge."
     },
     {
       "id": "blodgett-name-in-the-records",
       "title": "How Blodgett was written over the centuries",
-      "subtitle": "Suffolk · London · Massachusetts",
+      "subtitle": "Suffolk, London and Massachusetts · 1240–1754",
       "body": "The records preserve several ways people wrote the name. An English will is catalogued under three spellings, and one American-bound household appears under two spellings on a single page.",
       "personIds": [
         "P-THOMAS-IMMIGRANT",
@@ -42467,8 +42524,8 @@
       "scenes": [
         {
           "id": "the-suffolk-spellings",
-          "title": "Blogate and Blowgate in Suffolk",
-          "text": "A 1240 record places Hugh de Blogate in the Yaxley area. Around 250 years later, the catalogue entry for John of Stowmarket uses Blowgate, Blogate and Blokate for one will. These records trace the surname through Suffolk. The Oxford-derived surname dictionary leaves its literal meaning open.",
+          "title": "Hugh de Blogate and John Blowgate",
+          "text": "In 1240, a record places Hugh de Blogate near Yaxley, Suffolk. About two and a half centuries later, the archive catalogue gives Blowgate, Blogate and Blokate for John of Stowmarket’s will. The literal meaning remains open, and the records establish no family link between the two men.",
           "personIds": [
             "P-THOMAS-IMMIGRANT"
           ],
@@ -42480,8 +42537,8 @@
         },
         {
           "id": "bloggetts-in-stowmarket",
-          "title": "A stop called Bloggetts",
-          "text": "An account copied into an 1844 Stowmarket history describes a parish boundary walk in 1622 that stopped at Bloggetts for refreshments. The same shortened form appears again in the parish baptisms of Thomas’s sons Daniel and Samuel.",
+          "title": "A parish walk stops at Bloggetts",
+          "text": "An account of a 1622 parish boundary walk, copied into an 1844 Stowmarket history, says the party stopped for refreshments at a place called Bloggetts. A similar spelling appears in the parish baptisms of Thomas’s sons Daniel and Samuel.",
           "personIds": [
             "P-THOMAS-IMMIGRANT",
             "P-DANIEL-IMMIGRANT",
@@ -42500,8 +42557,8 @@
         },
         {
           "id": "sailors-and-scribes",
-          "title": "Two spellings on one passenger page",
-          "text": "Thomas and Suzan appear as Bloggett. Daniel and Samuel appear as Blogget. The variations were already there in the single London passenger record for the four family members.",
+          "title": "Two spellings on one passenger list",
+          "text": "The London list of 1635 calls the parents Thomas and Suzan Bloggett and the boys Daniel and Samuel Blogget. The clerk used two forms for the same family on one page, before the ship crossed the Atlantic.",
           "personIds": [
             "P-THOMAS-IMMIGRANT",
             "P-SUSAN-IMMIGRANT",
@@ -42519,8 +42576,8 @@
         },
         {
           "id": "one-name-many-hands",
-          "title": "The spelling kept changing across records",
-          "text": "In a 1754 bond, Seth of Medford’s name appears with and without the d. The records show overlapping spellings, the kind of variation surname historians find when clerks wrote names according to regional habits and their own spelling conventions.",
+          "title": "The d comes and goes",
+          "text": "A 1754 estate bond writes Seth of Medford’s surname with and without the d. The surviving records show spellings overlapping across centuries and places. They give no single date when the spelling changed to Blodgett.",
           "personIds": [
             "P-MEDFORD-SETH",
             "P-CALEB",
@@ -42531,12 +42588,13 @@
             "BLOD-S-NAME-DICTIONARY"
           ]
         }
-      ]
+      ],
+      "excerpt": "Blogate, Blowgate, Blogget and Blodgett all appear in the records. The 1635 passenger list spells the name two ways on one page."
     },
     {
       "id": "brooksville-five-daughters",
       "title": "John King, Jane and their five daughters",
-      "subtitle": "A Brooksville family and the beginnings of Mount Rest",
+      "subtitle": "Brooksville and Castine, Maine",
       "body": "John King Blodgett and Jane Avery raised five daughters: Jane Thatcher, Prudence Atkins, Mary Gange, Hannah Avery and Irene Emerson. Grace Limeburner’s history follows them into households in Brooksville and Castine. It also connects Prudence’s burial in 1859 with the beginnings of Mount Rest Cemetery on part of her father’s farm.",
       "personIds": [
         "P-JOHN-KING1784",
@@ -42558,8 +42616,8 @@
       "scenes": [
         {
           "id": "king-jane-family-heading",
-          "title": "Five daughters beneath one family heading",
-          "text": "John King was one of Captain Seth and Lucy Johnson Blodgett’s sons. He married Jane Avery of Castine. Grace Limeburner’s family history lists their five daughters together: Jane Thatcher, Prudence Atkins, Mary Gange, Hannah Avery and Irene Emerson. The shared family heading keeps mother Jane Avery separate from daughter Jane Thatcher. It also carries another of the original Penobscot family’s branches into nineteenth-century Brooksville.",
+          "title": "John King and Jane’s family",
+          "text": "John King, a son of Captain Seth and Lucy Johnson Blodgett, married Jane Avery of Castine. Grace Limeburner’s family history names their daughters Jane Thatcher, Prudence Atkins, Mary Gange, Hannah Avery and Irene Emerson.",
           "personIds": [
             "P-JOHN-KING1784",
             "BK-JANE-AVERY-KING1784",
@@ -42578,12 +42636,12 @@
             "alt": "Printed page 31 naming John King Blodgett, Jane Avery and their five daughters",
             "caption": "The five daughters appear together in the middle of the page. This is the 1933 family history’s account."
           },
-          "textTemplate": "John King was one of Captain Seth and Lucy Johnson Blodgett’s sons. He married Jane Avery of Castine. Grace Limeburner’s family history lists their five daughters together: Jane Thatcher, Prudence Atkins, Mary Gange, Hannah Avery and Irene Emerson. The shared family heading keeps mother Jane Avery separate from daughter Jane Thatcher. It also carries another of the original Penobscot family’s branches into nineteenth-century Brooksville. {{family: P-JOHN-KING1784}}"
+          "textTemplate": "John King, a son of Captain Seth and Lucy Johnson Blodgett, married Jane Avery of Castine. Grace Limeburner’s family history names their daughters Jane Thatcher, Prudence Atkins, Mary Gange, Hannah Avery and Irene Emerson. {{family: P-JOHN-KING1784}}"
         },
         {
           "id": "prudence-mount-rest",
-          "title": "Prudence and a new burial place",
-          "text": "Prudence Atkins Blodgett married Jeremiah Perkins. Limeburner reports that Prudence died on 28 March 1859 and was the first person buried at the place that became Mount Rest Cemetery. According to that account, the old cemetery ground had been part of John King’s farm and was given to the town after his daughter’s death. The burial place became part of the family’s lasting presence in Brooksville.",
+          "title": "Prudence and Mount Rest",
+          "text": "Prudence married Jeremiah Perkins and died on 28 March 1859, according to Limeburner. The family history calls her the first person buried at what became Mount Rest Cemetery. It says the old burial ground, once part of John King’s farm, was given to the town after she died.",
           "personIds": [
             "BK-PRUDENCE-ATKINS-BLODGETT",
             "P-JOHN-KING1784"
@@ -42591,12 +42649,12 @@
           "sourceIds": [
             "BK-S-LIME-KING31-44"
           ],
-          "textTemplate": "Prudence Atkins Blodgett married Jeremiah Perkins. Limeburner reports that Prudence died on 28 March 1859 and was the first person buried at the place that became Mount Rest Cemetery. According to that account, the old cemetery ground had been part of John King’s farm and was given to the town after his daughter’s death. The burial place became part of the family’s lasting presence in Brooksville. {{family: BK-PRUDENCE-ATKINS-BLODGETT}}"
+          "textTemplate": "Prudence married Jeremiah Perkins and died on 28 March 1859, according to Limeburner. The family history calls her the first person buried at what became Mount Rest Cemetery. It says the old burial ground, once part of John King’s farm, was given to the town after she died. {{family: BK-PRUDENCE-ATKINS-BLODGETT}}"
         },
         {
           "id": "king-daughters-households",
-          "title": "The sisters’ separate households",
-          "text": "The daughters’ sketches lead to several households. Jane Thatcher married Kenney Grindle in 1829 and lived in Brooksville. Mary Gange, born in 1813, married Otis Hatch in 1834; the family history records her death in 1912. Hannah Avery married John Mathews and lived in North Castine. Irene Emerson married Israel Mathews in 1840. Their individual profiles preserve the dates as family-history reports while keeping all five sisters connected to the same parents.",
+          "title": "The sisters in Brooksville and Castine",
+          "text": "Jane Thatcher married Kenney Grindle and lived in Brooksville. Mary Gange married Otis Hatch. Hannah Avery lived with John Mathews in North Castine, while Irene Emerson married Israel Mathews in 1840. Limeburner records Mary’s death in 1912, more than fifty years after Prudence’s.",
           "personIds": [
             "BK-JANE-THATCHER-BLODGETT",
             "BK-MARY-GANGE-BLODGETT1813",
@@ -42611,12 +42669,13 @@
             "BK-S-LIME-KING31-44"
           ]
         }
-      ]
+      ],
+      "excerpt": "John King Blodgett and Jane Avery raised five daughters. A family history connects Prudence’s burial to the beginnings of Mount Rest Cemetery."
     },
     {
       "id": "wm-seth-royal-exchange",
       "title": "Seth Blodgett at the Royal Exchange Tavern",
-      "subtitle": "A Medford merchant's business in central Boston",
+      "subtitle": "Boston and Medford, Massachusetts · 1754–1780",
       "body": "The elder Seth Blodgett worked across Woburn, Medford and Boston. His father's estate calls him a Medford merchant in 1754. Ten years later, Boston's selectmen approved him to keep the Royal Exchange Tavern near the Town House. A later bill lists punch, wine, dinners, rooms and attendance. A 1780 deed takes us back to his Medford mill property.",
       "personIds": [
         "P-MEDFORD-SETH",
@@ -42642,8 +42701,8 @@
       "scenes": [
         {
           "id": "wm-medford-merchant",
-          "title": "A merchant named in his father's estate",
-          "text": "In 1754, Seth Blodget of Medford took on administration of Captain Caleb's estate. The bond calls him a merchant and explicitly calls Caleb his father. Caleb had died in 1745; this was a later stage of the estate.",
+          "title": "A merchant in Medford",
+          "text": "In 1754, Seth Blodget of Medford took over the administration of his father Caleb’s estate. The bond calls Seth a merchant.",
           "personIds": [
             "P-MEDFORD-SETH",
             "P-CALEB"
@@ -42656,12 +42715,12 @@
             "alt": "Original 1754 bond naming Seth of Medford, merchant, and father Caleb",
             "caption": "Administration bond, 15 April 1754. The condition names his father and occupation."
           },
-          "textTemplate": "In 1754, Seth Blodget of Medford took on administration of Captain Caleb's estate. The bond calls him a merchant and explicitly calls Caleb his father. Caleb had died in 1745; this was a later stage of the estate. {{family: P-MEDFORD-SETH}} {{family: P-CALEB}}"
+          "textTemplate": "In 1754, Seth Blodget of Medford took over the administration of his father Caleb’s estate. The bond calls Seth a merchant. {{family: P-MEDFORD-SETH}} {{family: P-CALEB}}"
         },
         {
           "id": "wm-tavern-approval",
-          "title": "The Royal Exchange near the Town House",
-          "text": "On 26 September 1764, Boston's selectmen approved Seth to keep the Royal Exchange Tavern, which he had recently hired. Roberts's history identifies the innkeeper as Caleb and Sarah Wyman's son. The minute preserves a specific step in his working life.",
+          "title": "The Royal Exchange Tavern",
+          "text": "Ten years later, Seth hired the Royal Exchange Tavern near Boston’s Town House. On 26 September 1764, the selectmen approved him to keep it.",
           "personIds": [
             "P-MEDFORD-SETH"
           ],
@@ -42677,8 +42736,8 @@
         },
         {
           "id": "wm-hospitality-bill",
-          "title": "Punch, wine, dinners and rooms",
-          "text": "A Land Bank calendar describes Seth's bill dated 20 March 1767: punch, wine, dinners, rooms and attendance supplied in 1766–1767. Later entries record an affidavit and allowance. The ordinary items reveal the services his business provided. This detail comes from a published archival abstract.",
+          "title": "Punch, dinner and a room",
+          "text": "A bill dated March 1767 gives a glimpse of the tavern’s work. As summarized in the Land Bank’s published records, Seth charged for punch, wine, dinners, rooms and attendance supplied over the preceding months.",
           "personIds": [
             "P-MEDFORD-SETH"
           ],
@@ -42689,8 +42748,8 @@
         },
         {
           "id": "wm-two-elizabeths",
-          "title": "Two marriages in the elder Seth's family",
-          "text": "The family history names Elizabeth Wyman as Seth's first wife. His later wife was Elizabeth Goodwin, formerly the wife of Thomas Harding. A contemporary Harding account says she had married Captain Seth. Roberts later names their son Edward, baptized in 1771.",
+          "title": "Two wives named Elizabeth",
+          "text": "The family history names Elizabeth Wyman as Seth’s first wife. His later wife was Elizabeth Goodwin, who had previously married Thomas Harding. A Harding family account records the marriage to Seth, and a later history names their son Edward, baptized in 1771.",
           "personIds": [
             "P-MEDFORD-SETH",
             "P-ELIZABETH-WOBURN",
@@ -42703,12 +42762,12 @@
             "WM-S-ROBERTS1897",
             "WM-S-HARDING-ACCOUNT"
           ],
-          "textTemplate": "The family history names Elizabeth Wyman as Seth's first wife. His later wife was Elizabeth Goodwin, formerly the wife of Thomas Harding. A contemporary Harding account says she had married Captain Seth. Roberts later names their son Edward, baptized in 1771. {{family: P-ELIZABETH-WOBURN}} {{family: WM-P-ELIZABETH-GOODWIN}}"
+          "textTemplate": "The family history names Elizabeth Wyman as Seth’s first wife. His later wife was Elizabeth Goodwin, who had previously married Thomas Harding. A Harding family account records the marriage to Seth, and a later history names their son Edward, baptized in 1771. {{family: P-ELIZABETH-WOBURN}} {{family: WM-P-ELIZABETH-GOODWIN}}"
         },
         {
           "id": "wm-medford-mill",
-          "title": "A later Medford mill transaction",
-          "text": "In October 1780, Seth sold Medford mill-related property to Mathew Bridge for £120. Wife Elizabeth released her dower interest. The deed describes a small house, land and mill privileges, and records Seth's acknowledgment at Medford on 3 November.",
+          "title": "A sale back in Medford",
+          "text": "In October 1780, Seth sold a small house, land and mill privileges in Medford to Mathew Bridge for £120. Elizabeth released her dower interest, her claim as Seth’s wife, in the property.",
           "personIds": [
             "P-MEDFORD-SETH",
             "WM-P-ELIZABETH-GOODWIN"
@@ -42717,12 +42776,13 @@
             "WM-S-MEDFORD1780"
           ]
         }
-      ]
+      ],
+      "excerpt": "At his Boston tavern, Seth served punch and dinners and kept rooms. A later deed records the sale of his Medford mill property."
     },
     {
       "id": "wm-samuel-family-canal",
       "title": "Samuel Blodgett's canal and his family",
-      "subtitle": "Children, an absent son and plans for public worship",
+      "subtitle": "New Hampshire · 1805–1807",
       "body": "Samuel Blodget's 1805 will names sons, daughters and a grandson, then sets out how his canal interest should support them. Benjamin was absent, and Samuel did not know whether he was alive. Later codicils changed shares and directed resources toward worship and teaching near the canal. These family plans survive in the court's recorded copy.",
       "personIds": [
         "P-SAMUEL1724",
@@ -42746,8 +42806,8 @@
       "scenes": [
         {
           "id": "wm-canal-children",
-          "title": "Six children and a grandson named",
-          "text": "Samuel’s 1805 will names William, Benjamin, Abigail Lyon, Mary Gilman, Samuel and Sally Perkins, and grandson Samuel Perkins. Browne’s family list calls the Perkins daughter Sarah. Four children receive provisions from canal income. The explicit relationships bring more of the family into view.",
+          "title": "Canal income for his children",
+          "text": "Samuel’s 1805 will names his children William, Benjamin, Abigail Lyon, Mary Gilman, Samuel and Sally Perkins and his grandson Samuel Perkins. He set aside shares of canal income for four of his children.",
           "personIds": [
             "P-SAMUEL1724",
             "WM-P-WILLIAM-SAMUEL",
@@ -42762,12 +42822,12 @@
             "WM-S-SAMUEL-WILL",
             "WM-S-BROWNE-FAMILY52"
           ],
-          "textTemplate": "Samuel’s 1805 will names William, Benjamin, Abigail Lyon, Mary Gilman, Samuel and Sally Perkins, and grandson Samuel Perkins. Browne’s family list calls the Perkins daughter Sarah. Four children receive provisions from canal income. The explicit relationships bring more of the family into view. {{family: P-SAMUEL1724}}"
+          "textTemplate": "Samuel’s 1805 will names his children William, Benjamin, Abigail Lyon, Mary Gilman, Samuel and Sally Perkins and his grandson Samuel Perkins. He set aside shares of canal income for four of his children. {{family: P-SAMUEL1724}}"
         },
         {
           "id": "wm-absent-benjamin",
-          "title": "A share kept for an absent son",
-          "text": "Samuel wrote that Benjamin was absent and that he did not know whether his son was alive. He arranged for Benjamin's income to be divided among the other children until his return, and provided for what should happen if he did not return. The record gives no explanation for the absence.",
+          "title": "A share set aside for Benjamin",
+          "text": "Samuel wrote that Benjamin was absent and that he did not know whether his son was alive. He said how Benjamin’s share should be divided while he was away and gave instructions in case he never returned.",
           "personIds": [
             "P-SAMUEL1724",
             "WM-P-BENJAMIN-SAMUEL"
@@ -42778,8 +42838,8 @@
         },
         {
           "id": "wm-teaching-canal",
-          "title": "Plans for worship and teaching",
-          "text": "The 1807 codicils changed canal shares and planned resources for a meeting house and teachers near the canal, including Universalist teachers. Samuel gave his property a religious purpose alongside its family uses. These written plans do not establish whether the building or payments were completed.",
+          "title": "Plans for worship near the canal",
+          "text": "In 1807 Samuel revised the shares and set out plans for a meeting house and teachers near the canal, including Universalist teachers. The court copy preserves what he hoped the income would support.",
           "personIds": [
             "P-SAMUEL1724",
             "WM-P-MARY-GILMAN"
@@ -42788,12 +42848,13 @@
             "WM-S-SAMUEL-WILL"
           ]
         }
-      ]
+      ],
+      "excerpt": "Samuel planned to support his children with canal income. His will made special arrangements for Benjamin, whose whereabouts he did not know."
     },
     {
       "id": "B22-R-STORY-WEST-BROOKSVILLE-WORK",
       "title": "The Blodgetts at work, from Brooksville to New York",
-      "subtitle": "Alden, Marion and their grown children in the 1933 family account",
+      "subtitle": "West Brooksville, Maine · 1893–1933",
       "body": "The family history gives Alden and Marion’s grown children occupations, spouses and places in the community. Read beside the original 1893 marriage, it follows a farmer and schoolteacher into the next generation: an undertaker in West Brooksville, farmers, a mechanic, a teacher and a General Electric employee in New York. These are the book’s accounts of their lives, shown with its actual pages.",
       "personIds": [
         "I7",
@@ -42812,8 +42873,8 @@
       "scenes": [
         {
           "id": "b22-alden-work",
-          "title": "Alden’s work in West Brooksville",
-          "text": "Alden was a farmer and Marion a schoolteacher when they married in 1893. In the 1933 family account, Alden was described as West Brooksville’s undertaker. The book names their five children, following the household beyond Seth’s 1894 birth.",
+          "title": "From farming to undertaking",
+          "text": "Alden farmed and Marion taught school when they married in 1893. By the time Grace Limeburner wrote about them in 1933, she described Alden as West Brooksville’s undertaker and named their five children.",
           "personIds": [
             "I7",
             "I8"
@@ -42830,8 +42891,8 @@
         },
         {
           "id": "b22-brothers-households",
-          "title": "The brothers’ households in Maine",
-          "text": "The book calls William and Lewis farmers in West Brooksville, and Dwight a mechanic. It names their wives: Edith Hinckley, June Adams and Hazel M. Brooks. Their sister Lena was described as living with their parents. These names let the tree show the households around Seth.",
+          "title": "William, Lewis, Dwight and Lena",
+          "text": "William and Lewis farmed in West Brooksville. Dwight worked as a mechanic. The family history names Edith as William’s wife, June as Lewis’s, and Hazel as Dwight’s. It says their sister Lena lived with Alden and Marion.",
           "personIds": [
             "P-WILLIAM-TAPLEY-BLODGETT1896",
             "B22-R-EDITH-HINCKLEY",
@@ -42852,8 +42913,8 @@
         },
         {
           "id": "b22-seth-gertrude",
-          "title": "Seth’s work and an earlier marriage",
-          "text": "The retained Ancestry tree reports Seth’s marriage to Gertrude Hooper on 23 December 1919. The 1933 book names Gertrude as a Sedgwick schoolteacher and Seth as a General Electric employee in New York. His later family with Rosamond is already in the tree; these records do not date when the earlier marriage ended.",
+          "title": "Seth’s work takes him to New York",
+          "text": "The family’s Ancestry tree dates Seth’s marriage to Gertrude Hooper to December 1919. Limeburner describes Gertrude as a schoolteacher in Sedgwick and Seth as an employee of General Electric in New York. Seth later raised a family with Rosamond in Maine.",
           "personIds": [
             "I5",
             "B22-R-GERTRUDE-HOOPER",
@@ -42870,6 +42931,7 @@
           }
         }
       ],
+      "excerpt": "Alden farmed and later worked as an undertaker. Among his sons were farmers, a mechanic, and a General Electric employee.",
       "relatedStoryIds": []
     }
   ],
