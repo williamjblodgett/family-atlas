@@ -1455,3 +1455,48 @@ body.reader-open {overflow:hidden}
   .family-focus-card p { font-size: .9375rem; }
   .family-focus-card > .secondary-button { white-space: normal; }
 }
+
+.name-with-markers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+.name-with-markers > span:first-child { min-width: 0; }
+.person-markers {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex: none;
+  vertical-align: middle;
+}
+.person-marker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 6px;
+}
+.person-marker-veteran { background: #f5e8c8; color: #684606; }
+.person-marker-immigrant { background: #daeeea; color: #114e49; }
+.person-marker svg { display: block; width: 16px; height: 16px; }
+.tree-node .person-info .person-relation {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 20px;
+}
+.person-relation-label { overflow: hidden; text-overflow: ellipsis; }
+.tree-node .person-marker { width: 19px; height: 19px; border-radius: 4px; }
+.tree-node .person-marker svg { width: 13px; height: 13px; }
+.person-markers-labeled { flex-wrap: wrap; gap: 6px; }
+.person-markers-labeled .person-marker {
+  width: auto;
+  height: auto;
+  min-height: 26px;
+  gap: 5px;
+  padding: 4px 8px;
+  font: 600 .875rem/1.25 var(--sans);
+}
+.profile-hero > .person-markers { margin: 9px 0 2px; }

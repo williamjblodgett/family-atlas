@@ -1,4 +1,4 @@
-import { CARD, connectedPeople, parentIds, ancestors, initialExpansion, ancestorCount, treeLayout, relationTo, lifeLabel, birthLabel, searchPeople, yearOf, chronologicalEvents, siblingIds, siblingConnection, auntUncleIds, generationLabel, connectionPath, deathPrecision, mortalitySummary } from './tree-model.js';
+import { CARD, connectedPeople, parentIds, ancestors, initialExpansion, ancestorCount, treeLayout, relationTo, lifeLabel, birthLabel, searchPeople, yearOf, chronologicalEvents, siblingIds, siblingConnection, auntUncleIds, generationLabel, connectionPath, deathPrecision, mortalitySummary, personMarkers } from './tree-model.js';
 import { createRecordReader } from './record-reader.js';
 import { personalizeStory, storyConnectionSentence } from './story-perspective.js';
 
@@ -60,7 +60,15 @@ const icon = name => ({
   minus: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10"/></svg>',
   book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6c2 0 2 1 2 2v14c0-2-2-2-3-2H4zM20 4h-6c-2 0-2 1-2 2v14c0-2 2-2 3-2h5z"/></svg>',
   image: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="2"/><path d="m3 17 6-6 5 5 3-3 4 4"/></svg>',
+  veteran: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="m12 1.8 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3L7 14 2 9.1l6.9-1z"/></svg>',
+  immigrant: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M11 2v12H3zm2 3 7 9h-7zM2 16h20l-3 5H5z"/></svg>',
 }[name] || '');
+
+const markerLabels = { veteran: 'Veteran', immigrant: 'Immigrant' };
+function markerBadges(markers, labeled = false) {
+  if (!markers.length) return '';
+  return `<span class="person-markers${labeled ? ' person-markers-labeled' : ''}">${markers.map(marker => `<span class="person-marker person-marker-${marker}" title="${markerLabels[marker]}">${icon(marker)}<span${labeled ? '' : ' class="sr-only"'}>${markerLabels[marker]}</span></span>`).join('')}</span>`;
+}
 
 function nameOf(person) { return person?.id === family?.rootId ? 'Will Blodgett' : person?.name || 'Family member'; }
 function relationship(id) { const label = relationTo(people, state.viewerId, id); return id !== state.viewerId && (Boolean(people.get(id)?.researchOnly) !== Boolean(people.get(state.viewerId)?.researchOnly)) ? `Possible: ${label.toLowerCase()}` : label; }
@@ -180,11 +188,13 @@ function renderTree({ center = false } = {}) {
   if (!total) $('tree-empty').textContent = 'This is where this branch begins for now. Explore the profile or choose another person to keep going.';
   $('tree-nodes').innerHTML = layout.nodes.map(node => {
     const person = node.person;
+    const markers = personMarkers(person);
+    const markerNames = markers.length ? `. ${markers.map(marker => markerLabels[marker]).join(', ')}` : '';
     const expanded = state.expanded.has(node.id);
     const count = ancestorCount(people, node.id, state.generations - node.depth);
     return `<div class="tree-node" style="left:${node.x}px;top:${node.y}px;width:${CARD.width}px;height:${CARD.height}px" data-node-key="${node.key}">
-      <button type="button" class="person-card branch-${node.side}${node.depth === 0 ? ' is-focus' : ''}${state.selectedId === node.id ? ' is-selected' : ''}" data-person="${h(node.id)}" aria-label="${h(nameOf(person))}, ${h(relationship(node.id))}. Open profile${vitalPlace(person, 'birth') ? `. Born ${h(vitalPlace(person, 'birth'))}` : ''}${vitalPlace(person, 'death') ? `. Died ${h(vitalPlace(person, 'death'))}` : ''}">
-        ${avatar(person)}<span class="person-info"><span class="person-relation">${node.depth === 0 ? 'Tree focus' : h(relationship(node.id))}</span><span class="person-name">${h(nameOf(person))}</span><span class="person-dates">${h(lifeLabel(person))}</span>${cardPlaces(person, true)}</span>
+      <button type="button" class="person-card branch-${node.side}${node.depth === 0 ? ' is-focus' : ''}${state.selectedId === node.id ? ' is-selected' : ''}" data-person="${h(node.id)}" aria-label="${h(nameOf(person))}, ${h(relationship(node.id))}${markerNames}. Open profile${vitalPlace(person, 'birth') ? `. Born ${h(vitalPlace(person, 'birth'))}` : ''}${vitalPlace(person, 'death') ? `. Died ${h(vitalPlace(person, 'death'))}` : ''}">
+        ${avatar(person)}<span class="person-info"><span class="person-relation"><span class="person-relation-label">${node.depth === 0 ? 'Tree focus' : h(relationship(node.id))}</span>${markerBadges(markers)}</span><span class="person-name">${h(nameOf(person))}</span><span class="person-dates">${h(lifeLabel(person))}</span>${cardPlaces(person, true)}</span>
       </button>${node.expandable ? `<button type="button" class="node-expand${expanded ? ' is-expanded' : ''}" data-expand="${h(node.id)}" aria-expanded="${expanded}" aria-label="${expanded ? 'Collapse' : 'Show'} parents of ${h(nameOf(person))}" title="${expanded ? 'Collapse branch' : `${count} earlier family members`}">${icon(expanded ? 'minus' : 'expand')}<span>${expanded ? '' : count}</span></button>` : ''}
     </div>`;
   }).join('');
@@ -225,7 +235,7 @@ function renderFamily(known) {
   const tiles = ids => ids.map(id => people.get(id)).filter(Boolean).map(person => familyTile(person)).join('');
   const parents = parentIds(focus, people).filter(id => state.branch === 'both' || (state.branch === 'maternal' ? id === focus.motherId : id === focus.fatherId));
   const siblings = siblingIds(people, focus.id), bloodAunts = [...new Set(parents.flatMap(id => siblingIds(people, id)))], aunts = [...new Set([...bloodAunts, ...bloodAunts.flatMap(id => people.get(id).spouses || [])])];
-  $('family-focus').innerHTML = `<div class="family-focus-card">${avatar(focus, 'profile-avatar')}<div><p class="eyebrow">${h(relationship(focus.id))}</p><h3>${h(nameOf(focus))}</h3><p>${h(lifeLabel(focus))}</p>${cardPlaces(focus)}</div><button type="button" class="secondary-button" data-person="${h(focus.id)}">View profile</button></div>`;
+  $('family-focus').innerHTML = `<div class="family-focus-card">${avatar(focus, 'profile-avatar')}<div><p class="eyebrow">${h(relationship(focus.id))}</p><h3 class="name-with-markers"><span>${h(nameOf(focus))}</span>${markerBadges(personMarkers(focus))}</h3><p>${h(lifeLabel(focus))}</p>${cardPlaces(focus)}</div><button type="button" class="secondary-button" data-person="${h(focus.id)}">View profile</button></div>`;
   $('family-parents').innerHTML = `<h3>Parents</h3><div class="family-grid">${parents.length ? tiles(parents) : '<p class="muted">No earlier parents are connected yet. The profile shows the sources we have.</p>'}</div>`;
   $('family-siblings').innerHTML = `<h3>Siblings</h3><div class="family-grid">${siblings.length ? siblings.map(id => familyTile(people.get(id), siblingContext(focus.id, id))).join('') : '<p class="muted">No siblings recorded.</p>'}</div><h3>Aunts &amp; uncles</h3><div class="family-grid">${aunts.length ? tiles(aunts) : '<p class="muted">No aunts or uncles are recorded here yet. Center on a parent or grandparent to explore their wider family.</p>'}</div>`;
   $('family-children').innerHTML = `<h3>Children in this tree</h3><div class="family-grid">${focus.children?.length ? tiles(focus.children) : '<p class="muted">No children recorded.</p>'}</div>${focus.spouses?.length ? `<h3>Spouse${focus.spouses.length > 1 ? 's' : ''}</h3><div class="family-grid">${tiles(focus.spouses)}</div>` : ''}`;
@@ -281,7 +291,7 @@ function fitTree() {
 }
 
 function personButton(person, className = 'directory-card', context = '') {
-  return `<button type="button" class="${className}" data-person="${h(person.id)}">${avatar(person, 'directory-avatar')}<span class="directory-info"><strong>${h(nameOf(person))}</strong><span>${h(relationship(person.id))}</span>${context ? `<span class="sibling-context">${h(context)}</span>` : ''}<span class="directory-dates">${h(lifeLabel(person))}</span>${cardPlaces(person)}${researchBadge(person)}</span></button>`;
+  return `<button type="button" class="${className}" data-person="${h(person.id)}">${avatar(person, 'directory-avatar')}<span class="directory-info"><strong class="name-with-markers"><span>${h(nameOf(person))}</span>${markerBadges(personMarkers(person))}</strong><span>${h(relationship(person.id))}</span>${context ? `<span class="sibling-context">${h(context)}</span>` : ''}<span class="directory-dates">${h(lifeLabel(person))}</span>${cardPlaces(person)}${researchBadge(person)}</span></button>`;
 }
 function renderPeople() {
   const direct = ancestors(people, state.viewerId, 20);
@@ -446,7 +456,7 @@ function showPerson(id, trigger, previousProfile) {
   const events = chronologicalEvents(person.events);
   const researchLink = (family.researchLinks || []).find(link => link.childId === id || link.parentId === id);
   const path = connectionPath(people, state.viewerId, id);
-  $('person-content').innerHTML = `<div class="profile-hero">${avatar(person, 'profile-avatar', true)}<p class="eyebrow">${h(relationship(id))}</p><h2 id="profile-name">${h(nameOf(person))}</h2><p class="profile-meta">${h(lifeLabel(person))}</p>${researchBadge(person)}</div>
+  $('person-content').innerHTML = `<div class="profile-hero">${avatar(person, 'profile-avatar', true)}<p class="eyebrow">${h(relationship(id))}</p><h2 id="profile-name">${h(nameOf(person))}</h2><p class="profile-meta">${h(lifeLabel(person))}</p>${markerBadges(personMarkers(person), true)}${researchBadge(person)}</div>
     ${person.researchOnly || researchLink ? `<section class="connection-note"><h3>A possible earlier connection</h3><p>${h(researchLink?.notes || 'This person belongs to the earlier Blodgett research branch. Their connection to Will depends on probable parent links between the Maine and Medford families.')}</p>${researchLink?.sourceIds?.length ? `<ul class="source-list">${sourceMarkup(researchLink.sourceIds)}</ul>` : ''}</section>` : ''}
     <div class="profile-actions"><button type="button" class="primary-button" data-focus="${h(id)}">Explore this branch</button><button type="button" class="secondary-button" data-copy-profile="${h(id)}">Copy profile link</button></div>
     <nav class="profile-shortcuts" aria-label="In this family profile"><button type="button" data-profile-jump="profile-family">Family</button><button type="button" data-profile-jump="profile-siblings">Siblings</button>${relatedStories.length ? '<button type="button" data-profile-jump="profile-stories">Stories</button>' : ''}<button type="button" data-profile-jump="profile-sources">Records</button></nav>

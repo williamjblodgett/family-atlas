@@ -1,5 +1,16 @@
 export const CARD = { width: 240, height: 156, column: 324, row: 192, padding: 36 };
 
+const serviceEvents = ['Military', 'Military service', 'Enlistment'];
+const immigrationEvents = ['Immigration', 'Emigration'];
+
+export function personMarkers(person) {
+  const recorded = new Set((person?.events || []).filter(event => event.sourceIds?.length).map(event => event.type));
+  const markers = [];
+  if (serviceEvents.some(type => recorded.has(type))) markers.push('veteran');
+  if (immigrationEvents.some(type => recorded.has(type))) markers.push('immigrant');
+  return markers;
+}
+
 export function indexPeople(people) {
   return new Map(people.map(person => [person.id, person]));
 }

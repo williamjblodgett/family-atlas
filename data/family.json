@@ -372,6 +372,16 @@
           "sourceIds": [
             "S6"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 1940",
+          "place": "Brooksville, Maine, USA",
+          "description": "Her Ontario birth registration identifies Peterborough as her birthplace. The 1940 census places her in the Blodgett household in Brooksville, Maine.",
+          "sourceIds": [
+            "S18",
+            "S7"
+          ]
         }
       ],
       "branch": "paternal",
@@ -1370,6 +1380,16 @@
           "sourceIds": [
             "S19"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 1954",
+          "place": "San Antonio, Texas, USA",
+          "description": "His death certificate gives Canada as his birthplace, San Antonio as his usual residence and eleven years in San Antonio. It does not give a first United States arrival date.",
+          "sourceIds": [
+            "S19",
+            "H1-S-PATTERSON1911"
+          ]
         }
       ],
       "branch": "paternal",
@@ -1525,6 +1545,16 @@
           "description": "Angus and Mary share a household with all six children in the census.",
           "sourceIds": [
             "S25"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "1852 (1901 census reported)",
+          "place": "Canada",
+          "description": "The 1901 Peterborough census reports a Scottish birthplace and gives 1852 as Angus’s immigration year. It does not name his port of arrival.",
+          "sourceIds": [
+            "S25",
+            "S19"
           ]
         }
       ],
@@ -2168,6 +2198,15 @@
           "sourceIds": [
             "DELTA-AO-S-AHEARN1860"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 20 August 1857",
+          "place": "United States",
+          "description": "The original Providence marriage records Irish birth and established Providence residence. This supports settled migration to the United States by the marriage date; the vessel, entry port and actual arrival year are not established.",
+          "sourceIds": [
+            "S27"
+          ]
         }
       ],
       "branch": "paternal",
@@ -2274,6 +2313,15 @@
           "sourceIds": [
             "DELTA-AO-S-AHEARN1860"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 20 August 1857",
+          "place": "United States",
+          "description": "The original Providence marriage records Irish birth and established Providence residence. This supports settled migration to the United States by the marriage date; the vessel, entry port and actual arrival year are not established.",
+          "sourceIds": [
+            "S27"
+          ]
         }
       ],
       "branch": "paternal",
@@ -2367,6 +2415,15 @@
           "sourceIds": [
             "DELTA-AO-S-AHEARN1860"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 4 July 1860",
+          "place": "United States",
+          "description": "The controlled 1860 Branford household records Irish birth and residence with the multigeneration Ahearn family. This supports settled migration by the census date, not an exact arrival year, vessel or entry port.",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
         }
       ],
       "branch": "paternal",
@@ -2456,6 +2513,15 @@
           "type": "Birth",
           "date": "About 1810 (census estimate)",
           "place": "Ireland",
+          "sourceIds": [
+            "DELTA-AO-S-AHEARN1860"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 4 July 1860",
+          "place": "United States",
+          "description": "The controlled 1860 Branford household records Irish birth and residence with the multigeneration Ahearn family. This supports settled migration by the census date, not an exact arrival year, vessel or entry port.",
           "sourceIds": [
             "DELTA-AO-S-AHEARN1860"
           ]
@@ -2796,6 +2862,15 @@
           "place": "Providence, Rhode Island, USA",
           "sourceIds": [
             "DP-S-JOHN-FAY1950"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 8 January 1894",
+          "place": "United States",
+          "description": "His controlled signed Providence bank entry records County Monaghan birth and settled Providence residence and wool-sorting work. This establishes migration by the bank date; it does not supply a vessel, port or first-arrival year.",
+          "sourceIds": [
+            "S33"
           ]
         }
       ],
@@ -3165,6 +3240,16 @@
             "S31",
             "DI-S-MATTHEW1916"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 1870",
+          "place": "Woonsocket, Rhode Island, USA",
+          "description": "The 1870 marriage register identifies Matthew as Ireland-born and a resident of Woonsocket. The year is a bound on his move, rather than a recorded arrival.",
+          "sourceIds": [
+            "S31",
+            "DI-S-MATTHEW1916"
+          ]
         }
       ],
       "branch": "paternal",
@@ -3313,6 +3398,16 @@
           "type": "Birth",
           "date": "About 1847 (marriage age; records differ)",
           "place": "Ireland",
+          "sourceIds": [
+            "S31",
+            "DI-S-MARGARET1912"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 1870",
+          "place": "Woonsocket, Rhode Island, USA",
+          "description": "The 1870 marriage register identifies Margaret as Ireland-born and a resident of Woonsocket. The year is a bound on her move, rather than a recorded arrival.",
           "sourceIds": [
             "S31",
             "DI-S-MARGARET1912"
@@ -3859,7 +3954,17 @@
         "The July 1955 engagement announcement identifies James as serving in the U.S. Navy, stationed in Philadelphia.",
         "Birth year 1936 is reported in the existing Ancestry tree. The exact birthday remains withheld and the current life status is unchanged."
       ],
-      "events": [],
+      "events": [
+        {
+          "type": "Military service",
+          "date": "14 July 1955",
+          "place": "Philadelphia, Pennsylvania, USA",
+          "description": "The contemporary engagement announcement reports James R. Poland serving in the U.S. Navy and stationed in Philadelphia. This is the newspaper publication date, not an enlistment date or service-start date.",
+          "sourceIds": [
+            "S53"
+          ]
+        }
+      ],
       "branch": "maternal",
       "generation": 2,
       "summary": "The 1955 announcement names James R. Poland of Round Pond, serving in the U.S. Navy."
@@ -5407,6 +5512,16 @@
             "DA-M-S-MARY1911",
             "DA-M-S-FARRIN1880"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 1880",
+          "place": "Bristol, Maine, USA",
+          "description": "The 1880 Bristol household lists Mary as born in New Brunswick. Her Maine death registration identifies Beaver Harbor, New Brunswick.",
+          "sourceIds": [
+            "DA-M-S-FARRIN1880",
+            "DA-M-S-MARY1911"
+          ]
         }
       ],
       "branch": "maternal",
@@ -5458,11 +5573,13 @@
         "S66",
         "S64",
         "PM1-A-S-ALONZO-TREE",
-        "PM1-A-S-DYER1850"
+        "PM1-A-S-DYER1850",
+        "DA-M-S-ANNIE-PENSION"
       ],
       "notes": [
         "The controlled owner-tree profile reports birth 7 March 1847 at Montville, Maine. This full date is displayed as Ancestry tree reported. His original 1878 death gives age 31 years 4 months 10 days and the same birthplace; no civil birth certificate has been newly inspected. The newly read 1850 original records Alonzo D. aged 2 rather than the index’s 0, a one-year age variation from the tree date that remains visible.",
-        "His son's 1910 marriage form repeats the parents' Boston residence and occupations even though the father had died in 1878. These parental fields describe the family and do not show either parent surviving until 1910."
+        "His son's 1910 marriage form repeats the parents' Boston residence and occupations even though the father had died in 1878. These parental fields describe the family and do not show either parent surviving until 1910.",
+        "The original pension index names Alonzo D. Dyer and widow Annie A. Dyer with Company H, 2nd Maine Cavalry. His exact enlistment and muster dates and rank are not established."
       ],
       "events": [
         {
@@ -5499,6 +5616,17 @@
           "description": "Alonzo D., age 2 on the original, with Henry and Mary B. Dyer; enumerated 9 August for the 1 June population reference.",
           "sourceIds": [
             "PM1-A-S-DYER1850"
+          ]
+        },
+        {
+          "type": "Military service",
+          "date": "",
+          "place": "",
+          "description": "The original Civil War pension index identifies soldier Alonzo D. Dyer, widow Annie A. Dyer, and service in Company H, 2nd Maine Cavalry. The matching controlled husband–widow pair and the widow filing after his 1878 death support this service identification cumulatively. No enlistment date, service locality, rank or battle is supplied.",
+          "sourceIds": [
+            "DA-M-S-ANNIE-PENSION",
+            "S65",
+            "S66"
           ]
         }
       ],
@@ -8105,6 +8233,16 @@
           "sourceIds": [
             "AS-DATE-P-FRANK-YOUNG"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 1890",
+          "place": "Isabella Township, Isabella County, Michigan, USA",
+          "description": "The 1890 marriage return lists Frank as born in Canada and living and working in Michigan. His first arrival is undated.",
+          "sourceIds": [
+            "DA-P-S-FRANK-MARY1890",
+            "DA-P-S-FRANK-YOUNG1937"
+          ]
         }
       ],
       "living": false,
@@ -8187,6 +8325,16 @@
           "sourceIds": [
             "DA-P-S-MARY-MURPHY1938",
             "DA-P-S-FRANK-MARY1890"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 1890",
+          "place": "Denver Township, Isabella County, Michigan, USA",
+          "description": "The 1890 marriage return lists Mary as born in Canada and living in Michigan. Her later death certificate identifies Simcoe, Ontario, as her birthplace.",
+          "sourceIds": [
+            "DA-P-S-FRANK-MARY1890",
+            "DA-P-S-MARY-MURPHY1938"
           ]
         }
       ],
@@ -9849,6 +9997,16 @@
             "DP-S-WOBURN-DEATHS15",
             "P-S-SEWALL594"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "1635",
+          "place": "New England",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "sourceIds": [
+            "P-S-HOTTEN1635",
+            "P-S-GREATMIGRATION"
+          ]
         }
       ],
       "living": false,
@@ -9986,6 +10144,16 @@
           "sourceIds": [
             "DP-S-GREAT-MIGRATION"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "1635",
+          "place": "New England",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "sourceIds": [
+            "P-S-HOTTEN1635",
+            "P-S-GREATMIGRATION"
+          ]
         }
       ],
       "generation": null,
@@ -10009,7 +10177,8 @@
       "sourceIds": [
         "P-S-HOTTEN1635",
         "P-S-THOMAS-WILL",
-        "DP-S-GREAT-MIGRATION"
+        "DP-S-GREAT-MIGRATION",
+        "P-S-GREATMIGRATION"
       ],
       "branch": "paternal",
       "researchOnly": true,
@@ -10048,6 +10217,16 @@
           "place": "Woburn, Massachusetts, USA",
           "sourceIds": [
             "DP-S-GREAT-MIGRATION"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "1635",
+          "place": "New England",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "sourceIds": [
+            "P-S-HOTTEN1635",
+            "P-S-GREATMIGRATION"
           ]
         }
       ],
@@ -10438,6 +10617,16 @@
           "place": "Chelmsford, Massachusetts, USA",
           "sourceIds": [
             "DP-S-DANIEL1672"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "1635",
+          "place": "New England",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "sourceIds": [
+            "P-S-HOTTEN1635",
+            "P-S-GREATMIGRATION"
           ]
         }
       ],
@@ -11753,6 +11942,15 @@
           "type": "Death",
           "date": "8 September 1944",
           "place": "",
+          "sourceIds": [
+            "AS-S-ALONZO-INTERMENT1948"
+          ]
+        },
+        {
+          "type": "Military service",
+          "date": "8 September 1944",
+          "place": "",
+          "description": "The original National Cemetery interment form identifies him as Pfc., U.S. Army, Company B, 48th Armored Infantry Battalion, 5th Armored Division, and marks that he died on active duty during World War II. This is his recorded death date, not enlistment; no exact death locality or cause is established.",
           "sourceIds": [
             "AS-S-ALONZO-INTERMENT1948"
           ]
@@ -19103,6 +19301,16 @@
           "sourceIds": [
             "DELTA-AO-S-AHEARN1860"
           ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 4 July 1860",
+          "place": "United States",
+          "description": "The established family identification connects his 1843 Ballymacoda–Ladysbridge baptism with the Irish-born teenager in the 1860 Branford household. Migration is established by that census; the actual voyage and arrival year are unknown. No later New Haven officer identity is inferred.",
+          "sourceIds": [
+            "S37",
+            "DELTA-AO-S-AHEARN1860"
+          ]
         }
       ],
       "parents": [
@@ -19454,6 +19662,15 @@
             "DELTA-FAY-S-DENNIS1920"
           ],
           "description": "Burial destination stated; exact date and grave unresolved."
+        },
+        {
+          "type": "Immigration",
+          "date": "About 1 May 1890 (1917 declaration report)",
+          "place": "Boston, Massachusetts, USA",
+          "description": "In his signed 1917 declaration of intention, Dennis reported emigrating from Liverpool on Samaria, arrival at Boston on or about 1 May 1890, and last foreign residence Barrow-in-Furness. This is a retrospective self-report, not a matched passenger manifest or proof of completed naturalization.",
+          "sourceIds": [
+            "DELTA-FAY-S-DENNIS1917"
+          ]
         }
       ],
       "parents": [
@@ -19556,6 +19773,16 @@
             "DELTA-FAY-S-MARGARET1912"
           ],
           "description": "Burial destination stated; no interment date or final plot identity established."
+        },
+        {
+          "type": "Immigration",
+          "date": "By 23 November 1874",
+          "place": "United States",
+          "description": "The original Woonsocket marriage records Irish birth and Woonsocket residence. Her presence in Rhode Island by this date conflicts with treating the later census immigration year 1875 as a proved first arrival. No vessel or shared voyage is established.",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1874",
+            "DELTA-FAY-S-MARGARET1905"
+          ]
         }
       ],
       "parents": [
@@ -19640,6 +19867,15 @@
           "sourceIds": [
             "DELTA-FAY-S-JOHNBLACKBURN1887",
             "DELTA-FAY-S-DIRECTORY1888"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By 23 November 1874",
+          "place": "United States",
+          "description": "The original marriage records English birth, Providence residence and wool-sorting work. This supports settled migration by the wedding date; the actual crossing year, vessel and port remain unknown.",
+          "sourceIds": [
+            "DELTA-FAY-S-MARGARET1874"
           ]
         }
       ],
