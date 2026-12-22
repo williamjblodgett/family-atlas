@@ -1,0 +1,682 @@
+{
+  "locations": {
+    "gn-2638360": {
+      "label": "Scotland",
+      "lat": 56,
+      "lon": -4,
+      "precision": "region",
+      "source": "GeoNames 2638360, GB country extract, retrieved 22 December 2026; https://www.geonames.org/2638360/ ; CC BY 4.0"
+    },
+    "gn-2654313": {
+      "label": "Bures Saint Mary, Suffolk, England",
+      "lat": 51.9724,
+      "lon": 0.77488,
+      "precision": "locality",
+      "source": "GeoNames 2654313, GB country extract, retrieved 22 December 2026; https://www.geonames.org/2654313/ ; CC BY 4.0"
+    },
+    "gn-2921044": {
+      "label": "Germany",
+      "lat": 51.5,
+      "lon": 10.5,
+      "precision": "country",
+      "source": "GeoNames 2921044, DE country extract, retrieved 22 December 2026; https://www.geonames.org/2921044/ ; CC BY 4.0"
+    },
+    "gn-2962567": {
+      "label": "County Monaghan, Ulster, Ireland",
+      "lat": 54.25,
+      "lon": -7,
+      "precision": "county",
+      "source": "GeoNames 2962567, IE country extract, retrieved 22 December 2026; https://www.geonames.org/2962567/ ; CC BY 4.0"
+    },
+    "gn-2963597": {
+      "label": "Ireland",
+      "lat": 53,
+      "lon": -8,
+      "precision": "country",
+      "source": "GeoNames 2963597, IE country extract, retrieved 22 December 2026; https://www.geonames.org/2963597/ ; CC BY 4.0"
+    },
+    "gn-2965139": {
+      "label": "County Cork, Munster, Ireland",
+      "lat": 51.96667,
+      "lon": -8.58333,
+      "precision": "county",
+      "source": "GeoNames 2965139, IE country extract, retrieved 22 December 2026; https://www.geonames.org/2965139/ ; CC BY 4.0"
+    },
+    "gn-4174757": {
+      "label": "Tampa, Florida, USA",
+      "lat": 27.94752,
+      "lon": -82.45843,
+      "precision": "locality",
+      "source": "GeoNames 4174757, US country extract, retrieved 22 December 2026; https://www.geonames.org/4174757/ ; CC BY 4.0"
+    },
+    "gn-4195817": {
+      "label": "Fort Gordon, Georgia, USA",
+      "lat": 33.42097,
+      "lon": -82.16206,
+      "precision": "locality",
+      "source": "GeoNames 4195817, US country extract, retrieved 22 December 2026; https://www.geonames.org/4195817/ ; CC BY 4.0"
+    },
+    "gn-4726206": {
+      "label": "San Antonio, Texas, USA",
+      "lat": 29.42412,
+      "lon": -98.49363,
+      "precision": "locality",
+      "source": "GeoNames 4726206, US country extract, retrieved 22 December 2026; https://www.geonames.org/4726206/ ; CC BY 4.0"
+    },
+    "gn-4832458": {
+      "label": "Rockland, Maine, USA",
+      "lat": 44.10369,
+      "lon": -69.10893,
+      "precision": "locality",
+      "source": "GeoNames 4832458, US country extract, retrieved 22 December 2026; https://www.geonames.org/4832458/ ; CC BY 4.0"
+    },
+    "gn-4832484": {
+      "label": "Union, Maine, USA",
+      "lat": 44.21147,
+      "lon": -69.27421,
+      "precision": "locality",
+      "source": "GeoNames 4832484, US country extract, retrieved 22 December 2026; https://www.geonames.org/4832484/ ; CC BY 4.0"
+    },
+    "gn-4839822": {
+      "label": "Norwalk, Connecticut, USA",
+      "lat": 41.1176,
+      "lon": -73.4079,
+      "precision": "locality",
+      "source": "GeoNames 4839822, US country extract, retrieved 22 December 2026; https://www.geonames.org/4839822/ ; CC BY 4.0"
+    },
+    "gn-4930956": {
+      "label": "Boston, Massachusetts, USA",
+      "lat": 42.35843,
+      "lon": -71.05977,
+      "precision": "locality",
+      "source": "GeoNames 4930956, US country extract, retrieved 22 December 2026; https://www.geonames.org/4930956/ ; CC BY 4.0"
+    },
+    "gn-4931972": {
+      "label": "Cambridge, Massachusetts, USA",
+      "lat": 42.3751,
+      "lon": -71.10561,
+      "precision": "locality",
+      "source": "GeoNames 4931972, US country extract, retrieved 22 December 2026; https://www.geonames.org/4931972/ ; CC BY 4.0"
+    },
+    "gn-4932869": {
+      "label": "Chelmsford, Massachusetts, USA",
+      "lat": 42.59981,
+      "lon": -71.36728,
+      "precision": "locality",
+      "source": "GeoNames 4932869, US country extract, retrieved 22 December 2026; https://www.geonames.org/4932869/ ; CC BY 4.0"
+    },
+    "gn-4943629": {
+      "label": "Medford, Massachusetts, USA",
+      "lat": 42.41843,
+      "lon": -71.10616,
+      "precision": "locality",
+      "source": "GeoNames 4943629, US country extract, retrieved 22 December 2026; https://www.geonames.org/4943629/ ; CC BY 4.0"
+    },
+    "gn-4945055": {
+      "label": "Needham, Massachusetts, USA",
+      "lat": 42.28343,
+      "lon": -71.23283,
+      "precision": "locality",
+      "source": "GeoNames 4945055, US country extract, retrieved 22 December 2026; https://www.geonames.org/4945055/ ; CC BY 4.0"
+    },
+    "gn-4950654": {
+      "label": "Sharon, Massachusetts, USA",
+      "lat": 42.12371,
+      "lon": -71.17866,
+      "precision": "locality",
+      "source": "GeoNames 4950654, US country extract, retrieved 22 December 2026; https://www.geonames.org/4950654/ ; CC BY 4.0"
+    },
+    "gn-4950790": {
+      "label": "Sherborn, Massachusetts, USA",
+      "lat": 42.23899,
+      "lon": -71.36978,
+      "precision": "locality",
+      "source": "GeoNames 4950790, US country extract, retrieved 22 December 2026; https://www.geonames.org/4950790/ ; CC BY 4.0"
+    },
+    "gn-4953127": {
+      "label": "Topsfield, Massachusetts, USA",
+      "lat": 42.63759,
+      "lon": -70.9495,
+      "precision": "locality",
+      "source": "GeoNames 4953127, US country extract, retrieved 22 December 2026; https://www.geonames.org/4953127/ ; CC BY 4.0"
+    },
+    "gn-4956032": {
+      "label": "Woburn, Massachusetts, USA",
+      "lat": 42.47926,
+      "lon": -71.15228,
+      "precision": "locality",
+      "source": "GeoNames 4956032, US country extract, retrieved 22 December 2026; https://www.geonames.org/4956032/ ; CC BY 4.0"
+    },
+    "gn-4956184": {
+      "label": "Worcester, Massachusetts, USA",
+      "lat": 42.26259,
+      "lon": -71.80229,
+      "precision": "locality",
+      "source": "GeoNames 4956184, US country extract, retrieved 22 December 2026; https://www.geonames.org/4956184/ ; CC BY 4.0"
+    },
+    "gn-4956815": {
+      "label": "Appleton, Maine, USA",
+      "lat": 44.28924,
+      "lon": -69.25088,
+      "precision": "locality",
+      "source": "GeoNames 4956815, US country extract, retrieved 22 December 2026; https://www.geonames.org/4956815/ ; CC BY 4.0"
+    },
+    "gn-4957280": {
+      "label": "Bangor, Maine, USA",
+      "lat": 44.79884,
+      "lon": -68.77265,
+      "precision": "locality",
+      "source": "GeoNames 4957280, US country extract, retrieved 22 December 2026; https://www.geonames.org/4957280/ ; CC BY 4.0"
+    },
+    "gn-4957956": {
+      "label": "Belfast, Maine, USA",
+      "lat": 44.42591,
+      "lon": -69.00642,
+      "precision": "locality",
+      "source": "GeoNames 4957956, US country extract, retrieved 22 December 2026; https://www.geonames.org/4957956/ ; CC BY 4.0"
+    },
+    "gn-4958721": {
+      "label": "Blue Hill, Maine, USA",
+      "lat": 44.41397,
+      "lon": -68.58669,
+      "precision": "locality",
+      "source": "GeoNames 4958721, US country extract, retrieved 22 December 2026; https://www.geonames.org/4958721/ ; CC BY 4.0"
+    },
+    "gn-4959312": {
+      "label": "Bristol, Maine, USA",
+      "lat": 43.95758,
+      "lon": -69.50921,
+      "precision": "locality",
+      "source": "GeoNames 4959312, US country extract, retrieved 22 December 2026; https://www.geonames.org/4959312/ ; CC BY 4.0"
+    },
+    "gn-4959371": {
+      "label": "Brooksville, Maine, USA",
+      "lat": 44.34674,
+      "lon": -68.68364,
+      "precision": "locality",
+      "source": "GeoNames 4959371, US country extract, retrieved 22 December 2026; https://www.geonames.org/4959371/ ; CC BY 4.0"
+    },
+    "gn-4960381": {
+      "label": "Castine, Maine, USA",
+      "lat": 44.38785,
+      "lon": -68.79975,
+      "precision": "locality",
+      "source": "GeoNames 4960381, US country extract, retrieved 22 December 2026; https://www.geonames.org/4960381/ ; CC BY 4.0"
+    },
+    "gn-4961475": {
+      "label": "Coopers Mills, Maine, USA",
+      "lat": 44.25896,
+      "lon": -69.55199,
+      "precision": "locality",
+      "source": "GeoNames 4961475, US country extract, retrieved 22 December 2026; https://www.geonames.org/4961475/ ; CC BY 4.0"
+    },
+    "gn-4962066": {
+      "label": "Damariscotta, Maine, USA",
+      "lat": 44.03286,
+      "lon": -69.51866,
+      "precision": "locality",
+      "source": "GeoNames 4962066, US country extract, retrieved 22 December 2026; https://www.geonames.org/4962066/ ; CC BY 4.0"
+    },
+    "gn-4962384": {
+      "label": "Deer Isle, Maine, USA",
+      "lat": 44.22397,
+      "lon": -68.67753,
+      "precision": "locality",
+      "source": "GeoNames 4962384, US country extract, retrieved 22 December 2026; https://www.geonames.org/4962384/ ; CC BY 4.0"
+    },
+    "gn-4962481": {
+      "label": "Detroit, Maine, USA",
+      "lat": 44.79257,
+      "lon": -69.29671,
+      "precision": "locality",
+      "source": "GeoNames 4962481, US country extract, retrieved 22 December 2026; https://www.geonames.org/4962481/ ; CC BY 4.0"
+    },
+    "gn-4964943": {
+      "label": "Friendship, Maine, USA",
+      "lat": 43.98369,
+      "lon": -69.33394,
+      "precision": "locality",
+      "source": "GeoNames 4964943, US country extract, retrieved 22 December 2026; https://www.geonames.org/4964943/ ; CC BY 4.0"
+    },
+    "gn-4968141": {
+      "label": "Islesboro, Maine, USA",
+      "lat": 44.30841,
+      "lon": -68.90337,
+      "precision": "locality",
+      "source": "GeoNames 4968141, US country extract, retrieved 22 December 2026; https://www.geonames.org/4968141/ ; CC BY 4.0"
+    },
+    "gn-4969470": {
+      "label": "Liberty, Maine, USA",
+      "lat": 44.38924,
+      "lon": -69.30282,
+      "precision": "locality",
+      "source": "GeoNames 4969470, US country extract, retrieved 22 December 2026; https://www.geonames.org/4969470/ ; CC BY 4.0"
+    },
+    "gn-4969592": {
+      "label": "Lincolnville, Maine, USA",
+      "lat": 44.28119,
+      "lon": -69.00865,
+      "precision": "locality",
+      "source": "GeoNames 4969592, US country extract, retrieved 22 December 2026; https://www.geonames.org/4969592/ ; CC BY 4.0"
+    },
+    "gn-4971068": {
+      "label": "Maine, USA",
+      "lat": 45.50032,
+      "lon": -69.24977,
+      "precision": "region",
+      "source": "GeoNames 4971068, US country extract, retrieved 22 December 2026; https://www.geonames.org/4971068/ ; CC BY 4.0"
+    },
+    "gn-4972413": {
+      "label": "Montville, Maine, USA",
+      "lat": 44.4483,
+      "lon": -69.27831,
+      "precision": "locality",
+      "source": "GeoNames 4972413, US country extract, retrieved 22 December 2026; https://www.geonames.org/4972413/ ; CC BY 4.0"
+    },
+    "gn-4973308": {
+      "label": "Newburgh, Maine, USA",
+      "lat": 44.7144,
+      "lon": -69.01658,
+      "precision": "locality",
+      "source": "GeoNames 4973308, US country extract, retrieved 22 December 2026; https://www.geonames.org/4973308/ ; CC BY 4.0"
+    },
+    "gn-4973580": {
+      "label": "North Haven, Maine, USA",
+      "lat": 44.12814,
+      "lon": -68.8742,
+      "precision": "locality",
+      "source": "GeoNames 4973580, US country extract, retrieved 22 December 2026; https://www.geonames.org/4973580/ ; CC BY 4.0"
+    },
+    "gn-4974967": {
+      "label": "Penobscot, Maine, USA",
+      "lat": 44.46452,
+      "lon": -68.71114,
+      "precision": "locality",
+      "source": "GeoNames 4974967, US country extract, retrieved 22 December 2026; https://www.geonames.org/4974967/ ; CC BY 4.0"
+    },
+    "gn-4975802": {
+      "label": "Portland, Maine, USA",
+      "lat": 43.65737,
+      "lon": -70.2589,
+      "precision": "locality",
+      "source": "GeoNames 4975802, US country extract, retrieved 22 December 2026; https://www.geonames.org/4975802/ ; CC BY 4.0"
+    },
+    "gn-4976817": {
+      "label": "Rockport, Maine, USA",
+      "lat": 44.18452,
+      "lon": -69.07615,
+      "precision": "locality",
+      "source": "GeoNames 4976817, US country extract, retrieved 22 December 2026; https://www.geonames.org/4976817/ ; CC BY 4.0"
+    },
+    "gn-4977024": {
+      "label": "Round Pond, Maine, USA",
+      "lat": 43.94786,
+      "lon": -69.46116,
+      "precision": "locality",
+      "source": "GeoNames 4977024, US country extract, retrieved 22 December 2026; https://www.geonames.org/4977024/ ; CC BY 4.0"
+    },
+    "gn-4977882": {
+      "label": "Scarborough, Maine, USA",
+      "lat": 43.57814,
+      "lon": -70.32172,
+      "precision": "locality",
+      "source": "GeoNames 4977882, US country extract, retrieved 22 December 2026; https://www.geonames.org/4977882/ ; CC BY 4.0"
+    },
+    "gn-4978278": {
+      "label": "Seven Hundred Acre Island, Islesboro, Maine, USA",
+      "lat": 44.2548,
+      "lon": -68.95114,
+      "precision": "locality",
+      "source": "GeoNames 4978278, US country extract, retrieved 22 December 2026; https://www.geonames.org/4978278/ ; CC BY 4.0"
+    },
+    "gn-4979290": {
+      "label": "South Waldoboro, Maine, USA",
+      "lat": 44.04147,
+      "lon": -69.32977,
+      "precision": "locality",
+      "source": "GeoNames 4979290, US country extract, retrieved 22 December 2026; https://www.geonames.org/4979290/ ; CC BY 4.0"
+    },
+    "gn-4980683": {
+      "label": "Thorndike, Maine, USA",
+      "lat": 44.57813,
+      "lon": -69.27588,
+      "precision": "locality",
+      "source": "GeoNames 4980683, US country extract, retrieved 22 December 2026; https://www.geonames.org/4980683/ ; CC BY 4.0"
+    },
+    "gn-4981512": {
+      "label": "Unity, Maine, USA",
+      "lat": 44.61118,
+      "lon": -69.33449,
+      "precision": "locality",
+      "source": "GeoNames 4981512, US country extract, retrieved 22 December 2026; https://www.geonames.org/4981512/ ; CC BY 4.0"
+    },
+    "gn-4981804": {
+      "label": "Vinalhaven, Maine, USA",
+      "lat": 44.04814,
+      "lon": -68.8317,
+      "precision": "locality",
+      "source": "GeoNames 4981804, US country extract, retrieved 22 December 2026; https://www.geonames.org/4981804/ ; CC BY 4.0"
+    },
+    "gn-4982044": {
+      "label": "Waldoboro, Maine, USA",
+      "lat": 44.09536,
+      "lon": -69.3756,
+      "precision": "locality",
+      "source": "GeoNames 4982044, US country extract, retrieved 22 December 2026; https://www.geonames.org/4982044/ ; CC BY 4.0"
+    },
+    "gn-4982137": {
+      "label": "Warren, Maine, USA",
+      "lat": 44.12036,
+      "lon": -69.24005,
+      "precision": "locality",
+      "source": "GeoNames 4982137, US country extract, retrieved 22 December 2026; https://www.geonames.org/4982137/ ; CC BY 4.0"
+    },
+    "gn-4982446": {
+      "label": "West Bath, Maine, USA",
+      "lat": 43.87509,
+      "lon": -69.85959,
+      "precision": "locality",
+      "source": "GeoNames 4982446, US country extract, retrieved 22 December 2026; https://www.geonames.org/4982446/ ; CC BY 4.0"
+    },
+    "gn-4988779": {
+      "label": "Chippewa Township, Isabella County, Michigan, USA",
+      "lat": 43.59716,
+      "lon": -84.66774,
+      "precision": "locality",
+      "source": "GeoNames 4988779, US country extract, retrieved 22 December 2026; https://www.geonames.org/4988779/ ; CC BY 4.0"
+    },
+    "gn-4997272": {
+      "label": "Isabella County, Michigan, USA",
+      "lat": 43.6406,
+      "lon": -84.8468,
+      "precision": "county",
+      "source": "GeoNames 4997272, US country extract, retrieved 22 December 2026; https://www.geonames.org/4997272/ ; CC BY 4.0"
+    },
+    "gn-5086915": {
+      "label": "Greenland, New Hampshire, USA",
+      "lat": 43.0362,
+      "lon": -70.83283,
+      "precision": "locality",
+      "source": "GeoNames 5086915, US country extract, retrieved 22 December 2026; https://www.geonames.org/5086915/ ; CC BY 4.0"
+    },
+    "gn-5087110": {
+      "label": "Hampton, New Hampshire, USA",
+      "lat": 42.93759,
+      "lon": -70.83894,
+      "precision": "locality",
+      "source": "GeoNames 5087110, US country extract, retrieved 22 December 2026; https://www.geonames.org/5087110/ ; CC BY 4.0"
+    },
+    "gn-5089178": {
+      "label": "Manchester (historically Derryfield), New Hampshire, USA",
+      "lat": 42.99564,
+      "lon": -71.45479,
+      "precision": "locality",
+      "source": "GeoNames 5089178, US country extract, retrieved 22 December 2026; https://www.geonames.org/5089178/ ; CC BY 4.0"
+    },
+    "gn-5110302": {
+      "label": "Brooklyn, New York, USA",
+      "lat": 40.6501,
+      "lon": -73.94958,
+      "precision": "locality",
+      "source": "GeoNames 5110302, US country extract, retrieved 22 December 2026; https://www.geonames.org/5110302/ ; CC BY 4.0"
+    },
+    "gn-5125771": {
+      "label": "Manhattan, New York, USA",
+      "lat": 40.78343,
+      "lon": -73.96625,
+      "precision": "locality",
+      "source": "GeoNames 5125771, US country extract, retrieved 22 December 2026; https://www.geonames.org/5125771/ ; CC BY 4.0"
+    },
+    "gn-5128581": {
+      "label": "New York City, New York, USA",
+      "lat": 40.71427,
+      "lon": -74.00597,
+      "precision": "locality",
+      "source": "GeoNames 5128581, US country extract, retrieved 22 December 2026; https://www.geonames.org/5128581/ ; CC BY 4.0"
+    },
+    "gn-5139559": {
+      "label": "Richmond County (Staten Island), New York City, New York, USA",
+      "lat": 40.58344,
+      "lon": -74.14959,
+      "precision": "county",
+      "source": "GeoNames 5139559, US country extract, retrieved 22 December 2026; https://www.geonames.org/5139559/ ; CC BY 4.0"
+    },
+    "gn-5221077": {
+      "label": "Bristol, Rhode Island, USA",
+      "lat": 41.67705,
+      "lon": -71.26616,
+      "precision": "locality",
+      "source": "GeoNames 5221077, US country extract, retrieved 22 December 2026; https://www.geonames.org/5221077/ ; CC BY 4.0"
+    },
+    "gn-5221330": {
+      "label": "Centredale (Centerdale), North Providence, Rhode Island, USA",
+      "lat": 41.85649,
+      "lon": -71.47867,
+      "precision": "locality",
+      "source": "GeoNames 5221330, US country extract, retrieved 22 December 2026; https://www.geonames.org/5221330/ ; CC BY 4.0"
+    },
+    "gn-5223681": {
+      "label": "North Providence, Rhode Island, USA",
+      "lat": 41.8501,
+      "lon": -71.46617,
+      "precision": "locality",
+      "source": "GeoNames 5223681, US country extract, retrieved 22 December 2026; https://www.geonames.org/5223681/ ; CC BY 4.0"
+    },
+    "gn-5224151": {
+      "label": "Providence, Rhode Island, USA",
+      "lat": 41.82399,
+      "lon": -71.41283,
+      "precision": "locality",
+      "source": "GeoNames 5224151, US country extract, retrieved 22 December 2026; https://www.geonames.org/5224151/ ; CC BY 4.0"
+    },
+    "gn-5224323": {
+      "label": "Rhode Island, USA",
+      "lat": 41.75038,
+      "lon": -71.49978,
+      "precision": "region",
+      "source": "GeoNames 5224323, US country extract, retrieved 22 December 2026; https://www.geonames.org/5224323/ ; CC BY 4.0"
+    },
+    "gn-5225631": {
+      "label": "Westerly, Rhode Island, USA",
+      "lat": 41.3776,
+      "lon": -71.82729,
+      "precision": "locality",
+      "source": "GeoNames 5225631, US country extract, retrieved 22 December 2026; https://www.geonames.org/5225631/ ; CC BY 4.0"
+    },
+    "gn-5225809": {
+      "label": "Woonsocket, Rhode Island, USA",
+      "lat": 42.00288,
+      "lon": -71.51478,
+      "precision": "locality",
+      "source": "GeoNames 5225809, US country extract, retrieved 22 December 2026; https://www.geonames.org/5225809/ ; CC BY 4.0"
+    },
+    "gn-5283054": {
+      "label": "Branford, Connecticut, USA",
+      "lat": 41.27954,
+      "lon": -72.8151,
+      "precision": "locality",
+      "source": "GeoNames 5283054, US country extract, retrieved 22 December 2026; https://www.geonames.org/5283054/ ; CC BY 4.0"
+    },
+    "gn-5937220": {
+      "label": "Deer Island, New Brunswick, Canada",
+      "lat": 44.99394,
+      "lon": -66.97128,
+      "precision": "locality",
+      "source": "GeoNames 5937220, CA country extract, retrieved 22 December 2026; https://www.geonames.org/5937220/ ; CC BY 4.0"
+    },
+    "gn-5972152": {
+      "label": "Havelock, Ontario, Canada",
+      "lat": 44.43342,
+      "lon": -77.88281,
+      "precision": "locality",
+      "source": "GeoNames 5972152, CA country extract, retrieved 22 December 2026; https://www.geonames.org/5972152/ ; CC BY 4.0"
+    },
+    "gn-5992500": {
+      "label": "Kingston, Ontario, Canada",
+      "lat": 44.22976,
+      "lon": -76.48098,
+      "precision": "locality",
+      "source": "GeoNames 5992500, CA country extract, retrieved 22 December 2026; https://www.geonames.org/5992500/ ; CC BY 4.0"
+    },
+    "gn-6066654": {
+      "label": "Marmora, Ontario, Canada",
+      "lat": 44.48342,
+      "lon": -77.68279,
+      "precision": "locality",
+      "source": "GeoNames 6066654, CA country extract, retrieved 22 December 2026; https://www.geonames.org/6066654/ ; CC BY 4.0"
+    },
+    "gn-6093943": {
+      "label": "Ontario, Canada",
+      "lat": 49.25014,
+      "lon": -84.49983,
+      "precision": "region",
+      "source": "GeoNames 6093943, CA country extract, retrieved 22 December 2026; https://www.geonames.org/6093943/ ; CC BY 4.0"
+    },
+    "gn-6101645": {
+      "label": "Peterborough, Ontario, Canada",
+      "lat": 44.30012,
+      "lon": -78.31623,
+      "precision": "locality",
+      "source": "GeoNames 6101645, CA country extract, retrieved 22 December 2026; https://www.geonames.org/6101645/ ; CC BY 4.0"
+    },
+    "gn-6149904": {
+      "label": "Smith Township (historical), Ontario, Canada",
+      "lat": 44.41682,
+      "lon": -78.33284,
+      "precision": "locality",
+      "source": "GeoNames 6149904, CA country extract, retrieved 22 December 2026; https://www.geonames.org/6149904/ ; CC BY 4.0"
+    },
+    "gn-6185761": {
+      "label": "Young's Point, Ontario, Canada",
+      "lat": 44.48342,
+      "lon": -78.23283,
+      "precision": "locality",
+      "source": "GeoNames 6185761, CA country extract, retrieved 22 December 2026; https://www.geonames.org/6185761/ ; CC BY 4.0"
+    },
+    "gn-6251999": {
+      "label": "Canada",
+      "lat": 60.10867,
+      "lon": -113.64258,
+      "precision": "country",
+      "source": "GeoNames 6251999, CA country extract, retrieved 22 December 2026; https://www.geonames.org/6251999/ ; CC BY 4.0"
+    },
+    "gn-6269131": {
+      "label": "England",
+      "lat": 52.16045,
+      "lon": -0.70312,
+      "precision": "region",
+      "source": "GeoNames 6269131, GB country extract, retrieved 22 December 2026; https://www.geonames.org/6269131/ ; CC BY 4.0"
+    },
+    "gn-7302872": {
+      "label": "Beaver Harbour, New Brunswick, Canada",
+      "lat": 45.07164,
+      "lon": -66.74272,
+      "precision": "locality",
+      "source": "GeoNames 7302872, CA country extract, retrieved 22 December 2026; https://www.geonames.org/7302872/ ; CC BY 4.0"
+    }
+  },
+  "matches": {
+    "525 Patterson Street, Peterborough, Ontario, Canada": "gn-6101645",
+    "Appleton, Knox, Maine, USA": "gn-4956815",
+    "Appleton, Knox, Maine, USA (Ancestry tree reported)": "gn-4956815",
+    "Appleton, Maine, USA": "gn-4956815",
+    "Bangor, Penobscot, Maine, USA": "gn-4957280",
+    "Beaver Harbor, New Brunswick, Canada": "gn-7302872",
+    "Blue Hill, Hancock, Maine, USA": "gn-4958721",
+    "Blue Hill, Maine, USA": "gn-4958721",
+    "Boston, Massachusetts, USA": "gn-4930956",
+    "Boston, Suffolk, Massachusetts, USA": "gn-4930956",
+    "Branford, Connecticut, USA": "gn-5283054",
+    "Bristol, Bristol, Rhode Island, USA": "gn-5221077",
+    "Bristol, Lincoln, Maine, USA": "gn-4959312",
+    "Bristol, Maine, USA": "gn-4959312",
+    "Brooklyn, New York, USA": "gn-5110302",
+    "Brooksville, Hancock, Maine, USA": "gn-4959371",
+    "Bures St Mary, Suffolk, England (Ancestry tree reported)": "gn-2654313",
+    "Cambridge, Massachusetts, USA": "gn-4931972",
+    "Canada": "gn-6251999",
+    "Castine, Hancock, Maine, USA": "gn-4960381",
+    "Castine, Maine, USA": "gn-4960381",
+    "Centredale, North Providence, Rhode Island, USA": "gn-5221330",
+    "Chelmsford, Massachusetts, USA": "gn-4932869",
+    "Chippewa Township, Isabella County, Michigan, USA": "gn-4988779",
+    "Coopers Mills, Maine, USA": "gn-4961475",
+    "County Cork, Ireland": "gn-2965139",
+    "County Monaghan, Ireland": "gn-2962567",
+    "Damariscotta, Lincoln, Maine, USA": "gn-4962066",
+    "Damariscotta, Maine, USA": "gn-4962066",
+    "Deer Island, New Brunswick, Canada": "gn-5937220",
+    "Deer Isle, Maine, USA": "gn-4962384",
+    "Derryfield(now Manchester), New Hampshire, USA": "gn-5089178",
+    "Detroit, Maine, USA": "gn-4962481",
+    "England": "gn-6269131",
+    "Fort Gordon, Georgia, USA": "gn-4195817",
+    "Friendship, Knox, Maine, USA": "gn-4964943",
+    "Friendship, Maine, USA": "gn-4964943",
+    "Germany (Ancestry tree reported)": "gn-2921044",
+    "Greenland, New Hampshire, USA": "gn-5086915",
+    "Hampton, New Hampshire, USA": "gn-5087110",
+    "Havelock, Peterborough, Ontario, Canada": "gn-5972152",
+    "Ireland": "gn-2963597",
+    "Isabella County, Michigan, USA": "gn-4997272",
+    "Islesboro, Maine, USA": "gn-4968141",
+    "Islesboro, Waldo, Maine, USA": "gn-4968141",
+    "Kingston, Frontenac, Ontario, Canada": "gn-5992500",
+    "Liberty, Waldo, Maine, USA": "gn-4969470",
+    "Lincolnville, Maine, USA": "gn-4969592",
+    "Maine, USA": "gn-4971068",
+    "Manhattan, New York, USA": "gn-5125771",
+    "Marmora, Hastings, Ontario, Canada": "gn-6066654",
+    "Medford, Massachusetts, USA": "gn-4943629",
+    "Montville, Maine, USA": "gn-4972413",
+    "Montville, Waldo, Maine, USA": "gn-4972413",
+    "Needham, Massachusetts, USA": "gn-4945055",
+    "New York City, New York, USA": "gn-5128581",
+    "Newburgh, Penobscot, Maine, USA": "gn-4973308",
+    "North Haven, Maine, USA": "gn-4973580",
+    "North Providence, Rhode Island, USA": "gn-5223681",
+    "Norwalk, Fairfield, Connecticut, USA": "gn-4839822",
+    "Ontario, Canada": "gn-6093943",
+    "Penobscot, Maine, USA": "gn-4974967",
+    "Peterborough, Ontario, Canada": "gn-6101645",
+    "Portland, Cumberland, Maine, USA": "gn-4975802",
+    "Portland, Maine, USA": "gn-4975802",
+    "Providence, Rhode Island, USA": "gn-5224151",
+    "Rhode Island, USA": "gn-5224323",
+    "Richmond, New York City, New York, USA": "gn-5139559",
+    "Rockland, Knox, Maine, USA": "gn-4832458",
+    "Rockland, Maine, USA": "gn-4832458",
+    "Rockport, Knox, Maine, USA": "gn-4976817",
+    "Round Pond, Lincoln, Maine, USA": "gn-4977024",
+    "Round Pond, Maine, USA": "gn-4977024",
+    "San Antonio, Bexar, Texas, USA": "gn-4726206",
+    "Scarborough, Maine, USA": "gn-4977882",
+    "Scotland": "gn-2638360",
+    "Seven Hundred Acre Island, Islesboro, Maine, USA": "gn-4978278",
+    "Sharon, Massachusetts, USA": "gn-4950654",
+    "Sherborn, Massachusetts, USA": "gn-4950790",
+    "Smith Township, Ontario, Canada": "gn-6149904",
+    "South Waldoboro, Maine, USA": "gn-4979290",
+    "St Joseph's Hospital, Peterborough, Ontario, Canada": "gn-6101645",
+    "St Joseph’s Hospital, Peterborough, Ontario, Canada": "gn-6101645",
+    "Tampa, Hillsborough, Florida, USA": "gn-4174757",
+    "Thorndike, Maine, USA": "gn-4980683",
+    "Topsfield, Massachusetts, USA": "gn-4953127",
+    "Union, Maine, USA": "gn-4832484",
+    "Unity, Maine, USA": "gn-4981512",
+    "Vinalhaven, Maine, USA": "gn-4981804",
+    "Waldo County General Hospital, Maine, USA": "gn-4957956",
+    "Waldoboro, Lincoln, Maine, USA": "gn-4982044",
+    "Waldoboro, Maine, USA": "gn-4982044",
+    "Warren, Knox, Maine, USA": "gn-4982137",
+    "Warren, Maine, USA": "gn-4982137",
+    "West Bath, Sagadahoc, Maine, USA": "gn-4982446",
+    "Westerly, Rhode Island, USA": "gn-5225631",
+    "Woburn, Massachusetts, USA": "gn-4956032",
+    "Woonsocket, Rhode Island, USA": "gn-5225809",
+    "Worcester, Massachusetts, USA": "gn-4956184",
+    "Young's Point, Ontario, Canada": "gn-6185761",
+    "Youngs Point, Ontario, Canada": "gn-6185761",
+    "Youngs Point, Smith Township, Peterborough, Ontario, Canada": "gn-6185761"
+  }
+}

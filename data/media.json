@@ -1,0 +1,3030 @@
+{
+  "updated": "2026-12-22T18:48:36.193Z",
+  "items": [
+    {
+      "id": "photo-charles-ahearn-studio-portrait",
+      "title": "Charles Joseph Ahearn’s studio portrait",
+      "kind": "photo",
+      "personIds": [
+        "I26"
+      ],
+      "src": "assets/charles-ahearn-studio-portrait.jpg",
+      "fullSrc": "assets/charles-ahearn-studio-portrait.jpg",
+      "dateLabel": "Studio portrait",
+      "caption": "Will identified this studio portrait as his great-grandfather, Charles Joseph Ahearn. The photograph’s date is unknown.",
+      "description": "Will identified this studio portrait as his great-grandfather, Charles Joseph Ahearn. The photograph’s date is unknown.",
+      "credit": "Family photograph shared and identified by Will Blodgett.",
+      "branch": "paternal",
+      "sourceId": "FB-S-CHARLES-AHEARN-STUDIO-PORTRAIT",
+      "avatarFocusY": 15
+    },
+    {
+      "id": "photo-rita-fay-family-portrait",
+      "title": "Rita M. Fay’s family portrait",
+      "kind": "photo",
+      "personIds": [
+        "I35"
+      ],
+      "src": "assets/rita-fay-family-portrait.jpg",
+      "fullSrc": "assets/rita-fay-family-portrait.jpg",
+      "dateLabel": "Family portrait",
+      "caption": "Will identified the woman in this portrait as his great-grandmother, Rita M. Fay. The date and location are unknown.",
+      "description": "Will identified the woman in this portrait as his great-grandmother, Rita M. Fay. The date and location are unknown.",
+      "credit": "Family photograph shared and identified by Will Blodgett.",
+      "branch": "paternal",
+      "sourceId": "FB-S-RITA-FAY-PORTRAIT",
+      "avatarFocusY": 25
+    },
+    {
+      "id": "record-ap-s-joseph-census1925",
+      "title": "Joseph and Edith Ahearn’s household in Providence, 1925",
+      "kind": "document",
+      "personIds": [
+        "I27"
+      ],
+      "src": "assets/joseph-ahearn-household-1925.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/4721/images/41271_307581-00842?pId=51243",
+      "caption": "The census names Joseph and Edith, sons Charles and Walter, daughter Virginia, and Joseph’s sister Mary in the same household.",
+      "credit": "Original state census return",
+      "sourceId": "AP-S-JOSEPH-CENSUS1925",
+      "branch": "paternal"
+    },
+    {
+      "id": "record-ap-s-joseph-roster1901",
+      "title": "Joseph M. Ahern on Providence’s Fourth Station night patrol, 1901",
+      "kind": "document",
+      "personIds": [
+        "I27"
+      ],
+      "src": "assets/joseph-ahearn-1901-police-roster-p119.jpg",
+      "sourceUrl": "https://archive.org/download/providencecityd03rigoog/providencecityd03rigoog.pdf#page=152",
+      "caption": "The Fourth Station roster names Joseph M. Ahern first among the night patrolmen at the Knight Street station.",
+      "credit": "Contemporary official police roster",
+      "sourceId": "AP-S-JOSEPH-ROSTER1901",
+      "branch": "paternal"
+    },
+    {
+      "id": "record-ap-s-providence-uniform1889",
+      "title": "Providence police uniform rules published in 1889",
+      "kind": "document",
+      "personIds": [
+        "I27"
+      ],
+      "src": "assets/providence-police-uniform-rules-1889-p157.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Our_police_%28electronic_resource%29_-_a_history_of_the_Providence_force_from_the_first_watchman_to_the_latest_appointee_%28IA_ourpolicehistory00mannrich%29.pdf#page=181",
+      "caption": "The published rules describe sergeants wearing chevrons above the elbow. They describe different insignia for captains and lieutenants.",
+      "credit": "Historical police rules in print",
+      "sourceId": "AP-S-PROVIDENCE-UNIFORM1889",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-joseph-ahearn-police-uniform",
+      "title": "Joseph Michael Ahearn in uniform",
+      "kind": "photo",
+      "personIds": [
+        "I27"
+      ],
+      "branch": "paternal",
+      "src": "assets/joseph-ahearn-police-family-portrait.jpg",
+      "fullSrc": "assets/joseph-ahearn-police-family-portrait.jpg",
+      "sourceUrl": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/115920848/person/340148044789/media/d69300d7-ff01-4182-9f17-cdde843d1685?galleryindex=1&sort=-created",
+      "sourceId": "AP-S-JOSEPH-LABELED-PORTRAIT",
+      "dateLabel": "Family photograph",
+      "caption": "The same photograph appears under the name “Joseph” in Joseph Ahearn’s Ancestry gallery. Will supplied this larger family copy. The photograph’s date is unknown.",
+      "description": "See the family photograph and the matching Ancestry copy in the reader.",
+      "credit": "Larger photograph shared by Will Blodgett. Matching family copy labeled Joseph on Ancestry.",
+      "avatarFocusY": 22
+    },
+    {
+      "id": "photo-charles-rita-ahearn",
+      "title": "Charles Joseph Ahearn and Rita M. Fay",
+      "kind": "photo",
+      "personIds": [
+        "I26",
+        "I35"
+      ],
+      "src": "assets/ahearn-charles-rita-upright.png",
+      "fullSrc": "assets/ahearn-charles-rita-upright.png",
+      "dateLabel": "Family photograph",
+      "caption": "Charles and Rita Ahearn stand together beside a car. The date and location are unknown.",
+      "description": "The archive reader has the upright crop and the original upload.",
+      "credit": "Family photograph shared and identified by Will Blodgett.",
+      "branch": "paternal",
+      "sourceId": "FB-S-CHARLES-RITA-PHOTO"
+    },
+    {
+      "id": "photo-carol",
+      "title": "Carol Ann Ahearn Blodgett",
+      "kind": "photo",
+      "personIds": [
+        "I4"
+      ],
+      "src": "assets/carol-ahearn-blodgett-portrait.jpg",
+      "fullSrc": "assets/carol-ahearn-blodgett-portrait.jpg",
+      "sourceUrl": "https://hallfh.frontrunnerpro.com/book-of-memories/3685384/Blodgett-Carol/obituary.php",
+      "caption": "Carol's portrait, published with her 2018 obituary. The photograph's date is not recorded.",
+      "credit": "Family photograph via Hall Funeral Home",
+      "year": 2018,
+      "dateLabel": "Obituary published 2018",
+      "branch": "paternal",
+      "description": "A family portrait from Carol's memorial page, connected to her Ahearn and Blodgett family story.",
+      "sourceId": "S3",
+      "license": "Photograph rights retained by its contributor",
+      "width": 456,
+      "height": 675
+    },
+    {
+      "id": "photo-gail",
+      "title": "Gail Maxine Dyer Poland",
+      "kind": "photo",
+      "personIds": [
+        "I55"
+      ],
+      "src": "assets/gail-maxine-dyer-poland-portrait.jpg",
+      "fullSrc": "assets/gail-maxine-dyer-poland-portrait.jpg",
+      "sourceUrl": "https://hallfh.frontrunnerpro.com/book-of-memories/5471452/Poland-Gail/obituary.php",
+      "caption": "Maxine's portrait, published with her 2024 obituary. The photograph's date is not recorded.",
+      "credit": "Family photograph via Hall Funeral Home",
+      "year": 2024,
+      "dateLabel": "Obituary published 2024",
+      "branch": "maternal",
+      "description": "Known as Maxine, Gail belonged to the Dyer and Philbrook family and married James R. Poland.",
+      "sourceId": "S54",
+      "license": "Photograph rights retained by its contributor",
+      "width": 477,
+      "height": 675
+    },
+    {
+      "id": "doc-rosamond-1908",
+      "title": "Rosamond's Ontario birth registration",
+      "kind": "document",
+      "personIds": [
+        "I6",
+        "I20",
+        "I21"
+      ],
+      "src": "assets/rosamond-macpherson-birth-1908.jpg",
+      "fullSrc": "assets/rosamond-macpherson-birth-1908-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/8838/records/2314832",
+      "caption": "Rosamond Kathleen McPherson's 1908 entry is in the upper middle column. It names Joseph Angus McPherson and Rose Shannon as her parents.",
+      "credit": "Archives of Ontario, MS929 reel 20, page 138, entry 037956; via Ancestry",
+      "year": 1908,
+      "branch": "paternal",
+      "description": "A source for the MacPherson and Shannon branch in Peterborough, Ontario.",
+      "sourceId": "S18"
+    },
+    {
+      "id": "doc-alden-marion-1893",
+      "title": "Alden and Marion marry in Brooksville",
+      "kind": "document",
+      "personIds": [
+        "I7",
+        "I8"
+      ],
+      "src": "assets/alden-marion-marriage-1893.jpg",
+      "fullSrc": "assets/alden-marion-marriage-1893-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1961/images/31515_204263-08130?usePUB=true&pId=2016681",
+      "caption": "The 1893 marriage return records Alden B. Blodgett as a farmer and Marion P. Tapley as a school teacher.",
+      "credit": "Maine State Archives, marriage returns, roll 5; via Ancestry",
+      "year": 1893,
+      "branch": "paternal",
+      "description": "A meeting of the Blodgett and Tapley branches in Brooksville, Maine.",
+      "sourceId": "S10"
+    },
+    {
+      "id": "doc-seth-1894",
+      "title": "Seth B. Blodgett's birth return",
+      "kind": "document",
+      "personIds": [
+        "I5",
+        "I7",
+        "I8"
+      ],
+      "src": "assets/seth-blodgett-birth-1894.jpg",
+      "fullSrc": "assets/seth-blodgett-birth-1894-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204263-08140?usePUB=true&pId=2016688",
+      "caption": "A Brooksville birth return dated November 10, 1894, naming Alden B. Blodgett and Marion P. Tapley as Seth's parents.",
+      "credit": "Maine State Archives, birth returns, roll 5; via Ancestry",
+      "year": 1894,
+      "branch": "paternal",
+      "description": "The next generation of the Brooksville Blodgett family, recorded in the town's vital records.",
+      "sourceId": "S8"
+    },
+    {
+      "id": "doc-blodgett-1950",
+      "title": "The Blodgett household in 1950",
+      "kind": "document",
+      "personIds": [
+        "I3",
+        "I5",
+        "I6"
+      ],
+      "src": "assets/blodgett-brooksville-census-1950.jpg",
+      "fullSrc": "assets/blodgett-brooksville-census-1950-full.jpg",
+      "sourceUrl": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maine/43290879-Maine-003702/43290879-Maine-003702-0022.jpg",
+      "caption": "Seth, Rosamond and William appear together on lines 10–13 of the Brooksville enumeration sheet.",
+      "credit": "U.S. National Archives, 1950 census, Maine, ED 5-11, sheet 21",
+      "year": 1950,
+      "branch": "paternal",
+      "description": "A census glimpse of the family's life in coastal Maine.",
+      "sourceId": "S26"
+    },
+    {
+      "id": "doc-frank-1909",
+      "title": "Frank Poland is born in Friendship",
+      "kind": "document",
+      "personIds": [
+        "I56",
+        "I60",
+        "I61"
+      ],
+      "src": "assets/frank-poland-birth-1909.jpg",
+      "fullSrc": "assets/frank-poland-birth-1909-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204130-00426?usePUB=true&pId=1569139",
+      "caption": "The January 21, 1909 birth return names Harry Poland and Ina Flanders as Frank's parents.",
+      "credit": "Maine State Archives, birth returns, roll 45; via Ancestry",
+      "year": 1909,
+      "branch": "maternal",
+      "description": "A documented link between the Poland and Flanders families in Friendship, Maine.",
+      "sourceId": "S55"
+    },
+    {
+      "id": "doc-marjourie-1914",
+      "title": "Marjourie Gorham's Round Pond birth",
+      "kind": "document",
+      "personIds": [
+        "I57",
+        "I62",
+        "I63"
+      ],
+      "src": "assets/marjourie-gorham-birth-1914.jpg",
+      "fullSrc": "assets/marjourie-gorham-birth-1914-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204107-16089?usePUB=true&pId=1636110",
+      "caption": "The June 18, 1914 return records the name as Marjourie Hahurs Gorham and gives Round Pond as her birthplace.",
+      "credit": "Maine State Archives, birth returns, roll 22; via Ancestry",
+      "year": 1914,
+      "branch": "maternal",
+      "description": "A family record connecting the Gorham and Farrin branches in Round Pond.",
+      "sourceId": "S56"
+    },
+    {
+      "id": "doc-dyer-philbrook-1933",
+      "title": "LeRoy Dyer and Gladys Philbrook marry",
+      "kind": "document",
+      "personIds": [
+        "I58",
+        "I59"
+      ],
+      "src": "assets/dyer-philbrook-marriage-1933.jpg",
+      "fullSrc": "assets/dyer-philbrook-marriage-1933-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/61836/images/61836_01_0771-01818?usePUB=true&pId=289912",
+      "caption": "LeRoy C. Dyer and Gladys M. Philbrook's return records their marriage in Portsmouth, New Hampshire, on October 12, 1933.",
+      "credit": "New Hampshire marriage records; via Ancestry",
+      "year": 1933,
+      "branch": "maternal",
+      "description": "The marriage connecting the Dyer and Philbrook branches, parents of Gail Maxine Dyer.",
+      "sourceId": "S58"
+    },
+    {
+      "id": "doc-poland-1860",
+      "title": "The Poland household in Friendship",
+      "kind": "document",
+      "personIds": [
+        "I91",
+        "I92"
+      ],
+      "src": "assets/poland-friendship-census-1860.jpg",
+      "fullSrc": "assets/poland-friendship-census-1860-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7667/images/4231254_00605?usePUB=true&pId=44129436",
+      "caption": "The 1860 Friendship census lists the household of Suard (Seward) and Margaret Poland, with fishing and seafaring occupations.",
+      "credit": "U.S. National Archives, 1860 census, Friendship, page 8; via Ancestry",
+      "year": 1860,
+      "branch": "maternal",
+      "description": "A coastal Maine household in the older Poland branch. The census is read alongside later family records.",
+      "sourceId": "S70"
+    },
+    {
+      "id": "place-brooksville",
+      "title": "A steamer leaves South Brooksville",
+      "kind": "place",
+      "personIds": [
+        "I5",
+        "I7",
+        "I8",
+        "I9",
+        "I10",
+        "I16"
+      ],
+      "src": "assets/south-brooksville-steamer-1909.jpg",
+      "fullSrc": "assets/south-brooksville-steamer-1909.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steamer_Leaving_Dock,_South_Brooksville,_ME.jpg",
+      "caption": "South Brooksville's waterfront on a postcard published in 1909. A view of a family place; no pictured person is identified as a relative.",
+      "credit": "Unknown photographer; Hugh C. Leighton Company postcard, via Wikimedia Commons. Public domain.",
+      "year": 1909,
+      "branch": "paternal",
+      "description": "A period view of the Maine coastal town appearing throughout the Blodgett and Tapley records.",
+      "license": "Public domain",
+      "width": 679,
+      "height": 438
+    },
+    {
+      "id": "place-friendship",
+      "title": "Friendship's town landing",
+      "kind": "place",
+      "personIds": [
+        "I56",
+        "I60",
+        "I68",
+        "I91",
+        "I92"
+      ],
+      "src": "assets/friendship-town-landing-2018.jpg",
+      "fullSrc": "assets/friendship-town-landing-2018.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FriendshipME_ViewFromTownLanding.jpg",
+      "caption": "A modern view from Friendship's town landing, photographed in 2018. A family locality, rather than a view of an identified ancestral home.",
+      "credit": "Magicpiano / Wikimedia Commons, CC BY-SA 4.0. Image unchanged.",
+      "year": 2018,
+      "branch": "maternal",
+      "description": "The harbor landscape of Friendship, where several generations of the Poland family appear in vital records and censuses.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 1024,
+      "height": 680
+    },
+    {
+      "id": "M-MEDIA-JUDSON-DEATH1917",
+      "title": "Judson Philbrook’s death card, 1917",
+      "kind": "document",
+      "personIds": [
+        "I79",
+        "M-ELBRIDGE-PHILBROOK",
+        "M-ANGELIA-PHILBROOK"
+      ],
+      "src": "assets/judson-philbrook-death-1917.jpg",
+      "fullSrc": "assets/judson-philbrook-death-1917-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1962/images/31515_204129-06020?usePUB=true&pId=203758",
+      "caption": "Original death card names Judson’s parents Elbridge Philbrook and Angelia Philbrook, both born in Islesboro.",
+      "credit": "Maine State Archives, 1908–1922 vital records, roll44; digital image via Ancestry. Private research copy.",
+      "year": 1917,
+      "branch": "maternal",
+      "description": "Read the original rather than the scrambled searchable index: Judson died in Appleton on 6 February 1917. The card records birth 9 June 1848, Islesboro, and his father’s occupation as seaman.",
+      "sourceId": "M-S-JUDSON1917"
+    },
+    {
+      "id": "DM-MEDIA-AMY1919",
+      "title": "Amy Bennett Gould’s original death card, 1919",
+      "kind": "document",
+      "personIds": [
+        "I78",
+        "I77"
+      ],
+      "src": "assets/dm-amy-gould-death-1919.jpg",
+      "fullSrc": "assets/dm-amy-gould-death-1919-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1962/images/31515_204108-00516?usePUB=true&pId=1771177",
+      "caption": "Original death card dates Amy’s death 23 November 1919, Newburgh, and names husband Roscoe P. Gould.",
+      "credit": "Maine State Archives, 1908–1922 vital records, roll 23; digital image via Ancestry. Private research copy.",
+      "year": 1919,
+      "branch": "maternal",
+      "description": "The original card resolves Amy’s death date and identifies her as Roscoe’s wife. Original handwriting controls over the differing birthplace and mother-name index fields.",
+      "sourceId": "DM-S-AMY1919"
+    },
+    {
+      "id": "ancestry-william-young-1952",
+      "sourceId": "DA-P-S-WILLIAM-YOUNG1952",
+      "personIds": [
+        "P-WILLIAM-JAMES-YOUNG"
+      ],
+      "title": "William James Young’s death statement, 1952",
+      "year": 1952,
+      "branch": "paternal",
+      "kind": "document",
+      "src": "assets/da-p-william-james-young-1952.jpg",
+      "fullSrc": "assets/da-p-william-james-young-1952.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/8946/records/24887063/",
+      "caption": "William James Young died 3 January 1952 in Peterborough, Ontario. His parents are explicitly written Mathew Young and Mary Scollard; his late wife was Lucy Mary Corbett. This matches the controlled Young sibling group, despite differing birth dates in late records.",
+      "description": "Archives of Ontario, 1952 registrations of deaths, certificate 001428; image 8946_afd89ca4_0274-00398. Authenticated Ancestry original downloaded and visually read on 22 December 2026.",
+      "credit": "Original vital record; digital image via Ancestry. Private family research copy. Full archival citation appears in the source notes."
+    },
+    {
+      "id": "ancestry-sister-regis-1936",
+      "sourceId": "DA-P-S-REGIS-YOUNG1936",
+      "personIds": [
+        "P-BETSEY-YOUNG"
+      ],
+      "title": "Sister M. Francis Regis Young’s death return, 1936",
+      "year": 1936,
+      "branch": "paternal",
+      "kind": "document",
+      "src": "assets/da-p-sister-regis-young-1936.jpg",
+      "fullSrc": "assets/da-p-sister-regis-young-1936.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8946/images/31526_212022-01361",
+      "caption": "Elizabeth Young, recorded as Sister M. Francis Regis, died 21 January 1936 at the House of Providence in Kingston. The original names parents Matthew Young and Mary Scolland, and birthplace Young’s Point. This matches Betsey, Sister Mary Frances Regis, identified in Matthew’s 1900 estate.",
+      "description": "Archives of Ontario, Frontenac 1936, certificate 015787, local 56; image 31526_212022-01361. Authenticated original downloaded and visually read 22 December 2026. The account’s hint appeared on mother Mary Scollard’s profile.",
+      "credit": "Original vital record; digital image via Ancestry. Private family research copy. Full archival citation appears in the source notes."
+    },
+    {
+      "id": "ancestry-frank-young-1937",
+      "sourceId": "DA-P-S-FRANK-YOUNG1937",
+      "personIds": [
+        "P-FRANK-YOUNG"
+      ],
+      "title": "Frank Young’s Michigan death certificate, 1937",
+      "year": 1937,
+      "branch": "paternal",
+      "kind": "document",
+      "src": "assets/da-p-frank-young-1937.jpg",
+      "fullSrc": "assets/da-p-frank-young-1937.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/60872/images/44471_355386-02856",
+      "caption": "Frank Young died 24 March 1937 in Isabella County, Michigan. The certificate identifies his wife Mary Murphy, father Matthew Young and mother Mary Scolland. Those names match the controlled 1890 marriage and Canadian family.",
+      "description": "Michigan Department of Health, Isabella County 1937, state office 37-2846, register 4; image 44471_355386-02856. Authenticated original downloaded and visually read 22 December 2026. Mother-role index 60872::752671193 led to the actual child’s death certificate.",
+      "credit": "Original vital record; digital image via Ancestry. Private family research copy. Full archival citation appears in the source notes."
+    },
+    {
+      "id": "ancestry-mary-young-1938",
+      "sourceId": "DA-P-S-MARY-MURPHY1938",
+      "personIds": [
+        "P-MARY-MURPHY",
+        "P-FRANK-YOUNG"
+      ],
+      "title": "Mary Murphy Young’s death certificate, 1938",
+      "year": 1938,
+      "branch": "paternal",
+      "kind": "document",
+      "src": "assets/da-p-mary-murphy-young-1938.jpg",
+      "fullSrc": "assets/da-p-mary-murphy-young-1938.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/60872/records/2671471/",
+      "caption": "Mary Young died 7 December 1938 in Chippewa Township, Isabella County, Michigan. Her husband is explicitly identified as Frank Young, deceased. Her parents are James Murphy and Ellen Davey. George Young is the informant on both her return and Frank’s 1937 certificate.",
+      "description": "Michigan Department of Health, Isabella County, Chippewa Township, register 21, state-office form 37-3123; image 44471_355386-03134. Typed and corrected handwritten death/medical fields give 7 December 1938, agreeing with the authenticated index. Original downloaded and visually read 22 December 2026.",
+      "credit": "Original vital record; digital image via Ancestry. Private family research copy. Full archival citation appears in the source notes."
+    },
+    {
+      "id": "ancestry-mary-farrin-1911",
+      "sourceId": "DA-M-S-MARY1911",
+      "personIds": [
+        "I74",
+        "I73"
+      ],
+      "title": "Mary Holmes Farrin’s original death card, 1911",
+      "year": 1911,
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/da-m-mary-holmes-farrin-death-1911.jpg",
+      "fullSrc": "assets/da-m-mary-holmes-farrin-death-1911.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1962/images/31515_204104-00282?usePUB=true&pId=54933",
+      "caption": "The actual death card reads Mary E. Farrin, wife of Chas Farrin, died 22 March 1911 in Bristol, age 61 years 8 months 8 days, born Beaver Harbor, New Brunswick.",
+      "description": "The actual death card reads Mary E. Farrin, wife of Chas Farrin, died 22 March 1911 in Bristol, age 61 years 8 months 8 days, born Beaver Harbor, New Brunswick. Maine State Archives, image 31515_204104-00282; viewer Lincoln / 1910 / F, image 13 of 32. The image and account index are filed under 1910, but the handwritten death year clearly reads 1911 and matches the cemetery year. The original names father Louis Holmes and mother Mary E. Cross, identifying the married woman’s maiden family. These new grandparent roles are not added during this death-only patch. The account index’s 22 March 1910 is a transcription or filing error. The original image controls. The named husband, Holmes parentage, Bristol location and New Brunswick birthplace correlate with Alice’s marriage and 1880 census.",
+      "credit": "Original vital record; digital image via Ancestry. Private family research copy. Full archival citation appears in the source notes."
+    },
+    {
+      "id": "ancestry-sherman-cummings-1910",
+      "sourceId": "DA-M-S-SHERMAN1910",
+      "personIds": [
+        "I89"
+      ],
+      "title": "Sherman Cummings’s original death card, 1910",
+      "year": 1910,
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/da-m-sherman-cummings-death-1910.jpg",
+      "fullSrc": "assets/da-m-sherman-cummings-death-1910.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1962/images/31515_204098-15216?usePUB=true&pId=1243888",
+      "caption": "Original card reads Sherman Cummings, a married farmer, died 11 August 1910 in Warren, age 79 years 11 months 29 days, born Waldoboro.",
+      "description": "Original card reads Sherman Cummings, a married farmer, died 11 August 1910 in Warren, age 79 years 11 months 29 days, born Waldoboro. Maine State Archives image 31515_204098-15216; Knox / 1910 / C, image 101 of 108. Father Philip Cummings, mother Hannah Graffam; both parental details are retrospective and no new parent edges are added. The rare name, Warren residence, farmer occupation and Waldoboro origin all match Lula’s original 1894 marriage. Two fresh readers independently corrected the earlier Waterville reading to Waldoboro. No spouse or child is named on the death front. Identity is supported cumulatively through four matching features in the two original records. No new parents are joined from the death card.",
+      "credit": "Original vital record; digital image via Ancestry. Private family research copy. Full archival citation appears in the source notes."
+    },
+    {
+      "id": "h1-katherine-john-marriage",
+      "sourceId": "H1-S-KATHERINE1908-ORIGINAL",
+      "personIds": [
+        "P-KATHERINE-MAY-MACPHERSON",
+        "P-JOHN-ROBERT-BUCHANAN",
+        "I22"
+      ],
+      "title": "Katherine MacPherson and John Buchanan marry",
+      "year": 1908,
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h1-katherine-buchanan-marriage-1908.jpg",
+      "fullSrc": "assets/h1-katherine-buchanan-marriage-1908.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_136-1299?pid=2859132",
+      "caption": "Katherine May MacPherson married John Robert Buchanan on 2 June 1908 at Peterborough. The original explicitly names her parents Angus MacPherson and Mary Young, and describes John as a machinist. This joins Katherine's maiden and married identities.",
+      "description": "Archives of Ontario, Registrations of Marriages, 1908, reel 136, image ONMS932_136-1299, certificate 016303, first column. Original visually read in the authenticated account on 22 December 2026. The newly downloaded file is byte-identical to an earlier retained download, so this is a newly extracted reading and Site image, not a newly discovered marriage record.",
+      "credit": "Original archival record; faithful digital image via Ancestry. Private family research copy. Full locator and evidence notes appear with the citation."
+    },
+    {
+      "id": "h1-patterson-families-1911",
+      "sourceId": "H1-S-PATTERSON1911",
+      "personIds": [
+        "P-KATHERINE-MAY-MACPHERSON",
+        "P-JOHN-ROBERT-BUCHANAN",
+        "I22",
+        "I20",
+        "I21",
+        "I6"
+      ],
+      "title": "Two family households on Patterson Street",
+      "year": 1911,
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h1-buchanan-macpherson-census-1911.jpg",
+      "fullSrc": "assets/h1-buchanan-macpherson-census-1911.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8947/images/e081_e002015703?pid=5706369",
+      "caption": "John and Katherine Buchanan share 525 Patterson Street with her widowed father Angus MacPherson. Immediately below, a separate MacPherson household at 533 Patterson contains Angus, Rose and their children, including two-year-old Rosamond. The family names, places and occupations support continuity with the controlled marriage and family.",
+      "description": "Library and Archives Canada, Census of Canada 1911, Ontario, Peterborough West district 113, South Ward, printed page 24, families 219–220, rows 34–42; image e081_e002015703. The original header carries subdistrict 8 / enumeration district 3; Ancestry indexes the browse location as 19—South Ward. Original downloaded and visually read 22 December 2026.",
+      "credit": "Original archival record; faithful digital image via Ancestry. Private family research copy. Full locator and evidence notes appear with the citation."
+    },
+    {
+      "id": "h2-ahearn-bank-1892",
+      "sourceId": "S35",
+      "personIds": [
+        "I29",
+        "I30",
+        "I31",
+        "I32",
+        "I33",
+        "I34"
+      ],
+      "title": "James and Bridget Ahearn at the savings bank",
+      "year": 1892,
+      "branch": "paternal",
+      "kind": "document",
+      "src": "assets/di-james-bridget-bank-1892.jpg",
+      "fullSrc": "assets/di-james-bridget-bank-1892.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62959/records/60306",
+      "caption": "On 29 April 1892, James and Bridget Ahearn were entered together in account 38845 at the Providence Institution for Savings. Their entry records 426 Atwells Avenue, James's stonecutting trade and County Cork birthplace, Bridget's County Limerick birthplace, and the couple's parents.",
+      "description": "A personal or family entry in the bank records.",
+      "credit": "Faithful retained archival image. Full source locator, image context and evidence notes appear with the citation."
+    },
+    {
+      "id": "h2-captain-poland-home",
+      "sourceId": "S57",
+      "personIds": [
+        "I68",
+        "I69",
+        "I60",
+        "M-EVA-POLAND",
+        "M-FLOYD-POLAND"
+      ],
+      "title": "Captain Frank Poland’s home in an 1892 book",
+      "year": 1892,
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h2-captain-poland-home-1892.png",
+      "fullSrc": "assets/h2-captain-poland-home-1892.png",
+      "sourceUrl": "https://usgenwebsites.org/MEKnox/misc_chronicles_of_cushing_and_friendship_maine_pub_1892.pdf#page=57",
+      "caption": "The 1892 printed page pictures Captain Frank Poland's home, names wife Helen M. Simmons and their three children, and describes his seafaring work.",
+      "description": "printed p56; PDF57",
+      "credit": "Faithful retained page from Chronicles of Cushing and Friendship (1892), printed page 56. Original source and reading are preserved in the citation."
+    },
+    {
+      "id": "h2-frank-poland-1942",
+      "sourceId": "S68",
+      "personIds": [
+        "I68"
+      ],
+      "title": "Captain Frank Poland’s original death certificate",
+      "year": 1942,
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h2-frank-poland-death-1942-1.png",
+      "fullSrc": "assets/h2-frank-poland-death-1942-1.png",
+      "sourceUrl": "https://a860-historicalvitalrecords.nyc.gov/view/7000369",
+      "caption": "Frank Poland died on 25 March 1942 in Richmond, New York. The retained original calls him a seaman and widower of the late Helen Simmons; it gives Friendship Cemetery, Maine, as the burial destination.",
+      "description": "A death, burial or memorial record used in the family research.",
+      "credit": "Faithful retained archival image. Full source locator, image context and evidence notes appear with the citation."
+    },
+    {
+      "id": "h2-eva-fiske-marriage-1913",
+      "sourceId": "H2-M-S-EVA-MARRIAGE1913",
+      "personIds": [
+        "M-EVA-POLAND",
+        "M-FREDERICK-H-FISKE",
+        "I68",
+        "I69"
+      ],
+      "title": "Eva Poland and Frederick Fiske marry in Boston",
+      "year": 1913,
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h2-m-eva-fiske-marriage-1913.jpg",
+      "fullSrc": "assets/h2-m-eva-fiske-marriage-1913.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2511/images/41262_b132090-00120?pid=9185110",
+      "caption": "The original Boston register dates Eva M. Poland's marriage to Frederick H. Fiske to 28 May 1913. Eva's parents are explicitly Frank Poland and Helen M. Simmons; her birthplace is Friendship, Maine. These details establish the join to Harry H. Poland's sister.",
+      "description": "Massachusetts marriage records, Boston, 1913, volume 621, printed page 120, entry 2731; Ancestry collection 2511, record 9185110, image 41262_b132090-00120. Original downloaded through the signed-in account's normal Download control and visually read on 22 December 2026.",
+      "credit": "Original archival record; faithful digital image via Ancestry. Private family research copy with the full locator and reading in its citation."
+    },
+    {
+      "id": "h2-eva-fiske-household-1950",
+      "sourceId": "H2-M-S-EVA-CENSUS1950",
+      "personIds": [
+        "M-EVA-POLAND",
+        "M-FREDERICK-H-FISKE"
+      ],
+      "title": "Eva and Fred Fiske in Bristol, 1950",
+      "year": 1950,
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h2-m-eva-fiske-census-1950.jpg",
+      "fullSrc": "assets/h2-m-eva-fiske-census-1950.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/62308/images/43290879-Rhode_Island-203406-0009?pid=14055879",
+      "caption": "The original lists Fred Fiske and wife Eva M., both 63, living on Hope Street in Bristol, Rhode Island. Eva was born in Maine, Fred in Massachusetts. The named married couple and chronology connect the Boston marriage to the later Bristol memorial.",
+      "description": "National Archives, 1950 U.S. Census, Rhode Island, Bristol town and county, ED 1-26, sheet 8, dwelling 68, lines 23–26; roll 5604, NAID 43290879. Ancestry collection 62308, record 14055879, image 43290879-Rhode_Island-203406-0009. Original downloaded and visually read 22 December 2026.",
+      "credit": "Original archival record; faithful digital image via Ancestry. Private family research copy with the full locator and reading in its citation."
+    },
+    {
+      "id": "h2-eva-frederick-gravestone",
+      "sourceId": "H2-M-S-EVA-MEMORIAL1955",
+      "personIds": [
+        "M-EVA-POLAND",
+        "M-FREDERICK-H-FISKE"
+      ],
+      "title": "Eva Poland and Frederick Fiske’s shared gravestone",
+      "year": 2022,
+      "dateLabel": "Photograph added 2022",
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h2-m-fiske-monument-rear.jpeg",
+      "fullSrc": "assets/h2-m-fiske-monument-rear.jpeg",
+      "sourceUrl": "https://www.findagrave.com/memorial/247750592/eva-morton-fiske",
+      "caption": "The matched memorial reports Eva Morton Poland Fiske's death on 28 June 1955 in Bristol. An actual rear gravestone photograph reads Frederick H. Fiske 1886–1959 and, beneath HIS WIFE, Eva M. Poland 1887–1955. The stone supports the couple and years; the exact death day and place come from the later volunteer memorial.",
+      "description": "Find a Grave memorial 247750592, created by Elaine Thibault 24 December 2022; North Burial Ground, Bristol, Rhode Island. Memorial and actual photographs read 22 December 2026. Ancestry cemetery index 60525::218840058 repeats this memorial and is not independent corroboration.",
+      "credit": "Photograph by Elaine Thibault, added 24 December 2022; Find a Grave memorial 247750592. Faithful saved copy. The stone gives names and years; the exact death day is reported by the memorial."
+    },
+    {
+      "id": "h3-penobscot-family-register",
+      "title": "Captain Seth and Lucy’s eight children",
+      "sourceId": "S46",
+      "personIds": [
+        "I13",
+        "I14",
+        "P-SETH-JR1776",
+        "I11",
+        "P-JOHN1781",
+        "P-JOHN-KING1784",
+        "P-BETSY1786",
+        "P-LUCY1789",
+        "P-ISRAEL1791",
+        "P-SAMUEL1794"
+      ],
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h3-p-blodget-family-detail.jpg",
+      "fullSrc": "assets/h3-p-penobscot-register-full.jpg",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSVL-65QS",
+      "dateLabel": "Births recorded 1776–1794; date of family entry unknown",
+      "caption": "The actual handwritten town table names Captain Seth Blodget, Lucy Johnson and eight children. The complete opening preserves the column headings; a faithful detail makes the family block easier to read.",
+      "description": "The Penobscot family together in the town records, with separate entries for John and John King.",
+      "credit": "Penobscot town records, DGS 008128456, image 131. Faithful retained archival image and unchanged family detail; original acquired before this run."
+    },
+    {
+      "id": "h3-penobscot-town-copy",
+      "title": "A readable town copy of the Blodget births",
+      "sourceId": "S17",
+      "personIds": [
+        "I13",
+        "I14",
+        "P-SETH-JR1776",
+        "I11",
+        "P-JOHN1781",
+        "P-JOHN-KING1784",
+        "P-BETSY1786",
+        "P-LUCY1789",
+        "P-ISRAEL1791",
+        "P-SAMUEL1794"
+      ],
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h3-p-penobscot-births-1940-p23.jpg",
+      "fullSrc": "assets/h3-p-penobscot-births-1940-p23.jpg",
+      "sourceUrl": "https://archive.org/details/vitalstatisticsc00unse/page/n217/mode/1up",
+      "year": 1940,
+      "dateLabel": "Town transcription certified 1940; births 1776–1794",
+      "caption": "The later certified town transcription repeats the family on birth-section pages 23–24. Both pages are saved here. It is a copy of the town material, rather than an independent witness to each birth.",
+      "description": "Two consecutive printed pages offer an easier way to read the handwritten family group.",
+      "credit": "Penobscot vital-statistics typescript, certified 1940, birth-section pages 23–24; retained Internet Archive facsimiles."
+    },
+    {
+      "id": "h3-cummings-household-1880",
+      "title": "Lula Cummings at six years old",
+      "personIds": [
+        "I90",
+        "I89",
+        "I82",
+        "M-IZA-M-CUMMINGS"
+      ],
+      "year": 1880,
+      "credit": "1880 U.S. Census, National Archives; original image downloaded through the authorized Ancestry account.",
+      "sourceId": "H3-M-S-CUMMINGS1880",
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h3-m-cummings-census-1880.jpg",
+      "fullSrc": "assets/h3-m-cummings-census-1880.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/6742/images/4241571-00489?pid=16138835",
+      "caption": "Sherman Cummings, 50, a laborer, lived with wife Jossie, 30, and daughters Ara E., 12, Lula M., 6, and Isa, six months old. The rare father name and Lula's name and age join this household to the original 1894 Morey–Cummings marriage.",
+      "description": "Original federal census schedule"
+    },
+    {
+      "id": "h3-cummings-household-1900",
+      "title": "Sherman and Mary J. Cummings in Warren",
+      "personIds": [
+        "I90",
+        "I89",
+        "M-IZA-M-CUMMINGS"
+      ],
+      "year": 1900,
+      "credit": "1900 U.S. Census, National Archives; original image downloaded through the authorized Ancestry account.",
+      "sourceId": "H3-M-S-CUMMINGS1900",
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h3-m-cummings-census-1900.jpg",
+      "fullSrc": "assets/h3-m-cummings-census-1900.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7602/images/4119826_00614?pid=22241503",
+      "caption": "Sherman Cummings, born August 1830, appears with wife Mary J., born August 1850, daughter Isa M., born December 1879, and boarder Eugene Tash. Isa's age and the rare Sherman name connect Mary J. to the earlier Jossie household; the Tash associate also recurs in 1920.",
+      "description": "Original federal census schedule"
+    },
+    {
+      "id": "h3-josephine-household-1920",
+      "title": "Mary J. with Iza’s family in Warren",
+      "personIds": [
+        "I90",
+        "M-IZA-M-CUMMINGS",
+        "M-CHARLES-W-MANKER"
+      ],
+      "year": 1920,
+      "credit": "1920 U.S. Census, National Archives; original image downloaded through the authorized Ancestry account.",
+      "sourceId": "H3-M-S-JOSEPHINE1920",
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h3-m-josephine-census-1920.jpg",
+      "fullSrc": "assets/h3-m-josephine-census-1920.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/6061/images/4300999_01116?pid=97299373",
+      "caption": "Mary J., 69, widowed, is recorded as mother-in-law in Charles W. and Iza Manker's household. Iza is 40. Eugene Tash, 64, appears as uncle. These repeated names, ages, town and relationships connect the older Mary J. to the 1900 Cummings family.",
+      "description": "Original federal census schedule"
+    },
+    {
+      "id": "h3-lula-williamson-marriage-1913",
+      "title": "Lula Morey’s later marriage",
+      "personIds": [
+        "I82",
+        "M-WILLIAM-L-WILLIAMSON",
+        "I90",
+        "I89"
+      ],
+      "year": 1913,
+      "credit": "Massachusetts original marriage register, Lynn, 1913, entry 1181; downloaded through the authorized Ancestry account.",
+      "sourceId": "H3-M-S-LULA1913",
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h3-m-lula-morey-marriage-1913.jpg",
+      "fullSrc": "assets/h3-m-lula-morey-marriage-1913.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2511/images/41262_b132087-00602?pid=9080522",
+      "caption": "Lula M. Morey, 41, married William L. Williamson, 56, at Lynn on 22 December 1913. Her father is Sherman Cummings and her mother Josephine Tach, as written. The bride is explicitly marrying for the second time and widowed; the groom is marrying for the second time and divorced.",
+      "description": "Original marriage register"
+    },
+    {
+      "id": "h3-cummings-memorial-book",
+      "title": "Josie Tash and Lula in the Cummings family history",
+      "personIds": [
+        "I89",
+        "I90",
+        "I82",
+        "I81",
+        "M-PHILIP-CUMMINGS",
+        "M-HANNAH-CUMMINGS",
+        "M-IZA-M-CUMMINGS"
+      ],
+      "dateLabel": "Printed family history, pages 202–203",
+      "credit": "George Mooar, The Cummings Memorial, printed pages 202–203. Actual facsimiles of a compiled genealogy; both pages saved in the source reader.",
+      "sourceId": "H3-M-S-CUMMINGS-BOOK",
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h3-m-cummings-memorial-p202.jpg",
+      "fullSrc": "assets/h3-m-cummings-memorial-p202.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/62282/images/fl4481548_223760-00201?pid=4430377505",
+      "caption": "The actual printed family identifies Ignatius Sherman Cummings of North Warren, second wife Josie M. Tash, and daughter Lula M., who married Henry E. Morey of Warren. This provides a surname and family bridge independent of the hard-to-read 1894 card and consistent with the later original marriage's Josephine Tach.",
+      "description": "Printed family-history compilation"
+    },
+    {
+      "id": "h3-cummings-shared-stone",
+      "title": "Sherman and Mary J.’s shared gravestone",
+      "personIds": [
+        "I89",
+        "I90"
+      ],
+      "year": 2020,
+      "dateLabel": "Photograph added 20 August 2020; inscription 1830–1910 and 1850–1928",
+      "credit": "Photograph by ThistleFox 46, added 20 August 2020, Find a Grave memorial 120894522, Blake Cemetery, Warren. A second saved view is credited to Lynette Davis, added 28 July 2025.",
+      "sourceId": "H3-M-S-JOSEPHINE-STONE",
+      "branch": "maternal",
+      "kind": "document",
+      "src": "assets/h3-m-cummings-stone-2020.jpeg",
+      "fullSrc": "assets/h3-m-cummings-stone-2020.jpeg",
+      "sourceUrl": "https://www.findagrave.com/memorial/120894522/mary-josephine-cummings",
+      "caption": "The actual shared stone reads Sherman Cummings, 1830–1910, Company E, 20th Maine Regiment, and Mary J., 1850–1928. The census and family-book cluster joins this Mary J. to Lula's mother Josephine. The selected death is year 1928; an exact day and place of death remain unknown.",
+      "description": "Photographed gravestone and volunteer memorial"
+    },
+    {
+      "id": "h4-morey-cummings-marriage-1894",
+      "title": "Henry Morey and Lula Cummings’s first marriage",
+      "kind": "document",
+      "branch": "maternal",
+      "personIds": [
+        "I81",
+        "I82",
+        "I87",
+        "I88",
+        "I89",
+        "I90"
+      ],
+      "sourceId": "S59",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1961/images/31515_204298-09006?usePUB=true&usePUBJs=true&pId=1242909",
+      "year": 1894,
+      "src": "assets/h4-m-morey-cummings-marriage-1894-front.jpg",
+      "fullSrc": "assets/h4-m-morey-cummings-marriage-1894-front.jpg",
+      "caption": "Henry, 24, and Lula, 20, married at Warren on 24 January 1894. The reverse names both parent pairs. Henry’s birthplace is Deer Isle; the bride’s Cape Elizabeth report differs from Portland in 1913.",
+      "description": "A faithful retained two-sided original, with readable notes and both saved pages.",
+      "credit": "Maine State Archives, Knox marriage returns, images 31515_204298-09006/09007. Faithful retained archival images; no new acquisition this run."
+    },
+    {
+      "id": "h4-sherman-company-return",
+      "title": "Sherman’s wartime company return",
+      "personIds": [
+        "I89"
+      ],
+      "sourceId": "H4-M-S-SHERMAN-ROSTER1863",
+      "sourceUrl": "https://archive.org/details/annualreportofad1863main/page/n804/mode/1up",
+      "year": 1863,
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-s-sherman-roster1863-p584.jpg",
+      "fullSrc": "assets/h4-s-sherman-roster1863-p584.jpg",
+      "caption": "The Company E return lists private Sherman Cummings, age 32, married, residence Union. His muster date is 29 August 1862, carried by ditto marks, and his own Remarks cell says transferred to the Invalid Corps.",
+      "description": "Contemporary official printed military return",
+      "credit": "Maine Adjutant General, 1863 report, Appendix D, printed page 584; faithful full-page facsimile preserving headings and ditto marks."
+    },
+    {
+      "id": "h4-sherman-service-index",
+      "title": "Sherman in the official service index",
+      "personIds": [
+        "I89"
+      ],
+      "sourceId": "H4-M-S-SHERMAN-INDEX1867",
+      "sourceUrl": "https://archive.org/details/supplementtoannu00main/page/n124/mode/1up",
+      "year": 1867,
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-s-sherman-index1867-p116.jpg",
+      "fullSrc": "assets/h4-s-sherman-index1867-p116.jpg",
+      "caption": "The first row names Cummings Sherman, Private, Company E, Regiment 20, Infantry, matching the contemporary company return and the family gravestone's unit.",
+      "description": "Official compiled military index",
+      "credit": "Maine Adjutant General, 1867 supplement, printed page 116; faithful full-page facsimile."
+    },
+    {
+      "id": "h4-record-p-s-carroll-marriage1897",
+      "title": "Ellen Jane Young and James Carroll: original Smith marriage, 1897",
+      "personIds": [
+        "P-ELLEN-JANE-CARROLL",
+        "P-JAMES-CARROLL",
+        "I24",
+        "I50"
+      ],
+      "sourceId": "H4-P-S-CARROLL-MARRIAGE1897",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_93-1546?pId=3577293",
+      "year": 1897,
+      "dateLabel": "1897",
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h4-p-carroll-young-marriage-1897-left.jpg",
+      "fullSrc": "assets/h4-p-carroll-young-marriage-1897-left.jpg",
+      "caption": "Ellen Jane Young of Smith married James Carroll of Ennismore on 27 April 1897 in Smith Township. Her parents are Mary and Matthew. Emma Scollard was a witness. The bride's recorded age 26 conflicts with the earlier census and later death certificate.",
+      "description": "Original civil marriage register",
+      "credit": "Faithful original record downloaded through the authorized Ancestry account; full archive locator and readable notes appear in the source reader."
+    },
+    {
+      "id": "h4-record-p-s-carroll-parish1897",
+      "title": "Ellen Jane Young's parish marriage at Youngs Point, 1897",
+      "personIds": [
+        "P-ELLEN-JANE-CARROLL",
+        "P-JAMES-CARROLL",
+        "I24",
+        "I50"
+      ],
+      "sourceId": "H4-P-S-CARROLL-PARISH1897",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/61505/images/FS_005106894_00133?pId=90168171",
+      "year": 1897,
+      "dateLabel": "1897",
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h4-p-carroll-young-parish-marriage-1897.jpg",
+      "fullSrc": "assets/h4-p-carroll-young-parish-marriage-1897.jpg",
+      "caption": "The parish register records James Carroll and Ellen Jane Young on 27 April 1897. Ellen lived at Youngs Point and is daughter of Matthew Young and Mary. The mother's surname is difficult to read here and indexed Scotland; the later original death statement clearly writes Scollard.",
+      "description": "Original Roman Catholic parish marriage register",
+      "credit": "Faithful original record downloaded through the authorized Ancestry account; full archive locator and readable notes appear in the source reader."
+    },
+    {
+      "id": "h4-record-p-s-james-carroll1950",
+      "title": "James Carroll: original death statement, 9 June 1950",
+      "personIds": [
+        "P-ELLEN-JANE-CARROLL",
+        "P-JAMES-CARROLL"
+      ],
+      "sourceId": "H4-P-S-JAMES-CARROLL1950",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8946/images/8946_afd89ca4_0080-00185?pId=1915897",
+      "year": 1950,
+      "dateLabel": "1950",
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h4-p-james-carroll-death-1950.jpg",
+      "fullSrc": "assets/h4-p-james-carroll-death-1950.jpg",
+      "caption": "James Carroll died on 9 June 1950 at St Joseph's Hospital, Peterborough. He was a retired farmer resident at Youngs Point. His wife is named Ellen Young and his parents Felix Carroll and Catherine Flood, agreeing with the 1897 marriage.",
+      "description": "Original civil death statement",
+      "credit": "Faithful original record downloaded through the authorized Ancestry account; full archive locator and readable notes appear in the source reader."
+    },
+    {
+      "id": "h4-record-p-s-ellen-carroll1952",
+      "title": "Ellen Jane Carroll: original death statement, 5 October 1952",
+      "personIds": [
+        "P-ELLEN-JANE-CARROLL",
+        "P-JAMES-CARROLL",
+        "I24",
+        "I50"
+      ],
+      "sourceId": "H4-P-S-ELLEN-CARROLL1952",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8946/images/8946_afd89ca4_0408-00318?pId=24904474",
+      "year": 1952,
+      "dateLabel": "1952",
+      "kind": "document",
+      "branch": "paternal",
+      "src": "assets/h4-p-ellen-jane-carroll-death-1952.jpg",
+      "fullSrc": "assets/h4-p-ellen-jane-carroll-death-1952.jpg",
+      "caption": "Ellen Jane Carroll died on 5 October 1952 at a nursing home in Havelock, Peterborough County, Ontario. Her permanent home was Youngs Point in Smith Township. The certificate explicitly names husband James Carroll, father Matthew Young and mother Mary Scollard.",
+      "description": "Original civil death statement",
+      "credit": "Faithful original record downloaded through the authorized Ancestry account; full archive locator and readable notes appear in the source reader."
+    },
+    {
+      "id": "h4-record-m-s-isaac-founder",
+      "title": "Isaac Cummings, the earliest reviewed Cummings ancestor",
+      "personIds": [
+        "M-ISAAC-CUMMINGS-1633",
+        "M-ISAAC-CUMMINGS-1601"
+      ],
+      "sourceId": "H4-M-S-ISAAC-FOUNDER",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Cummings_memorial,_a_genealogical_history_of_the_descendants_of_Isaac_Cummings_(IA_cummingsmemorial00lcmooa).pdf",
+      "year": 1903,
+      "dateLabel": "Family history published 1903",
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-m-book-p001.jpg",
+      "fullSrc": "assets/h4-m-book-p001.jpg",
+      "caption": "The book presents Isaac as an early Ipswich resident and prints his 1677 will and inventory, followed by a child list naming the younger Isaac. It supplies no named parents or wife.",
+      "description": "Published genealogy with record abstracts",
+      "credit": "George Mooar, The Cummings Memorial (1903). Faithful public-domain book facsimile; all cited pages are saved in the reader."
+    },
+    {
+      "id": "h4-record-m-s-isaac1633",
+      "title": "Deacon Isaac Cummings and Mary Andrews: the actual family entry",
+      "personIds": [
+        "M-JOHN-CUMMINGS-1666",
+        "M-ISAAC-CUMMINGS-1633",
+        "M-MARY-ANDREWS"
+      ],
+      "sourceId": "H4-M-S-ISAAC1633",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Cummings_memorial,_a_genealogical_history_of_the_descendants_of_Isaac_Cummings_(IA_cummingsmemorial00lcmooa).pdf",
+      "year": 1903,
+      "dateLabel": "Family history published 1903",
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-m-book-p006.jpg",
+      "fullSrc": "assets/h4-m-book-p006.jpg",
+      "caption": "The younger Isaac married Mary Andrews on 27 November 1659. Their child list identifies John, entry 9, born 7 June 1666.",
+      "description": "Published genealogy with record abstracts",
+      "credit": "George Mooar, The Cummings Memorial (1903). Faithful public-domain book facsimile; all cited pages are saved in the reader."
+    },
+    {
+      "id": "h4-record-m-s-john1666",
+      "title": "John Cummings and Susanna Town: parents of Samuel",
+      "personIds": [
+        "M-SAMUEL-CUMMINGS-1709",
+        "M-JOHN-CUMMINGS-1666",
+        "M-SUSANNA-TOWN"
+      ],
+      "sourceId": "H4-M-S-JOHN1666",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Cummings_memorial,_a_genealogical_history_of_the_descendants_of_Isaac_Cummings_(IA_cummingsmemorial00lcmooa).pdf",
+      "year": 1903,
+      "dateLabel": "Family history published 1903",
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-m-book-p016.jpg",
+      "fullSrc": "assets/h4-m-book-p016.jpg",
+      "caption": "John, the son born in 1666, married Susanna Town. His will abstract and child list identify Samuel, entry 29, born 14 February 1708–9.",
+      "description": "Published genealogy with record abstracts",
+      "credit": "George Mooar, The Cummings Memorial (1903). Faithful public-domain book facsimile; all cited pages are saved in the reader."
+    },
+    {
+      "id": "h4-record-m-s-samuel1709",
+      "title": "Samuel Cummings and Susanna Hood: parents of Richard",
+      "personIds": [
+        "M-RICHARD-CUMMINGS-1750",
+        "M-SAMUEL-CUMMINGS-1709",
+        "M-SUSANNA-HOOD"
+      ],
+      "sourceId": "H4-M-S-SAMUEL1709",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Cummings_memorial,_a_genealogical_history_of_the_descendants_of_Isaac_Cummings_(IA_cummingsmemorial00lcmooa).pdf",
+      "year": 1903,
+      "dateLabel": "Family history published 1903",
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-m-book-p039.jpg",
+      "fullSrc": "assets/h4-m-book-p039.jpg",
+      "caption": "Samuel married Susanna Hood on 7 November 1733. The continued child list identifies Richard, entry 78, born 19 February 1750 as printed.",
+      "description": "Published genealogy with record abstracts",
+      "credit": "George Mooar, The Cummings Memorial (1903). Faithful public-domain book facsimile; all cited pages are saved in the reader."
+    },
+    {
+      "id": "h4-record-m-s-richard1750",
+      "title": "Richard Cummings, Elizabeth Robbins and their son Philip",
+      "personIds": [
+        "M-PHILIP-CUMMINGS",
+        "M-RICHARD-CUMMINGS-1750",
+        "M-ELIZABETH-ROBBINS"
+      ],
+      "sourceId": "H4-M-S-RICHARD1750",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Cummings_memorial,_a_genealogical_history_of_the_descendants_of_Isaac_Cummings_(IA_cummingsmemorial00lcmooa).pdf",
+      "year": 1903,
+      "dateLabel": "Family history published 1903",
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-m-book-p090.jpg",
+      "fullSrc": "assets/h4-m-book-p090.jpg",
+      "caption": "The actual Richard family entry names wife Elizabeth Robbins and child Philip, entry 177, born 6 May 1787. That entry number leads to the already retained Philip and Sherman family on page 202.",
+      "description": "Published genealogy with record abstracts",
+      "credit": "George Mooar, The Cummings Memorial (1903). Faithful public-domain book facsimile; all cited pages are saved in the reader."
+    },
+    {
+      "id": "h4-record-m-s-walpole1774",
+      "title": "Walpole marriages: Richard Cummins and Elisabeth Robins, 1774",
+      "personIds": [
+        "M-RICHARD-CUMMINGS-1750",
+        "M-ELIZABETH-ROBBINS"
+      ],
+      "sourceId": "H4-M-S-WALPOLE1774",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vital_records_of_Walpole,_Massachusetts,_to_the_year_1850_.._(IA_vitalrecordsofwa00wal).pdf",
+      "year": 1902,
+      "dateLabel": "Town transcription published 1902; marriage 1774",
+      "kind": "document",
+      "branch": "maternal",
+      "src": "assets/h4-m-walpole-p112.jpg",
+      "fullSrc": "assets/h4-m-walpole-p112.jpg",
+      "caption": "The actual page records Richard Cummins of Stougton, with intention spelling Stoughtonham, and Elisabeth Robins, with intention spelling Robbins, married 8 March 1774.",
+      "description": "Published town vital-record transcription",
+      "credit": "Walpole, Massachusetts, published vital-record transcription, 1902, page 112. Actual facsimile."
+    },
+    {
+      "id": "doc-h5-p-s-candage1905",
+      "title": "Lucy and Robert Johnson's family in Candage's 1905 Blue Hill history",
+      "kind": "document",
+      "personIds": [
+        "P-ROBERT-JOHNSON-LUCY",
+        "P-SAMUEL-BLODGETT-JOHNSON",
+        "P-SUSAN-MARY-TREWORGY",
+        "P-EDWIN-AUGUSTUS-JOHNSON",
+        "P-LUCY1789"
+      ],
+      "src": "assets/h5-p-candage1905-p63.jpg",
+      "fullSrc": "assets/h5-p-candage1905-p63.jpg",
+      "sourceUrl": "https://www.manorhousestudio.com/uploads/1/5/1/9/15195878/blue_hill_sketches.pdf#page=64",
+      "caption": "Captain Samuel, Susan and their Blue Hill household. Printed page 63; PDF page 64.",
+      "credit": "R. A. F. Candage, 1905; Library of Congress facsimile",
+      "branch": "paternal",
+      "sourceId": "H5-P-S-CANDAGE1905",
+      "description": "Candage identifies Robert Johnson, husband of Lucy Johnson Blodgett, and their son Captain Samuel Blodgett Johnson. His account describes their houses, Susan's teaching, Samuel's trade and a remembered hay-cart mishap.",
+      "license": "Public-domain historical publication"
+    },
+    {
+      "id": "doc-h5-p-s-lucy-intentions1811",
+      "title": "Robert Johnson and Lucy Johnson Blodget: marriage intentions, 7 April 1811",
+      "kind": "document",
+      "personIds": [
+        "P-ROBERT-JOHNSON-LUCY",
+        "P-LUCY1789"
+      ],
+      "src": "assets/h5-p-penobscot-intentions-p8.jpg",
+      "fullSrc": "assets/h5-p-penobscot-intentions-p8.jpg",
+      "sourceUrl": "https://usgenealogyresearch.atwebpages.com/Maine/Penobscot/marriages_penobscot_marriages_1787-1875.pdf#page=23",
+      "caption": "Robert and Lucy's published intention. Intentions section, printed page 8; PDF page 23.",
+      "credit": "Penobscot town transcription, certified1940",
+      "branch": "paternal",
+      "sourceId": "H5-P-S-LUCY-INTENTIONS1811",
+      "description": "The town transcription names Robert Johnson of Blue Hill and Lucy Johnson Blodget under 7 April 1811. The section heading explicitly identifies these as marriage intentions.",
+      "license": "Historical document; original credits retained in source notes"
+    },
+    {
+      "id": "doc-h5-m-s-isaac1677-probate",
+      "title": "Isaac Cummings’s 1677 probate: court-file transcription, docket 6,705",
+      "kind": "document",
+      "personIds": [
+        "M-ISAAC-CUMMINGS-1601",
+        "M-ISAAC-CUMMINGS-1633"
+      ],
+      "src": "assets/h5-m-isaac-probate-p135.jpg",
+      "fullSrc": "assets/h5-m-isaac-probate-p135.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/The_probate_records_of_Essex_County%2C_Massachusetts_%28IA_cu31924092202831%29.pdf",
+      "caption": "The will names son Isaac and grandson Isaac. Printed page 135; PDF page 153.",
+      "credit": "Essex Institute, 1920, volumeIII, docket6705; Cornell facsimile",
+      "branch": "maternal",
+      "sourceId": "H5-M-S-ISAAC1677-PROBATE",
+      "description": "The transcribed will, dated 8 May 1677, names a son Isaac and a grandson Isaac, son of that Isaac. The inventory describes Isaac senior as deceased on 22 May. Together these give a death interval of 8–22 May 1677. The proof date, 14 June, is a separate event.",
+      "license": "Public-domain historical publication"
+    },
+    {
+      "id": "doc-h5-p-s-young1881",
+      "title": "Ellen J. Young with Matthew and Mary's Smith household, 1881",
+      "kind": "document",
+      "personIds": [
+        "P-ELLEN-JANE-CARROLL"
+      ],
+      "src": "assets/h5-p-young-census-1881-p55.jpg",
+      "fullSrc": "assets/h5-p-young-census-1881-p55.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1577/images/31229_C_13241-00270?pId=2972550",
+      "caption": "Ellen J., her controlled family and the separate neighboring couple. Lower printed page 55; family 245 rows 9–17, separate 246 rows 18–19.",
+      "credit": "Library and Archives Canada; original census via Ancestry",
+      "branch": "paternal",
+      "sourceId": "H5-P-S-YOUNG1881",
+      "description": "Ellen J. Young, 21, appears with Mathew 63, Mary 51 and the expected younger Youngs in Smith. The adjacent John and Johanna Young are in a separate numbered family, helping keep the two couples distinct.",
+      "license": "Historical document; original credits retained in source notes"
+    },
+    {
+      "id": "doc-h5-p-s-carroll1901",
+      "title": "Ellen J. Carrol: original 1901 Smith birthday and married household",
+      "kind": "document",
+      "personIds": [
+        "P-ELLEN-JANE-CARROLL",
+        "P-JAMES-CARROLL"
+      ],
+      "src": "assets/h5-p-carroll-census-1901-p6.jpg",
+      "fullSrc": "assets/h5-p-carroll-census-1901-p6.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8826/images/z000096932?pId=6588032",
+      "caption": "Ellen's handwritten birthday and relationship as wife. Printed page 6, rows 24–26; Ellen J. at row 25.",
+      "credit": "Library and Archives Canada; original census via Ancestry",
+      "branch": "paternal",
+      "sourceId": "H5-P-S-CARROLL1901",
+      "description": "Ellen J. Carrol is explicitly James's wife in Smith. The original reports 3 September 1859, age 41. This agrees with the death certificate's September 3 day and month but differs from its 1858 year, preserving an actual birthday-year conflict.",
+      "license": "Historical document; original credits retained in source notes"
+    },
+    {
+      "id": "doc-h5-m-s-sherman-cmsr",
+      "title": "Sherman Cummings: his compiled military service file",
+      "kind": "document",
+      "personIds": [
+        "I89"
+      ],
+      "src": "assets/h5-s-sherman-description.jpg",
+      "fullSrc": "assets/h5-s-sherman-description.jpg",
+      "sourceUrl": "https://catalog.archives.gov/id/159725355",
+      "caption": "Company descriptive-book abstract: birthplace, work and enlistment. Military file scan 7.",
+      "credit": "U.S. National Archives, RG94; photograph credited to Patricia Weeks",
+      "branch": "maternal",
+      "sourceId": "H5-M-S-SHERMAN-CMSR",
+      "description": "The file records Waldoboro birthplace, farmer occupation, enrollment in Union on 25 July 1862, muster in Portland on 29 August 1862, smallpox in April 1863, and transfer to the Invalid/Veteran Reserve Corps in September 1863. The precise transfer day conflicts among cards.",
+      "license": "Historical document; original credits retained in source notes"
+    },
+    {
+      "id": "doc-h5-m-s-sherman-m543",
+      "title": "Sherman Cummings: Maine military-service index card",
+      "kind": "document",
+      "personIds": [
+        "I89"
+      ],
+      "src": "assets/h5-s-sherman-maine-index.jpg",
+      "fullSrc": "assets/h5-s-sherman-maine-index.jpg",
+      "sourceUrl": "https://catalog.archives.gov/id/83283001",
+      "caption": "Maine service index: Company E, 20th Maine, see also V.R.C.. M543, roll 5, image 1775.",
+      "credit": "U.S. National Archives; public image provided by Fold3",
+      "branch": "maternal",
+      "sourceId": "H5-M-S-SHERMAN-M543",
+      "description": "The actual card names Cummings Sherman, Company E, 20 Maine Infantry, private in both rank fields, with See also V.R.C.",
+      "license": "Historical document; original credits retained in source notes"
+    },
+    {
+      "id": "doc-h5-m-s-sherman-m636",
+      "title": "Sherman Cummings: Veteran Reserve Corps index card",
+      "kind": "document",
+      "personIds": [
+        "I89"
+      ],
+      "src": "assets/h5-s-sherman-vrc-index.jpg",
+      "fullSrc": "assets/h5-s-sherman-vrc-index.jpg",
+      "sourceUrl": "https://catalog.archives.gov/id/100634944",
+      "caption": "Veteran Reserve Corps service index: reciprocal Maine reference. M636, roll 9, image 1168.",
+      "credit": "U.S. National Archives; public image provided by Fold3",
+      "branch": "maternal",
+      "sourceId": "H5-M-S-SHERMAN-M636",
+      "description": "The actual card names Cummings Sherman in the 2nd Battalion, Veteran Reserve Corps, with 44 written above 22 in the company field, private rank, and See also 20 Me. V.",
+      "license": "Historical document; original credits retained in source notes"
+    },
+    {
+      "id": "doc-h5-m-s-sherman-pension-numerical",
+      "title": "Sherman Cummings: official numerical pension index cards",
+      "kind": "document",
+      "personIds": [
+        "I89"
+      ],
+      "src": "assets/h5-s-sherman-pension280091.jpg",
+      "fullSrc": "assets/h5-s-sherman-pension280091.jpg",
+      "sourceUrl": "https://catalog.archives.gov/id/685375362",
+      "caption": "Invalid original application 280091 points to certificate 322572. A1158, roll 75, image 2495.",
+      "credit": "U.S. National Archives; public image provided by Fold3",
+      "branch": "maternal",
+      "sourceId": "H5-M-S-SHERMAN-PENSION-NUMERICAL",
+      "description": "The cards connect Sherman Cummings of Company E, 20th Maine to invalid application 280091/certificate 322572 and dependent application 948425/certificate 712499. They supply file-finding numbers, without dates, payment amounts or a named dependent.",
+      "license": "Historical document; original credits retained in source notes"
+    },
+    {
+      "id": "doc-young-early-household",
+      "title": "Ellen J. Young in her childhood households",
+      "kind": "document",
+      "personIds": [
+        "P-ELLEN-JANE-CARROLL",
+        "I24",
+        "I50"
+      ],
+      "src": "assets/h5-p-young-census-1861-p29.jpg",
+      "fullSrc": "assets/h5-p-young-census-1861-p29.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1578/images/4396758_00084",
+      "caption": "1861 Smith, printed page29, first five rows; Ellen J. is3 at next birthday. The reader includes her parents on the preceding page and the1871 family.",
+      "credit": "Public Archives of Canada; original retained census images via Ancestry",
+      "branch": "paternal",
+      "sourceId": "S40",
+      "description": "Previously retained originals, newly readable in the Site; the complete two-page1861 household and repeated1871 family support the earlier birth estimate."
+    },
+    {
+      "id": "doc-h6-p-s-john-buchanan1914",
+      "title": "John Robert Buchanan: original death registration, 1914",
+      "kind": "document",
+      "personIds": [
+        "P-JOHN-ROBERT-BUCHANAN",
+        "P-KATHERINE-MAY-MACPHERSON"
+      ],
+      "src": "assets/h6-p-john-buchanan-death-1914.jpg",
+      "fullSrc": "assets/h6-p-john-buchanan-death-1914.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8946/images/ONMS935_201-0037?pid=1277971",
+      "caption": "Registration 025821, right page middle column — John Robert Buchanan’s original death registration",
+      "credit": "Archives of Ontario / Library and Archives Canada; original record image via Ancestry",
+      "branch": "paternal",
+      "sourceId": "H6-P-S-JOHN-BUCHANAN1914",
+      "description": "John Robert Buchanan died on 17 September 1914 at 525 Patterson Street, Peterborough, aged 34. The same address, machinist occupation, full name and maternal name connect this entry to Katherine’s husband."
+    },
+    {
+      "id": "doc-h6-p-s-katherine-young1921",
+      "title": "Katherine Buchanan and Walter Young: original marriage return, 1921",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-YOUNG",
+        "P-KATHERINE-MAY-MACPHERSON"
+      ],
+      "src": "assets/h6-p-katherine-young-marriage-1921.jpg",
+      "fullSrc": "assets/h6-p-katherine-young-marriage-1921.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7921/images/ONMS932_585-1477?pid=1019060",
+      "caption": "Certificate 018859, complete return — Katherine Buchanan’s marriage to Walter Young",
+      "credit": "Archives of Ontario / Library and Archives Canada; original record image via Ancestry",
+      "branch": "paternal",
+      "sourceId": "H6-P-S-KATHERINE-YOUNG1921",
+      "description": "The widow Katherine Buchanan married Wallie Young on 9 August 1921 at Peterborough. Her parents are Angus McPherson and Mary Young, explicitly joining this second marriage to Katherine May MacPherson."
+    },
+    {
+      "id": "doc-h6-p-s-young1931",
+      "title": "Walter, Katherine and Mary Buchanan at Youngs Point, 1931",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-YOUNG",
+        "P-MARY-ISABEL-BUCHANAN",
+        "P-KATHERINE-MAY-MACPHERSON"
+      ],
+      "src": "assets/h6-p-young-household-1931.jpg",
+      "fullSrc": "assets/h6-p-young-household-1931.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/62640/images/1931_143-e011671563?pid=2020362",
+      "caption": "Printed page 6, rows 11–13 — The Young and Buchanan household in 1931",
+      "credit": "Archives of Ontario / Library and Archives Canada; original record image via Ancestry",
+      "branch": "paternal",
+      "sourceId": "H6-P-S-YOUNG1931",
+      "description": "Walter Young, 67, Katherine Young, 49, and Mary Buchanan, 18, were recorded together at Youngs Point. Mary is expressly Walter’s stepdaughter on the original, although the displayed Ancestry household table omits her."
+    },
+    {
+      "id": "doc-h6-p-s-young-grave",
+      "title": "The Young and Buchanan family grave marker at Youngs Point",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-YOUNG",
+        "P-MARY-ISABEL-BUCHANAN",
+        "P-KATHERINE-MAY-MACPHERSON"
+      ],
+      "src": "assets/h6-p-young-buchanan-gravestone.jpg",
+      "fullSrc": "assets/h6-p-young-buchanan-gravestone.jpg",
+      "sourceUrl": "https://www.findagrave.com/memorial/142720048/katherine-young",
+      "caption": "Complete marker; relevant names in lower half — The original Young and Buchanan grave-marker photograph",
+      "credit": "Gravestone photograph by LMK, 9 April 2021; via Find a Grave / Ancestry",
+      "branch": "paternal",
+      "sourceId": "H6-P-S-YOUNG-GRAVE",
+      "description": "The photographed marker names Walter Young 1863–1933 and his wife Katherine MacPherson 1879–1978. It also names Mary Isabel Buchanan, wife of Francis Roddy, 1911–1938."
+    },
+    {
+      "id": "doc-h6-p-s-mary-buchanan1911",
+      "title": "Mary Isabell Buchanan: original birth return, 1911",
+      "kind": "document",
+      "personIds": [
+        "P-MARY-ISABEL-BUCHANAN",
+        "P-JOHN-ROBERT-BUCHANAN",
+        "P-KATHERINE-MAY-MACPHERSON",
+        "P-WALTER-YOUNG"
+      ],
+      "src": "assets/h6-p-mary-isabel-buchanan-birth-1911.jpg",
+      "fullSrc": "assets/h6-p-mary-isabel-buchanan-birth-1911.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8838/images/32915_257358-00871?pid=2538923",
+      "caption": "Printed page 375, registration 042945, upper right column — Mary Isabell Buchanan’s original birth return",
+      "credit": "Archives of Ontario / Library and Archives Canada; original record image via Ancestry",
+      "branch": "paternal",
+      "sourceId": "H6-P-S-MARY-BUCHANAN1911",
+      "description": "Mary Isabell Buchanan was born 12 December 1911 at St Joseph’s Hospital, Peterborough. Her father John Robert Buchanan, a machinist at 525 Patterson Street, reported the parents’ wedding as 2 June 1908 in Peterborough."
+    },
+    {
+      "id": "doc-h6-s-sherman-t288",
+      "title": "Sherman and Mary J. Cummings: named pension index card",
+      "kind": "document",
+      "personIds": [
+        "I89",
+        "I90",
+        "M-IZA-M-CUMMINGS"
+      ],
+      "src": "assets/h6-s-sherman-t288.jpg",
+      "fullSrc": "assets/h6-s-sherman-t288.jpg",
+      "sourceUrl": "https://catalog.archives.gov/id/381272142",
+      "caption": "T288 roll 106, image 04016; object 381272158 — Named pension index: Sherman and widow Mary J.",
+      "credit": "U.S. National Archives; faithful public microfilm image",
+      "branch": "maternal",
+      "sourceId": "H6-S-SHERMAN-T288",
+      "description": "The actual card names Sherman Cummings and widow Mary J. Cummings, with the same four pension numbers already established for his E/20th Maine and Veteran Reserve Corps service."
+    },
+    {
+      "id": "doc-h6-s-sherman-t289",
+      "title": "Sherman Cummings: pension dates and death entry",
+      "kind": "document",
+      "personIds": [
+        "I89",
+        "I90",
+        "I82"
+      ],
+      "src": "assets/h6-s-sherman-t289.jpg",
+      "fullSrc": "assets/h6-s-sherman-t289.jpg",
+      "sourceUrl": "https://catalog.archives.gov/id/411990857",
+      "caption": "T289 roll 189, image 00234; object 411991091 — Organization pension index: death and application dates",
+      "credit": "U.S. National Archives; faithful public microfilm image",
+      "branch": "maternal",
+      "sourceId": "H6-S-SHERMAN-T289",
+      "description": "The matched organization index records Sherman’s death on 11 August 1910 and the widow application on 2 September 1910. It also explicitly lists both 22nd and 44th companies of the 2nd Battalion, VRC."
+    },
+    {
+      "id": "doc-h6-s-sherman-m850",
+      "title": "Sherman Cummings: actual pension payment card",
+      "kind": "document",
+      "personIds": [
+        "I89"
+      ],
+      "src": "assets/h6-s-sherman-payment-front.jpg",
+      "fullSrc": "assets/h6-s-sherman-payment-front.jpg",
+      "sourceUrl": "https://archive.org/details/veteransadminist0515unit/page/n630/mode/2up",
+      "caption": "M850 roll 515, PDF page 631, upper card (front) — Sherman’s Army Invalid card: rate and service",
+      "credit": "U.S. National Archives; public digitized microfilm; payment scans sponsored by Allen County Public Library Genealogy Center",
+      "branch": "maternal",
+      "sourceId": "H6-S-SHERMAN-M850",
+      "description": "Sherman’s actual Army Invalid payment card records certificate 322572, E/20th Maine and 22nd Company/2nd Battalion VRC, with a recorded monthly rate of $20 in 1907 and payment entries through 1910."
+    },
+    {
+      "id": "doc-h6-s-maryj-m850",
+      "title": "Mary J. Cummings: widow pension, payments and exact death date",
+      "kind": "document",
+      "personIds": [
+        "I89",
+        "I90",
+        "M-IZA-M-CUMMINGS"
+      ],
+      "src": "assets/h6-s-mary-payment-original-front.jpg",
+      "fullSrc": "assets/h6-s-mary-payment-original-front.jpg",
+      "sourceUrl": "https://archive.org/details/veteransadminist0515unit/page/n482/mode/2up",
+      "caption": "M850 roll 515, PDF page 485, upper card (front) — Mary J.’s original widow payment card: $12 and 1910 certificate",
+      "credit": "U.S. National Archives; public digitized microfilm; payment scans sponsored by Allen County Public Library Genealogy Center",
+      "branch": "maternal",
+      "sourceId": "H6-S-MARYJ-M850",
+      "description": "Mary J.’s actual Army Widow cards name Sherman and his exact units, record a $12 rate beginning 2 September 1910 and a certificate dated 28 November 1910, later rate changes, and her death on 17 August 1928."
+    },
+    {
+      "id": "doc-h6-j-s-dunkirk-deposition1862",
+      "title": "Samuel B. Johnson's sworn account of the Dunkirk's capture, 1862",
+      "kind": "document",
+      "personIds": [
+        "P-SAMUEL-BLODGETT-JOHNSON"
+      ],
+      "src": "assets/h6-j-dunkirk-deposition-p23.jpg",
+      "fullSrc": "assets/h6-j-dunkirk-deposition-p23.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Correspondence_respecting_the_%22Alabama.%22_%28IA_correspondencere7477grea%29.pdf#page=25",
+      "caption": "Printed page 23; PDF page 25; Johnson's statement begins below the divider — Johnson describes the capture, burning and captivity",
+      "credit": "British official correspondence, 1863; faithful public facsimile",
+      "branch": "paternal",
+      "sourceId": "H6-J-S-DUNKIRK-DEPOSITION1862",
+      "description": "Johnson described the capture and burning of his brig Dunkirk by CSS Alabama on 7 October 1862, his captivity, and his arrival at Liverpool aboard Tonawanda."
+    },
+    {
+      "id": "doc-h6-j-s-dunkirk-claims1866",
+      "title": "The Dunkirk and Samuel B. Johnson in the 1866 American claims summary",
+      "kind": "document",
+      "personIds": [
+        "P-SAMUEL-BLODGETT-JOHNSON"
+      ],
+      "src": "assets/h6-j-dunkirk-claims1866-p192.jpg",
+      "fullSrc": "assets/h6-j-dunkirk-claims1866-p192.jpg",
+      "sourceUrl": "https://history.state.gov/historicaldocuments/frus1866p1/d155",
+      "caption": "Printed page 192; the Dunkirk paragraph is just above the middle of the page — The official claims entry, with the captain's Maine residence",
+      "credit": "U.S. Department of State, Office of the Historian; official page facsimile",
+      "branch": "paternal",
+      "sourceId": "H6-J-S-DUNKIRK-CLAIMS1866",
+      "description": "The government named Dunkirk's master as Samuel B. Johnson of Blackhill, Hancock County, Maine, and recorded his claim for losses after the vessel's destruction."
+    },
+    {
+      "id": "doc-h6-j-s-alabama-tonowanda-art1862",
+      "title": "An 1862 engraving of Alabama leaving Tonowanda",
+      "kind": "document",
+      "personIds": [
+        "P-SAMUEL-BLODGETT-JOHNSON"
+      ],
+      "src": "assets/h6-j-alabama-tonowanda-engraving.jpg",
+      "fullSrc": "assets/h6-j-alabama-tonowanda-engraving.jpg",
+      "sourceUrl": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/images/h85000/h85575kc.htm",
+      "caption": "Historical engraving, later hand-tinted, of Alabama and Tonowanda. Period context; no family member is identified in the picture.",
+      "credit": "Navy Art Collection / U.S. Naval Historical Center, NH 85575-KN; public Navy library mirror at ibiblio",
+      "branch": "paternal",
+      "sourceId": "H6-J-S-ALABAMA-TONOWANDA-ART1862",
+      "description": "The historical print pictures Alabama with the merchant ship that carried prisoners to Liverpool. It provides period visual context for Johnson's account.",
+      "license": "Public-domain historical engraving and U.S. Navy photograph"
+    },
+    {
+      "id": "doc-hour7-h7-p-s-mary-roddy1938",
+      "title": "Mary Isabel Roddy: original death certificate, 1938",
+      "kind": "document",
+      "personIds": [
+        "P-THOMAS-FRANCIS-RODDY",
+        "P-MARY-ISABEL-BUCHANAN",
+        "P-KATHERINE-MAY-MACPHERSON"
+      ],
+      "src": "assets/h7-p-mary-roddy-death-1938.jpg",
+      "fullSrc": "assets/h7-p-mary-roddy-death-1938.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8946/images/32917_258641-01607?pid=4067972",
+      "caption": "Certificate 029084, printed page 561 — Mary Isabel Roddy’s complete original death certificate",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "paternal",
+      "sourceId": "H7-P-S-MARY-RODDY1938",
+      "description": "Mary Isabel Roddy died 20 December 1938 at St Joseph’s Hospital in Peterborough, eight days after her 27th birthday. The certificate names her parents John R. Buchanan and Katherine MacPherson, husband Francis Roddy, and her mother Mrs Walter Young as the informant."
+    },
+    {
+      "id": "doc-hour7-h7-p-s-walter-young1933",
+      "title": "Walter Young: original death certificate, 1933",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-YOUNG"
+      ],
+      "src": "assets/h7-p-walter-young-death-1933.jpg",
+      "fullSrc": "assets/h7-p-walter-young-death-1933.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8946/images/VRDCAN1933_102634-01366?pid=2863697",
+      "caption": "Certificate 028217, printed page 524 — Walter Young’s complete original death certificate",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "paternal",
+      "sourceId": "H7-P-S-WALTER-YOUNG1933",
+      "description": "Walter Young died 7 December 1933 at Youngs Point in Smith Township. His son Victor supplied a birth date of 13 June 1863 and parents Francis Young and Margaret McManus."
+    },
+    {
+      "id": "doc-hour7-h7-p-s-roddy-marriage1938",
+      "title": "Mary Isabel Buchanan and Thomas Francis Roddy: original marriage, 1938",
+      "kind": "document",
+      "personIds": [
+        "P-THOMAS-FRANCIS-RODDY",
+        "P-MARY-ISABEL-BUCHANAN",
+        "P-KATHERINE-MAY-MACPHERSON"
+      ],
+      "src": "assets/h7-p-mary-roddy-marriage-1938.jpg",
+      "fullSrc": "assets/h7-p-mary-roddy-marriage-1938.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7921/images/7921_1220705233_2495-00513?pid=114707528",
+      "caption": "Stamped 021920; ceremony 8 October 1938, receipt 13 October — Mary Isabel Buchanan and Thomas Francis Roddy’s marriage return",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "paternal",
+      "sourceId": "H7-P-S-RODDY-MARRIAGE1938",
+      "description": "Mary Isabel Buchanan, a teacher from Youngs Point, married Thos. Francis Roddy, a farmer from Colbourne, on 8 October 1938 at Youngs Point."
+    },
+    {
+      "id": "doc-hour7-h7-m-s-maryj1928-town",
+      "title": "Mary J. Cummings: Warren’s published 1928 death return",
+      "kind": "document",
+      "personIds": [
+        "I90"
+      ],
+      "src": "assets/h7-m-mary-cummings-deaths1928.jpg",
+      "fullSrc": "assets/h7-m-mary-cummings-deaths1928.jpg",
+      "sourceUrl": "https://archive.org/details/annualwarrenme1927",
+      "caption": "Printed page 68; bound PDF page 306 — Mary J.’s exact entry in the 1928 death table",
+      "credit": "Town of Warren; official published report, Internet Archive facsimile",
+      "branch": "maternal",
+      "sourceId": "H7-M-S-MARYJ1928-TOWN",
+      "description": "The town’s death table records Mary J. Cummings on 17 August 1928, aged 77 years, 11 months and 24 days. The table’s closing line identifies these as deaths in town and separates people who died elsewhere and were brought to Warren for burial."
+    },
+    {
+      "id": "doc-hour7-h7-m-s-tash1860-possible",
+      "title": "Possible childhood match: Mary J. Tash in Exeter, 1860",
+      "kind": "document",
+      "personIds": [
+        "I90"
+      ],
+      "src": "assets/h7-m-mary-tash-census1860.jpg",
+      "fullSrc": "assets/h7-m-mary-tash-census1860.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7667/images/4231257_00249?pid=44484371",
+      "caption": "Printed page 60; dwelling 423/family 446, bottom lines 33–40 — Complete 1860 Exeter page: a possible Mary J. Tash match",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "maternal",
+      "sourceId": "H7-M-S-TASH1860-POSSIBLE",
+      "description": "A possible childhood match records Mary J. Tash, 9, with Simon E. Tash, 5, in Solomon Lumbard’s Exeter household. The pairing and ages invite comparison with the later Mary J. Cummings and Eugene Tash, but the name bridge and parent relationships remain to be established."
+    },
+    {
+      "id": "doc-hour7-h7-j-s-dore-susan",
+      "title": "Susan M. Johnson in the Richard Dore descendant report",
+      "kind": "document",
+      "personIds": [
+        "P-SUSAN-MARY-TREWORGY"
+      ],
+      "src": "assets/h7-j-dore-susan-p39.jpg",
+      "fullSrc": "assets/h7-j-dore-susan-p39.jpg",
+      "sourceUrl": "https://storage.googleapis.com/gator-users/user-558354/documents/5d50e73a982f0YI3xhmC/Descendants%20of%20Richard%20Dore%20of%20Portsmouth%2C%20New%20Hampshire.pdf#page=39",
+      "caption": "PDF page 39, family 66; daughter's entry near the bottom — Susan M. Johnson's family and reported death",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "paternal",
+      "sourceId": "H7-J-S-DORE-SUSAN",
+      "description": "The report names Susan M. Johnson as a child of Joseph Treworgy and Susan Dore, gives the same 23 November 1820 Blue Hill birth as Candage, and reports her death on 22 December 1895 in West Bath."
+    },
+    {
+      "id": "doc-hour7-h7-j-s-susan1895",
+      "title": "Susan M. Johnson's original death return, 1895",
+      "kind": "document",
+      "personIds": [
+        "P-SUSAN-MARY-TREWORGY",
+        "P-SAMUEL-BLODGETT-JOHNSON"
+      ],
+      "src": "assets/h7-j-susan-johnson-death1895.jpg",
+      "fullSrc": "assets/h7-j-susan-johnson-death1895.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1962/images/31515_204288-01178?pid=1958332",
+      "caption": "1895 death card, image 31515_204288-01178, roll 30 — Susan M. Johnson's complete original death return",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "paternal",
+      "sourceId": "H7-J-S-SUSAN1895",
+      "description": "Susan M. Johnson died on 22 December 1895 at West Bath, aged 75 years and one month. The original names parents Joseph Treworgy and Susan Dorr, records Blue Hill as her birthplace and calls her widowed."
+    },
+    {
+      "id": "doc-hour7-s61",
+      "title": "Arthur L. Philbrook / Bernice E. Morey marriage, Boston 1913",
+      "kind": "document",
+      "personIds": [
+        "I66",
+        "I67"
+      ],
+      "src": "assets/h7-m-arthur-bernice-marriage1913-detail.png",
+      "fullSrc": "assets/h7-m-arthur-bernice-marriage1913-detail.png",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2511/images/41262_b132090-00088?usePUB=true&usePUBJs=true&pId=9155250",
+      "caption": "Entry 2013, bottom row — Arthur and Bernice’s marriage: enlarged entry",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "maternal",
+      "sourceId": "S61",
+      "description": "Arthur L. Philbrook and Bernice E. Morey married in Boston on 23 April 1913. He was a hospital nurse, aged 24; she was a saleswoman, aged 17."
+    },
+    {
+      "id": "doc-hour7-s63",
+      "title": "Gladys M. Philbrook birth return, 1916",
+      "kind": "document",
+      "personIds": [
+        "I59",
+        "I66",
+        "I67"
+      ],
+      "src": "assets/h7-m-gladys-birth1916.jpg",
+      "fullSrc": "assets/h7-m-gladys-birth1916.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204129-05954?usePUB=true&usePUBJs=true&pId=195481",
+      "caption": "Complete birth card, Maine roll 44 — Gladys Philbrook’s original birth return",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "maternal",
+      "sourceId": "S63",
+      "description": "Gladys M. Philbrook was born on 24 September 1916 in Union, Maine. Her father Arthur was described as a farmer residing in Appleton; her mother was Bernice E. Morey."
+    },
+    {
+      "id": "doc-hour7-dm2-s-morey-1910",
+      "title": "Henry and Lula Morey, Warren household 1910",
+      "kind": "document",
+      "personIds": [
+        "I81",
+        "I82",
+        "I67"
+      ],
+      "src": "assets/h7-m-morey-census1910.jpg",
+      "fullSrc": "assets/h7-m-morey-census1910.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/7884/records/10038766",
+      "caption": "Sheet 23A, rows 3–6; enumerated 11 May 1910 — The Morey household in the original 1910 census",
+      "credit": "Faithful historical record image; source details in the record reader",
+      "branch": "maternal",
+      "sourceId": "DM2-S-MOREY-1910",
+      "description": "The original records Henry Morey, 40, his wife Louella M., 36, daughter Bernice E., 14, and a second daughter, 11, at Warren. The index gives the wife as Lula and the second daughter as Goldenere."
+    },
+    {
+      "id": "doc-hour8-h8-b-s-bernice1896",
+      "title": "Eliza B. Morey: Bernice’s original birth return, 1896",
+      "kind": "document",
+      "personIds": [
+        "M-GOLDIE-B-MOREY",
+        "I67",
+        "I81",
+        "I82"
+      ],
+      "src": "assets/h8-b-bernice-morey-birth1896.jpg",
+      "fullSrc": "assets/h8-b-bernice-morey-birth1896.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204298-09042?pid=1242932",
+      "caption": "Knox, 1896, M; image 31515_204298-09042 — Complete original birth card naming Eliza B. Morey",
+      "credit": "Faithful historical record image; source grade and locator in the reader",
+      "branch": "maternal",
+      "sourceId": "H8-B-S-BERNICE1896",
+      "description": "The card names Eliza B. Morey, born 27 February 1896 at Warren to Henry E. Morey and Lula M. Cummings. The exact birthday and family controls identify her with the later Bernice E. Morey Philbrook."
+    },
+    {
+      "id": "doc-hour8-h8-b-s-goldie1899",
+      "title": "Goldie B. Morey: original birth return, 1899",
+      "kind": "document",
+      "personIds": [
+        "M-GOLDIE-B-MOREY",
+        "I81",
+        "I82"
+      ],
+      "src": "assets/h8-b-goldie-morey-birth1899.jpg",
+      "fullSrc": "assets/h8-b-goldie-morey-birth1899.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204298-09102?pid=1242966",
+      "caption": "Knox, 1899, M; image 31515_204298-09102 — Complete original birth card for Goldie B. Morey",
+      "credit": "Faithful historical record image; source grade and locator in the reader",
+      "branch": "maternal",
+      "sourceId": "H8-B-S-GOLDIE1899",
+      "description": "Goldie B. Morey was born 28 January 1899 at Rockland. Her card calls her the second child of Edson Morey and Lulu Cummings."
+    },
+    {
+      "id": "doc-hour8-h8-b-s-arthur1917",
+      "title": "Arthur Lyman Philbrook: signed draft registration, 1917",
+      "kind": "document",
+      "personIds": [
+        "I66"
+      ],
+      "src": "assets/h8-b-arthur-philbrook-draft1917.jpg",
+      "fullSrc": "assets/h8-b-arthur-philbrook-draft1917.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/6482/images/005207058_00805?pid=26582730",
+      "caption": "Form 1, card 27; registered 5 June 1917 — Arthur’s complete signed card and registrar’s report",
+      "credit": "Faithful historical record image; source grade and locator in the reader",
+      "branch": "maternal",
+      "sourceId": "H8-B-S-ARTHUR1917",
+      "description": "Arthur Lyman Philbrook signed a card reporting birth on 29 July 1888 at Appleton, where he farmed for himself and supported a wife and two children under 12."
+    },
+    {
+      "id": "doc-hour8-h8-b-s-morey1900",
+      "title": "Henry and Lula Morey with both daughters, 1900",
+      "kind": "document",
+      "personIds": [
+        "M-GOLDIE-B-MOREY",
+        "I67",
+        "I81",
+        "I82"
+      ],
+      "src": "assets/h8-b-morey-census1900.jpg",
+      "fullSrc": "assets/h8-b-morey-census1900.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7602/images/4119826_00204?pid=22222149",
+      "caption": "ED 146, sheet 2B, lines 71–74; 33 Cedar Street — Complete 1900 Rockland census page with the Morey family",
+      "credit": "Faithful historical record image; source grade and locator in the reader",
+      "branch": "maternal",
+      "sourceId": "H8-B-S-MOREY1900",
+      "description": "At 33 Cedar Street, Henry E. and Lula M. Morey lived with daughters Bernice E., four, and Goldie M., one. The daughters’ reported birth months match the two new original birth returns."
+    },
+    {
+      "id": "doc-hour8-h8-p-s-samuel-masonic",
+      "title": "Samuel B. Johnson's Maine Masonic membership card",
+      "kind": "document",
+      "personIds": [
+        "P-SAMUEL-BLODGETT-JOHNSON"
+      ],
+      "src": "assets/h8-p-samuel-johnson-masonic.jpg",
+      "fullSrc": "assets/h8-p-samuel-johnson-masonic.jpg",
+      "sourceUrl": "https://www.mainemason.org/uploads/Johnson-Justin-to-Johnson-Thomas.pdf#page=200",
+      "caption": "PDF page 200 of 250; unnumbered card — Samuel B. Johnson’s complete membership card",
+      "credit": "Grand Lodge of Maine; complete institutional record",
+      "branch": "paternal",
+      "sourceId": "H8-P-S-SAMUEL-MASONIC",
+      "description": "The membership card for Samuel B. Johnson, shipmaster, gives Blue Hill birth on 30 October 1812 and death on 26 October 1885. The matching name, exact birthday, locality and occupation identify Lucy Blodgett's son cumulatively."
+    },
+    {
+      "id": "doc-hour8-h8-t-s-eugene1926-town",
+      "title": "Eugene S. Tash: Warren’s published 1926 death return",
+      "kind": "document",
+      "personIds": [
+        "I90"
+      ],
+      "src": "assets/h8-t-eugene-tash-deaths1926.jpg",
+      "fullSrc": "assets/h8-t-eugene-tash-deaths1926.jpg",
+      "sourceUrl": "https://archive.org/details/annualwarrenme1927",
+      "caption": "Printed page 71; bound PDF page 77 — Eugene S. Tash’s death entry and the in-town total",
+      "credit": "Town of Warren; official published return",
+      "branch": "maternal",
+      "sourceId": "H8-T-S-EUGENE1926-TOWN",
+      "description": "The official town table records Eugene S. Tash on 27 May 1926, aged 71 years, 11 months and 7 days, among deaths in Warren. The middle initial is S.; the table does not expand it or give parents."
+    },
+    {
+      "id": "doc-hour8-dp-s-lime-22",
+      "title": "John and Lucy Perkins Blodgett’s family in the 1933 history, pages 22–23 and 30",
+      "kind": "document",
+      "personIds": [
+        "P-LUCY-PERKINS-JOHN1781",
+        "P-JOHN-JR1812",
+        "P-SIMEON-JOHN1781",
+        "P-JOHN1781"
+      ],
+      "src": "assets/dp-limeburner1933-p22.jpg",
+      "fullSrc": "assets/dp-limeburner1933-p22.jpg",
+      "sourceUrl": "https://archive.org/details/sethblodgettofbr00lime/page/23/mode/1up",
+      "caption": "Printed 22; retained PDF 30 — John and Lucy’s family and the 1831–1832 chronology",
+      "credit": "Faithful historical record image; source grade and locator in the reader",
+      "branch": "paternal",
+      "sourceId": "DP-S-LIME-22",
+      "description": "The history explicitly names Lucy Perkins as John Blodgett’s wife and John Jr. and Simeon as their sons. It separates Lucy’s April 1831 death, John Jr.’s May 1831 death and the father’s and Simeon’s September 1832 losses."
+    },
+    {
+      "id": "doc-hour8-h8-p-s-samuel-proceedings1886",
+      "title": "Samuel B. Johnson in the 1886 Maine Masonic death report",
+      "kind": "document",
+      "personIds": [
+        "P-SAMUEL-BLODGETT-JOHNSON"
+      ],
+      "src": "assets/h8-p-masonic1886-p629.jpg",
+      "fullSrc": "assets/h8-p-masonic1886-p629.jpg",
+      "sourceUrl": "https://pdfs.mainemason.org/proceedings/grand-lodge-of-maine-vol-12-1885-87rs.pdf#page=643",
+      "caption": "1886, printed 629; PDF 643, final entry — Samuel B. Johnson’s death under Ira Berry 187",
+      "credit": "Grand Lodge of Maine; contemporary published institutional report",
+      "branch": "paternal",
+      "sourceId": "H8-P-S-SAMUEL-PROCEEDINGS1886",
+      "description": "The 1886 proceedings list Samuel B. Johnson of Ira Berry 187 among deaths reported for 1 March 1885 through 1 March 1886, giving October 26. The reporting period fixes the October entry in 1885, agreeing with his membership card."
+    },
+    {
+      "id": "h9-document-s64",
+      "title": "Alonzo H. H. Dyer / Inez E. Gould marriage, 1910",
+      "kind": "document",
+      "personIds": [
+        "I58",
+        "I64",
+        "I65",
+        "I75",
+        "I76",
+        "I77",
+        "I78"
+      ],
+      "src": "assets/h9-r-dyer-gould-marriage1910.jpg",
+      "fullSrc": "assets/h9-r-dyer-gould-marriage1910.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1961/images/31515_204102-15574?usePUB=true&usePUBJs=true&pId=2710649",
+      "caption": "Alonzo H. H. Dyer and Inez E. Gould married at Unity on 23 July 1910. The reverse identifies both families.",
+      "credit": "Original civil or census record; via Ancestry",
+      "branch": "maternal",
+      "sourceId": "S64",
+      "description": "Alonzo H. H. Dyer and Inez E. Gould married at Unity on 23 July 1910. The reverse identifies both families."
+    },
+    {
+      "id": "h9-document-s65",
+      "title": "Alonzo Henry Hale Dyer Boston birth, 1875",
+      "kind": "document",
+      "personIds": [
+        "I64",
+        "I75",
+        "I76"
+      ],
+      "src": "assets/h9-r-dyer-birth1875.jpg",
+      "fullSrc": "assets/h9-r-dyer-birth1875.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2495/images/40400_274605-00606?usePUB=true&usePUBJs=true&pId=44220784",
+      "caption": "The original Boston register records Alonzo Henry Hale Dyer's birth on 23 September 1875, naming parents Alonzo D. and Annie.",
+      "credit": "Original civil or census record; via Ancestry",
+      "branch": "maternal",
+      "sourceId": "S65",
+      "description": "The original Boston register records Alonzo Henry Hale Dyer's birth on 23 September 1875, naming parents Alonzo D. and Annie."
+    },
+    {
+      "id": "h9-document-s66",
+      "title": "Alonzo D. Dyer Boston death, 1878",
+      "kind": "document",
+      "personIds": [
+        "I64",
+        "I75",
+        "I76",
+        "I85",
+        "I86"
+      ],
+      "src": "assets/h9-r-dyer-death1878.jpg",
+      "fullSrc": "assets/h9-r-dyer-death1878.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139265-00150?usePUB=true&usePUBJs=true&pId=274402",
+      "caption": "Alonzo D. Dyer died in Boston on 17 July 1878, aged 31 years 4 months 10 days. The register names parents Henry and Mary.",
+      "credit": "Original civil or census record; via Ancestry",
+      "branch": "maternal",
+      "sourceId": "S66",
+      "description": "Alonzo D. Dyer died in Boston on 17 July 1878, aged 31 years 4 months 10 days. The register names parents Henry and Mary."
+    },
+    {
+      "id": "h9-document-h9-b-s-williamson1920",
+      "title": "Lula and William Williamson in Warren, 1920",
+      "kind": "document",
+      "personIds": [
+        "I82",
+        "M-WILLIAM-L-WILLIAMSON"
+      ],
+      "src": "assets/h9-b-lula-williamson-census1920.jpg",
+      "fullSrc": "assets/h9-b-lula-williamson-census1920.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/6061/images/4300999_01117?pid=97299376",
+      "caption": "William L. Williamson and wife Lula are recorded in a separate Warren household in January 1920. His Scotland birthplace and stationary-engineer work, her Maine birthplace and compatible age, and the same distinctive couple identify the pair who married at Lynn in 1913.",
+      "credit": "Original civil or census record; via Ancestry",
+      "branch": "maternal",
+      "sourceId": "H9-B-S-WILLIAMSON1920",
+      "description": "William L. Williamson and wife Lula are recorded in a separate Warren household in January 1920. His Scotland birthplace and stationary-engineer work, her Maine birthplace and compatible age, and the same distinctive couple identify the pair who married at Lynn in 1913."
+    },
+    {
+      "id": "h9-document-h9-t-s-tash1850-candidate",
+      "title": "A possible earlier Tash household: Exeter, 1850",
+      "kind": "document",
+      "personIds": [
+        "I90"
+      ],
+      "src": "assets/h9-t-tash-exeter1850.jpg",
+      "fullSrc": "assets/h9-t-tash-exeter1850.jpg",
+      "sourceUrl": "https://archive.org/details/populationschedu0265unix/page/n445/mode/1up",
+      "caption": "James M. Tash appears with Ruth and Andrew in an actual 1850 Exeter household. The recorded names, approximate ages and birth states fit the proposed James/Ruth family, but this page does not name Josephine/Mary J., state parental relationships or identify Ruth’s maiden name.",
+      "credit": "National Archives M432 via Internet Archive",
+      "branch": "maternal",
+      "sourceId": "H9-T-S-TASH1850-CANDIDATE",
+      "description": "James M. Tash appears with Ruth and Andrew in an actual 1850 Exeter household. The recorded names, approximate ages and birth states fit the proposed James/Ruth family, but this page does not name Josephine/Mary J., state parental relationships or identify Ruth’s maiden name."
+    },
+    {
+      "id": "as-original-m-s-alonzo1922",
+      "title": "Alonzo D. Dyer birth, 1922",
+      "kind": "document",
+      "personIds": [
+        "M-ALONZO-D-DYER"
+      ],
+      "src": "assets/as-alonzo-dyer-birth1922.jpg",
+      "fullSrc": "assets/as-alonzo-dyer-birth1922.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204102-17268?usePUB=true&pId=677520",
+      "caption": "Alonzo D. Dyer was born 13 July 1922 at Thorndike to Alonzo Dyer and Inez E. Gould, the same documented parents as LeRoy.",
+      "description": "Alonzo D. Dyer was born 13 July 1922 at Thorndike to Alonzo Dyer and Inez E. Gould, the same documented parents as LeRoy.",
+      "credit": "Original record; National Archives or Maine State Archives, via Ancestry",
+      "branch": "maternal",
+      "sourceId": "M-S-ALONZO1922"
+    },
+    {
+      "id": "as-original-as-s-alonzo-interment1948",
+      "title": "Alonzo D. Dyer: original National Cemetery interment form",
+      "kind": "document",
+      "personIds": [
+        "M-ALONZO-D-DYER"
+      ],
+      "src": "assets/as-alonzo-dyer-interment1948.jpg",
+      "fullSrc": "assets/as-alonzo-dyer-interment1948.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2590/images/40479_2421402106_0461-01522?pid=2132649",
+      "caption": "The original form gives Alonzo D. Dyer's birth as 13 July 1922 and death as 8 September 1944, followed by interment at Long Island National Cemetery on 21 October 1948.",
+      "description": "The original form gives Alonzo D. Dyer's birth as 13 July 1922 and death as 8 September 1944, followed by interment at Long Island National Cemetery on 21 October 1948.",
+      "credit": "Original record; National Archives or Maine State Archives, via Ancestry",
+      "branch": "maternal",
+      "sourceId": "AS-S-ALONZO-INTERMENT1948"
+    },
+    {
+      "id": "h10-s28",
+      "title": "Margaret Fay’s original 1903 birth and family records",
+      "kind": "document",
+      "personIds": [
+        "I4",
+        "I35",
+        "I36",
+        "I37"
+      ],
+      "src": "assets/h10-p-margaret-fay-birth1903.jpg",
+      "fullSrc": "assets/h10-p-margaret-fay-birth1903.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62824/records/349910/",
+      "caption": "The retained original 1903 birth of Margaret, later Rita Fay, names John Fay age 39 and Johanna Costello age 25.",
+      "description": "The retained original 1903 birth of Margaret, later Rita Fay, names John Fay age 39 and Johanna Costello age 25.",
+      "credit": "Family research",
+      "branch": "paternal",
+      "sourceId": "S28"
+    },
+    {
+      "id": "h10-s31",
+      "title": "Matthew and Margaret: marriage and family records",
+      "kind": "document",
+      "personIds": [
+        "I42",
+        "I43",
+        "I44",
+        "I45"
+      ],
+      "src": "assets/h10-p-costello-mccann-marriage1870.jpg",
+      "fullSrc": "assets/h10-p-costello-mccann-marriage1870.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62800/records/31967/",
+      "caption": "The controlled 1870 wedding reports age 23 for both Matthew Costello and Margaret McCan. Their birth fields now carry qualified About 1847 marriage-age estimates while retaining the later age conflicts.",
+      "description": "The controlled 1870 wedding reports age 23 for both Matthew Costello and Margaret McCan. Their birth fields now carry qualified About 1847 marriage-age estimates while retaining the later age conflicts.",
+      "credit": "Marriage record",
+      "branch": "paternal",
+      "sourceId": "S31"
+    },
+    {
+      "id": "h10-s33",
+      "title": "John Foy: 1894 bank entry and family records",
+      "kind": "document",
+      "personIds": [
+        "I36",
+        "I38",
+        "I39"
+      ],
+      "src": "assets/h10-p-john-foy-bank1894.jpg",
+      "fullSrc": "assets/h10-p-john-foy-bank1894.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62959/records/208741",
+      "caption": "The controlled 1894 John Foy bank entry reports age 29 and County Monaghan. Its age and his 1903 father-age support an approximate 1864 estimate, with later birthdays explicitly conflicting.",
+      "description": "The controlled 1894 John Foy bank entry reports age 29 and County Monaghan. Its age and his 1903 father-age support an approximate 1864 estimate, with later birthdays explicitly conflicting.",
+      "credit": "Bank record",
+      "branch": "paternal",
+      "sourceId": "S33"
+    },
+    {
+      "id": "h10-s48",
+      "title": "Joseph Michael Ahearn and Edith May Swenson: original 25 October 1900 marriage",
+      "kind": "document",
+      "personIds": [
+        "I28",
+        "I51",
+        "I52",
+        "P-WALTER-AHEARN",
+        "P-VIRGINIA-AHEARN"
+      ],
+      "src": "assets/h10-p-edith-ahearn-marriage1900.jpg",
+      "fullSrc": "assets/h10-p-edith-ahearn-marriage1900.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62800/records/120792",
+      "caption": "Edith May Swenson’s original 1900 marriage gives age 19 and New York N.Y. birthplace, supporting About 1881 in New York City.",
+      "description": "Edith May Swenson’s original 1900 marriage gives age 19 and New York N.Y. birthplace, supporting About 1881 in New York City.",
+      "credit": "Marriage record",
+      "branch": "paternal",
+      "sourceId": "S48"
+    },
+    {
+      "id": "h10-s69",
+      "title": "Seward Poland Jr.’s 1864 Friendship death, official delayed copy",
+      "kind": "document",
+      "personIds": [
+        "I91",
+        "I93",
+        "I94"
+      ],
+      "src": "assets/h10-m-seward-poland-death1864.jpg",
+      "fullSrc": "assets/h10-m-seward-poland-death1864.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1962/images/31515_204232-01110?usePUB=true&usePUBJs=true&pId=1438492",
+      "caption": "Official clerk copy of older Friendship records, Seward Poland Jr., died 15 October 1864, age 49. It explicitly names father Seward Poland and mother Mary, and records Harbour Island birthplace. The copy is not the underlying manuscript town entry.",
+      "description": "Official clerk copy of older Friendship records, Seward Poland Jr., died 15 October 1864, age 49. It explicitly names father Seward Poland and mother Mary, and records Harbour Island birthplace. The copy is not the underlying manuscript town entry.",
+      "credit": "Death or burial record",
+      "branch": "maternal",
+      "sourceId": "S69"
+    },
+    {
+      "id": "h10-p-s-ahearn1910",
+      "title": "Joseph and Edith Ahearn household, Providence, 1910",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-AHEARN"
+      ],
+      "src": "assets/h10-a-ahearn1910-full.jpg",
+      "fullSrc": "assets/h10-a-ahearn1910-full.jpg",
+      "sourceUrl": "https://archive.org/details/13thcensus1910po1444unit/page/n214/mode/1up",
+      "caption": "The original 1910 household records Walter E. Ahearn, 6, as Joseph and Edith’s son.",
+      "description": "The original 1910 household records Walter E. Ahearn, 6, as Joseph and Edith’s son.",
+      "credit": "Census",
+      "branch": "paternal",
+      "sourceId": "P-S-AHEARN1910"
+    },
+    {
+      "id": "h10-p-s-ahearn1920",
+      "title": "Joseph and Edith Ahearn household, Providence, 1920",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-AHEARN",
+        "P-VIRGINIA-AHEARN"
+      ],
+      "src": "assets/h10-a-ahearn1920-full.jpg",
+      "fullSrc": "assets/h10-a-ahearn1920-full.jpg",
+      "sourceUrl": "https://archive.org/details/14thcensusofpopu1679unit/page/n1099/mode/1up",
+      "caption": "The 1920 original names Walter, 15, and Virginia, 7, as children in Joseph and Edith Ahearn’s household.",
+      "description": "The 1920 original names Walter, 15, and Virginia, 7, as children in Joseph and Edith Ahearn’s household.",
+      "credit": "Census",
+      "branch": "paternal",
+      "sourceId": "P-S-AHEARN1920"
+    },
+    {
+      "id": "h10-m-s-poland1950",
+      "title": "Poland household, 1950 U.S. census",
+      "kind": "document",
+      "personIds": [
+        "M-EDWARD-F-POLAND",
+        "M-RICHARD-H-POLAND",
+        "M-MARIE-A-POLAND",
+        "M-KATHLEEN-J-POLAND",
+        "M-JON-G-POLAND"
+      ],
+      "src": "assets/h10-a-poland1950-full.jpg",
+      "fullSrc": "assets/h10-a-poland1950-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62308/records/17419683",
+      "caption": "The 1950 original supports approximate birth years for Kathleen J. Poland (about 1943) and Jon G. Poland (about 1946).",
+      "description": "The 1950 original supports approximate birth years for Kathleen J. Poland (about 1943) and Jon G. Poland (about 1946).",
+      "credit": "Census",
+      "branch": "maternal",
+      "sourceId": "M-S-POLAND1950"
+    },
+    {
+      "id": "h10-m-s-chapman1886",
+      "title": "Chapman, Genealogy of the Philbrick and Philbrook Families, 1886",
+      "kind": "document",
+      "personIds": [
+        "I79",
+        "M-ELBRIDGE-PHILBROOK",
+        "M-ANGELIA-PHILBROOK",
+        "M-JOB-JR-PHILBROOK",
+        "M-SYLVINA-PENDLETON",
+        "M-JOB-SR-PHILBROOK",
+        "M-DOLLY-HINCKLEY",
+        "M-JONATHAN-PHILBROOK",
+        "M-ELIZABETH-PHILBROOK",
+        "M-WILLIAM-PHILBROOK",
+        "M-MARY-NEAL",
+        "M-GIDEON-PENDLETON",
+        "M-DAVID-PHILBROOK"
+      ],
+      "src": "assets/h10-m-chapman1886-p30.png",
+      "fullSrc": "assets/h10-m-chapman1886-p30.png",
+      "sourceUrl": "https://archive.org/details/genealogyofphilb00chap",
+      "caption": "Retained published genealogy pages identifying the Philbrook generations.",
+      "description": "Retained published genealogy pages identifying the Philbrook generations.",
+      "credit": "Family or local history",
+      "branch": "maternal",
+      "sourceId": "M-S-CHAPMAN1886"
+    },
+    {
+      "id": "h10-dp-s-lime-9",
+      "title": "Grace Grindle Limeburner, Seth Blodgett of Brooksville, Maine (1933), page 9",
+      "kind": "document",
+      "personIds": [
+        "I11",
+        "I12",
+        "P-EXINA-WILLIAM",
+        "P-WILLIAM-JR1814",
+        "P-POLLY-WILLIAM",
+        "P-ROBERT-JOHNSON",
+        "P-DOROTHY-WILLIAM",
+        "P-CAROLINE-WILLIAM",
+        "P-SABRA-WILLIAM"
+      ],
+      "src": "assets/dp-limeburner1933-p9.jpg",
+      "fullSrc": "assets/dp-limeburner1933-p9.jpg",
+      "sourceUrl": "https://archive.org/details/sethblodgettofbr00lime/page/9/mode/1up",
+      "caption": "The William Blodgett and Dorothy Roberts household appears with children and death dates.",
+      "description": "The William Blodgett and Dorothy Roberts household appears with children and death dates.",
+      "credit": "Published family history",
+      "branch": "paternal",
+      "sourceId": "DP-S-LIME-9"
+    },
+    {
+      "id": "h10-dp-s-lime-12",
+      "title": "Grace Grindle Limeburner, Seth Blodgett of Brooksville, Maine (1933), page 12",
+      "kind": "document",
+      "personIds": [
+        "P-EXINA-WILLIAM"
+      ],
+      "src": "assets/dp-limeburner1933-p12.jpg",
+      "fullSrc": "assets/dp-limeburner1933-p12.jpg",
+      "sourceUrl": "https://archive.org/details/sethblodgettofbr00lime/page/12/mode/1up",
+      "caption": "Exina Blodgett married James Douglass. The author expressly says her death date was unknown, but records her burial beside her husband at Blue Hill.",
+      "description": "Exina Blodgett married James Douglass. The author expressly says her death date was unknown, but records her burial beside her husband at Blue Hill.",
+      "credit": "Published family history",
+      "branch": "paternal",
+      "sourceId": "DP-S-LIME-12"
+    },
+    {
+      "id": "h10-dp-s-lime-14",
+      "title": "Grace Grindle Limeburner, Seth Blodgett of Brooksville, Maine (1933), page 14",
+      "kind": "document",
+      "personIds": [
+        "P-WILLIAM-JR1814"
+      ],
+      "src": "assets/dp-limeburner1933-p14.jpg",
+      "fullSrc": "assets/dp-limeburner1933-p14.jpg",
+      "sourceUrl": "https://archive.org/details/sethblodgettofbr00lime/page/14/mode/1up",
+      "caption": "William Blodgett Jr., child of William and Dorothy, is reported to have died 24 October 1894.",
+      "description": "William Blodgett Jr., child of William and Dorothy, is reported to have died 24 October 1894.",
+      "credit": "Published family history",
+      "branch": "paternal",
+      "sourceId": "DP-S-LIME-14"
+    },
+    {
+      "id": "h10-dp-s-john-fay1950",
+      "title": "John Fay: Rhode Island death certificate, 19 February 1950",
+      "kind": "document",
+      "personIds": [
+        "I36"
+      ],
+      "src": "assets/dp-john-fay-1950.png",
+      "fullSrc": "assets/dp-john-fay-1950.png",
+      "sourceUrl": "https://sosri.access.preservica.com/uncategorized/IO_3cd10a63-1ecc-42f6-b36c-cd63c4714c97/",
+      "caption": "John Fay died 19 February 1950 in Providence. The certificate names wife Johanna Augustina Costello and parents John Fay and Ann Deighan.",
+      "description": "John Fay died 19 February 1950 in Providence. The certificate names wife Johanna Augustina Costello and parents John Fay and Ann Deighan.",
+      "credit": "Original death certificate",
+      "branch": "paternal",
+      "sourceId": "DP-S-JOHN-FAY1950"
+    },
+    {
+      "id": "h10-dm-s-perry-deaths",
+      "title": "Sinnett 1911, John Perry and Lucy Wooster death accounts",
+      "kind": "document",
+      "personIds": [
+        "M-JOHN-PERRY",
+        "M-LUCY-WOOSTER"
+      ],
+      "src": "assets/dm-perry1911-p8.jpg",
+      "fullSrc": "assets/dm-perry1911-p8.jpg",
+      "sourceUrl": "https://archive.org/details/ourperryfamilyin00sinn",
+      "caption": "Read facsimiles, printedp 8 andp 12: Captain John Perry died 14 January 1833 North Haven; Lucy Wooster diedDecember 1832. These are published family-history dates, not newly inspected certificates. Their daughter Margaret is identified onp 92.",
+      "description": "Read facsimiles, printedp 8 andp 12: Captain John Perry died 14 January 1833 North Haven; Lucy Wooster diedDecember 1832. These are published family-history dates, not newly inspected certificates. Their daughter Margaret is identified onp 92.",
+      "credit": "Family or local history",
+      "branch": "maternal",
+      "sourceId": "DM-S-PERRY-DEATHS"
+    },
+    {
+      "id": "h10-dm-s-perry-date-pages",
+      "title": "Sinnett 1911, Philbrook death-date pages",
+      "kind": "document",
+      "personIds": [
+        "M-ELBRIDGE-PHILBROOK",
+        "M-ANGELIA-PHILBROOK",
+        "M-DAVID-PHILBROOK",
+        "M-MARGARET-PERRY",
+        "M-CAPTAIN-JUDSON-PHILBROOK",
+        "M-JANE-PENDLETON"
+      ],
+      "src": "assets/dm-perry1911-p92.jpg",
+      "fullSrc": "assets/dm-perry1911-p92.jpg",
+      "sourceUrl": "https://archive.org/details/ourperryfamilyin00sinn",
+      "caption": "Read the actual published pages behind the older Philbrook death dates.",
+      "description": "Read the actual published pages behind the older Philbrook death dates.",
+      "credit": "Family or local history",
+      "branch": "maternal",
+      "sourceId": "DM-S-PERRY-DATE-PAGES"
+    },
+    {
+      "id": "h10-di-s-johanna1952",
+      "title": "Johanna Costello Fay: original Rhode Island death certificate, 1952",
+      "kind": "document",
+      "personIds": [
+        "I37"
+      ],
+      "src": "assets/di-johanna-fay-death-1952.png",
+      "fullSrc": "assets/di-johanna-fay-death-1952.png",
+      "sourceUrl": "https://sosri.access.preservica.com/uncategorized/IO_ed7866db-e21c-413d-b9d1-abadee2d633a/",
+      "caption": "Johanna died in Providence on 24 December 1952. The certificate identifies her as John Fay’s widow and names daughter Mrs. John Nilon as informant.",
+      "description": "Johanna died in Providence on 24 December 1952. The certificate identifies her as John Fay’s widow and names daughter Mrs. John Nilon as informant.",
+      "credit": "Original death certificate",
+      "branch": "paternal",
+      "sourceId": "DI-S-JOHANNA1952"
+    },
+    {
+      "id": "h10-di-s-ann1896",
+      "title": "Ann Deighan Fay: original Providence death register, 1896",
+      "kind": "document",
+      "personIds": [
+        "I38",
+        "I39"
+      ],
+      "src": "assets/di-ann-fay-death-1896.jpg",
+      "fullSrc": "assets/di-ann-fay-death-1896.jpg",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89GF-YJ4F",
+      "caption": "Ann Fay died in Providence on 26 August 1896, aged 74. The row calls her the widow of John and names Patrick and Susan Deighan as parents.",
+      "description": "Ann Fay died in Providence on 26 August 1896, aged 74. The row calls her the widow of John and names Patrick and Susan Deighan as parents.",
+      "credit": "Original death register",
+      "branch": "paternal",
+      "sourceId": "DI-S-ANN1896"
+    },
+    {
+      "id": "h10-h10-p-s-johanna1872",
+      "title": "Johanna Costello: retained original Woonsocket birth register, 1872",
+      "kind": "document",
+      "personIds": [
+        "I37"
+      ],
+      "src": "assets/h10-p-johanna-costello-birth1872.jpg",
+      "fullSrc": "assets/h10-p-johanna-costello-birth1872.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62824/records/84230/",
+      "caption": "Johanna Costello is registered born 31 December 1872 in Woonsocket, second child of Mathias and Margaret Costello, both Ireland-born. The selected date follows this contemporary birth return; later reported ages and birthdays disagree.",
+      "description": "Johanna Costello is registered born 31 December 1872 in Woonsocket, second child of Mathias and Margaret Costello, both Ireland-born. The selected date follows this contemporary birth return; later reported ages and birthdays disagree.",
+      "credit": "Original civil birth register",
+      "branch": "paternal",
+      "sourceId": "H10-P-S-JOHANNA1872"
+    },
+    {
+      "id": "h10-h10-p-s-costello-households",
+      "title": "The Costello daughter group in the retained 1875 and 1880 censuses",
+      "kind": "document",
+      "personIds": [
+        "I37"
+      ],
+      "src": "assets/h10-p-costello-household1875.jpg",
+      "fullSrc": "assets/h10-p-costello-household1875.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/6742/records/22306798/",
+      "caption": "The repeated Matthew/Margaret couple and ordered children Mary and Johanna connect the Woonsocket child to the later family. Age conflicts remain literal.",
+      "description": "The repeated Matthew/Margaret couple and ordered children Mary and Johanna connect the Woonsocket child to the later family. Age conflicts remain literal.",
+      "credit": "Original state and federal census pages",
+      "branch": "paternal",
+      "sourceId": "H10-P-S-COSTELLO-HOUSEHOLDS"
+    },
+    {
+      "id": "h11-s72",
+      "title": "Margaret Poland: original Friendship death return, 14 November 1893",
+      "kind": "document",
+      "personIds": [
+        "I92",
+        "I95",
+        "I96"
+      ],
+      "src": "assets/h11-m-margaret-poland-death1893.jpg",
+      "fullSrc": "assets/h11-m-margaret-poland-death1893.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1962/images/31515_204303-16293?usePUB=true&pId=225900",
+      "caption": "The original return identifies Margaret’s parents as Nathan Wotton and Mary Winchenbach.",
+      "description": "The original return identifies Margaret’s parents as Nathan Wotton and Mary Winchenbach.",
+      "credit": "Death or burial record",
+      "branch": "maternal",
+      "sourceId": "S72"
+    },
+    {
+      "id": "h11-m-s-alice1920",
+      "title": "Alice Gertrude Philbrook birth, 1920",
+      "kind": "document",
+      "personIds": [
+        "M-ALICE-PHILBROOK"
+      ],
+      "src": "assets/h11-a-alice1920.jpg",
+      "fullSrc": "assets/h11-a-alice1920.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204129-06078?usePUB=true&pId=214950",
+      "caption": "Alice Gertrude Philbrook was born 14 September 1920 at Appleton to Arthur L. Philbrook and Bernice E. Morey.",
+      "description": "Alice Gertrude Philbrook was born 14 September 1920 at Appleton to Arthur L. Philbrook and Bernice E. Morey.",
+      "credit": "Birth record",
+      "branch": "maternal",
+      "sourceId": "M-S-ALICE1920"
+    },
+    {
+      "id": "h11-h11-m-s-long1926",
+      "title": "Long, Matinicus Isle (1926): William Philbrick and Mary Neal",
+      "kind": "document",
+      "personIds": [
+        "M-WILLIAM-PHILBROOK",
+        "M-JOSEPH-PHILBROOK"
+      ],
+      "src": "assets/h11-m-long1926-p191.jpg",
+      "fullSrc": "assets/h11-m-long1926-p191.jpg",
+      "sourceUrl": "https://archive.org/details/matinicusisleits00long/page/191/mode/1up",
+      "caption": "The printed page gives William’s birthday in words as 27 June 1670.",
+      "description": "The printed page gives William’s birthday in words as 27 June 1670.",
+      "credit": "Published local history and genealogy",
+      "branch": "maternal",
+      "sourceId": "H11-M-S-LONG1926"
+    },
+    {
+      "id": "h11-h11-m-s-farrow1893",
+      "title": "Farrow, History of Islesborough (1893): Philbrook families",
+      "kind": "document",
+      "personIds": [
+        "M-SYLVINA-PENDLETON",
+        "M-DOLLY-HINCKLEY",
+        "M-JOSEPH-PHILBROOK"
+      ],
+      "src": "assets/h11-m-farrow1893-p265.jpg",
+      "fullSrc": "assets/h11-m-farrow1893-p265.jpg",
+      "sourceUrl": "https://archive.org/details/historyofislesbo00farr_0/page/265/mode/1up",
+      "caption": "Read the printed families behind the Dolly, Sylvina and Joseph research limits.",
+      "description": "Read the printed families behind the Dolly, Sylvina and Joseph research limits.",
+      "credit": "Published local history and genealogy",
+      "branch": "maternal",
+      "sourceId": "H11-M-S-FARROW1893"
+    },
+    {
+      "id": "h11-h11-p-s-perkins-town1940",
+      "title": "Lucy Perkins: Penobscot family table and explicit spouse note, 1940",
+      "kind": "document",
+      "personIds": [
+        "P-JOHN1781",
+        "P-LUCY-PERKINS-JOHN1781"
+      ],
+      "src": "assets/h11-p-penobscot-notes-heading.jpg",
+      "fullSrc": "assets/h11-p-penobscot-notes-heading.jpg",
+      "sourceUrl": "https://usgenealogyresearch.atwebpages.com/Maine/Penobscot/marriages_penobscot_marriages_1787-1875.pdf",
+      "caption": "The Notes section explicitly identifies Isaac and Olive Webber’s daughter Lucy as John Blodgett’s wife, deceased April 1831. The same volume’s Isaac/Olive family table reports Lucy born 1 May 1783. A separate family table contains another Lucy born 22 March 1788.",
+      "description": "The Notes section explicitly identifies Isaac and Olive Webber’s daughter Lucy as John Blodgett’s wife, deceased April 1831. The same volume’s Isaac/Olive family table reports Lucy born 1 May 1783. A separate family table contains another Lucy born 22 March 1788.",
+      "credit": "Historical-society town transcription and compiled family notes",
+      "branch": "paternal",
+      "sourceId": "H11-P-S-PERKINS-TOWN1940"
+    },
+    {
+      "id": "h11-h11-p-s-perkins-chart2006",
+      "title": "Lucy Perkins: conflicting 1788 birthday in a modern Roper family chart",
+      "kind": "document",
+      "personIds": [
+        "P-JOHN1781",
+        "P-LUCY-PERKINS-JOHN1781"
+      ],
+      "src": "assets/h11-p-roper-chart-parents.jpg",
+      "fullSrc": "assets/h11-p-roper-chart-parents.jpg",
+      "sourceUrl": "https://roperld.com/RoperHoxne.pdf",
+      "caption": "The chart reports Lucy born 22 March 1788, died 18 April 1831, wife of John Blodgett born 14 June 1781 and died 21 September 1832. It places her in Daniel and Abigail’s family.",
+      "description": "The chart reports Lucy born 22 March 1788, died 18 April 1831, wife of John Blodgett born 14 June 1781 and died 21 September 1832. It places her in Daniel and Abigail’s family.",
+      "credit": "Modern compiled public genealogy; individual sources not supplied",
+      "branch": "paternal",
+      "sourceId": "H11-P-S-PERKINS-CHART2006"
+    },
+    {
+      "id": "h11-h11-a-s-irving1948",
+      "title": "Irving A. Philbrook — original Long Island Cemetery interment card",
+      "kind": "document",
+      "personIds": [
+        "M-IRVING-A-PHILBROOK"
+      ],
+      "src": "assets/h11-a-irving1948.jpg",
+      "fullSrc": "assets/h11-a-irving1948.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2590/images/40479_2421402106_0479-01522?pId=1430151",
+      "caption": "Pfc. Irving A. Philbrook: born 28 January 1926, died 27 February 1945; interred 27 August 1948 at Long Island Cemetery, grave H 9690.",
+      "description": "Pfc. Irving A. Philbrook: born 28 January 1926, died 27 February 1945; interred 27 August 1948 at Long Island Cemetery, grave H 9690.",
+      "credit": "Original military cemetery interment record",
+      "branch": "maternal",
+      "sourceId": "H11-A-S-IRVING1948"
+    },
+    {
+      "id": "h11-h11-a-s-philbrook1940",
+      "title": "Arthur and Bernice Philbrook household, 1940 — original census",
+      "kind": "document",
+      "personIds": [
+        "M-IRVING-A-PHILBROOK"
+      ],
+      "src": "assets/h11-a-philbrook1940.jpg",
+      "fullSrc": "assets/h11-a-philbrook1940.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2442/images/m-t0627-01482-00016?pId=1610303",
+      "caption": "Arthur and Bernice’s household includes Irvin, age 14, explicitly recorded as son, with his named siblings.",
+      "description": "Arthur and Bernice’s household includes Irvin, age 14, explicitly recorded as son, with his named siblings.",
+      "credit": "Original census population schedule",
+      "branch": "maternal",
+      "sourceId": "H11-A-S-PHILBROOK1940"
+    },
+    {
+      "id": "h11-h11-a-s-morey1880-candidate",
+      "title": "Levi B. Morey’s 1880 household — unresolved Henry Edson candidate",
+      "kind": "document",
+      "personIds": [
+        "I81"
+      ],
+      "src": "assets/h11-a-morey1880.jpg",
+      "fullSrc": "assets/h11-a-morey1880.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/6742/images/4241565-00486?pId=44244973",
+      "caption": "Levi B. Morey, 67, and Mary Ann, 62, appear with William, Izora L. and grandson Henry Edson, 10. This has not been joined to Henry E. Morey’s documented parents Levi and Eliza.",
+      "description": "Levi B. Morey, 67, and Mary Ann, 62, appear with William, Izora L. and grandson Henry Edson, 10. This has not been joined to Henry E. Morey’s documented parents Levi and Eliza.",
+      "credit": "Original census; unresolved identity candidate",
+      "branch": "maternal",
+      "sourceId": "H11-A-S-MOREY1880-CANDIDATE"
+    },
+    {
+      "id": "h11-h11-a-s-henry1912-candidate",
+      "title": "Henry E. Morey, 1912 Richmond death certificate — unresolved candidate",
+      "kind": "document",
+      "personIds": [
+        "I81"
+      ],
+      "src": "assets/h11-a-henry1912-1.jpg",
+      "fullSrc": "assets/h11-a-henry1912-1.jpg",
+      "sourceUrl": "https://a860-historicalvitalrecords.nyc.gov/view/4698516",
+      "caption": "The original records Henry E. Morey, born 18 February 1870 in Maine, died 23 August 1912 at Sailor’s Snug Harbor Hospital. Parents are Levi Morey and Mary Barber. The mother-name conflict with controlled Eliza remains unresolved.",
+      "description": "The original records Henry E. Morey, born 18 February 1870 in Maine, died 23 August 1912 at Sailor’s Snug Harbor Hospital. Parents are Levi Morey and Mary Barber. The mother-name conflict with controlled Eliza remains unresolved.",
+      "credit": "Original municipal death certificate; unresolved identity candidate",
+      "branch": "maternal",
+      "sourceId": "H11-A-S-HENRY1912-CANDIDATE"
+    },
+    {
+      "id": "photo-christine-robbins",
+      "title": "Christine Philbrook Robbins",
+      "kind": "photo",
+      "personIds": [
+        "M-CHRISTINE-PHILBROOK"
+      ],
+      "src": "assets/h12-r-christine-robbins.jpg",
+      "fullSrc": "assets/h12-r-christine-robbins.jpg",
+      "sourceUrl": "https://www.penbaypilot.com/node/145536",
+      "caption": "Christine’s portrait, published with her obituary on 9 April 2021. The photograph’s original date is unknown.",
+      "description": "The obituary identifies her as Arthur Philbrook and Bernice Morey’s daughter.",
+      "credit": "Photograph published by PenBay Pilot, 9 April 2021; original camera date unknown.",
+      "dateLabel": "Published 2021",
+      "year": 2021,
+      "branch": "maternal",
+      "sourceId": "H12-R-S-CHRISTINE2021",
+      "width": 537,
+      "height": 800
+    },
+    {
+      "id": "h12-h12-a-s-irving-roster",
+      "title": "Irving A. Philbrook — original World War II dead roster page",
+      "kind": "document",
+      "personIds": [
+        "M-IRVING-A-PHILBROOK"
+      ],
+      "src": "assets/h12-a-irving-roster-full.jpg",
+      "fullSrc": "assets/h12-a-irving-roster-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1102/images/WW2_6362389__0187_C_09-0348?pId=250529",
+      "caption": "The roster image’s first named row is PHILBROOK IRVING A., PFC. Its faint service number is disclosed separately from the clear enlistment and interment records.",
+      "description": "The roster image’s first named row is PHILBROOK IRVING A., PFC. Its faint service number is disclosed separately from the clear enlistment and interment records.",
+      "credit": "Government military roster image",
+      "branch": "maternal",
+      "sourceId": "H12-A-S-IRVING-ROSTER"
+    },
+    {
+      "id": "h12-h12-a-s-anna1908-candidate",
+      "title": "Annie M. (Wotton) Neale — 1908 Boston death return, unjoined family candidate",
+      "kind": "document",
+      "personIds": [
+        "I92",
+        "I95",
+        "I96"
+      ],
+      "src": "assets/h12-a-annie-neale1908.jpg",
+      "fullSrc": "assets/h12-a-annie-neale1908.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2101/images/41262_b140044-00703?pId=449591",
+      "caption": "Annie M. Neale, maiden name Wotton, widow of Elbridge G. Neale, died 7 May 1908 at Boston. Her reported parents are Nathan Wotton and Elizabeth Winschenpau, both Waldoboro born.",
+      "description": "Annie M. Neale, maiden name Wotton, widow of Elbridge G. Neale, died 7 May 1908 at Boston. Her reported parents are Nathan Wotton and Elizabeth Winschenpau, both Waldoboro born.",
+      "credit": "Original civil death return; unjoined family candidate",
+      "branch": "maternal",
+      "sourceId": "H12-A-S-ANNA1908-CANDIDATE"
+    },
+    {
+      "id": "h12-h12-a-s-jane1903-candidate",
+      "title": "Jane M. (Wotton) Heyer — 1903 Newton death return, unjoined family candidate",
+      "kind": "document",
+      "personIds": [
+        "I92",
+        "I95",
+        "I96"
+      ],
+      "src": "assets/h12-a-jane-heyer1903.jpg",
+      "fullSrc": "assets/h12-a-jane-heyer1903.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2101/images/41262_b139600-00437?pId=641675",
+      "caption": "Jane M. Heyer, maiden name Wotton, widow of Ellis J. Heyer, died 26 September 1903 at Newton. Her parents are reported as Nathan Wotton and Elizabeth Winchenbach, both Waldoboro born.",
+      "description": "Jane M. Heyer, maiden name Wotton, widow of Ellis J. Heyer, died 26 September 1903 at Newton. Her parents are reported as Nathan Wotton and Elizabeth Winchenbach, both Waldoboro born.",
+      "credit": "Original civil death return; unjoined family candidate",
+      "branch": "maternal",
+      "sourceId": "H12-A-S-JANE1903-CANDIDATE"
+    },
+    {
+      "id": "h12-h12-m-s-friendship-roster1892",
+      "title": "Margaret (Wotton) Poland in the May 1892 Friendship roster",
+      "kind": "document",
+      "personIds": [
+        "I92"
+      ],
+      "src": "assets/h12-m-chronicles1892-p64.jpg",
+      "fullSrc": "assets/h12-m-chronicles1892-p64.jpg",
+      "sourceUrl": "https://www.usgenwebsites.org/MEKnox/misc_chronicles_of_cushing_and_friendship_maine_pub_1892.pdf#page=65",
+      "caption": "Margaret is listed under her Poland married surname and Wotton maiden surname, aged 77 in a roster taken in May 1892.",
+      "description": "Margaret is listed under her Poland married surname and Wotton maiden surname, aged 77 in a roster taken in May 1892.",
+      "credit": "Contemporary published local population roster",
+      "branch": "maternal",
+      "sourceId": "H12-M-S-FRIENDSHIP-ROSTER1892"
+    },
+    {
+      "id": "h12-h12-r-s-warren2021",
+      "title": "Geneva Philbrook Kinney in Warren’s town-clerk death report",
+      "kind": "document",
+      "personIds": [
+        "M-GENEVA-PHILBROOK"
+      ],
+      "src": "assets/h12-r-warren-deaths2021-p29.jpg",
+      "fullSrc": "assets/h12-r-warren-deaths2021-p29.jpg",
+      "sourceUrl": "https://warrenmaine.org/vertical/sites/%7BD9FADE7C-8E80-4B50-BF17-C27AAF9FCBCB%7D/uploads/2021-2022_Warren_Town_Report.pdf",
+      "caption": "The clerk lists Geneva Philbrook Kinney, age 86, died 22 November 2021 in Damariscotta.",
+      "description": "The clerk lists Geneva Philbrook Kinney, age 86, died 22 November 2021 in Damariscotta.",
+      "credit": "Official published municipal death report",
+      "branch": "maternal",
+      "sourceId": "H12-R-S-WARREN2021"
+    },
+    {
+      "id": "pm1-s47",
+      "title": "Seth and Lucy Blodgett: family memorial",
+      "kind": "document",
+      "personIds": [
+        "I13",
+        "I14"
+      ],
+      "src": "assets/pm1-p-seth-blodgett-memorial.jpg",
+      "fullSrc": "assets/pm1-p-seth-blodgett-memorial.jpg",
+      "sourceUrl": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/115920848/person/340147978021/media/e36f8c0f-266b-444b-9cc0-7a4cb134378e",
+      "caption": "The photographed memorial gives Seth’s death as 2 February 1817, aged 81, and Lucy’s death as 9 July 1809, aged 52.",
+      "description": "The photographed memorial gives Seth’s death as 2 February 1817, aged 81, and Lucy’s death as 9 July 1809, aged 52.",
+      "credit": "Death or burial record",
+      "branch": "paternal",
+      "sourceId": "S47"
+    },
+    {
+      "id": "pm1-p-s-penobscot1800",
+      "title": "Captain Seth Blodget’s Penobscot household, 1800",
+      "kind": "document",
+      "personIds": [
+        "I13"
+      ],
+      "src": "assets/pm1-p-penobscot-census-1800.jpg",
+      "fullSrc": "assets/pm1-p-penobscot-census-1800.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/7590/images/4440902_00037?pId=72222",
+      "caption": "The 1800 Penobscot census lists Seth Blodget with Medford as the place from which he emigrated.",
+      "description": "The 1800 Penobscot census lists Seth Blodget with Medford as the place from which he emigrated.",
+      "credit": "Census",
+      "branch": "paternal",
+      "sourceId": "P-S-PENOBSCOT1800"
+    },
+    {
+      "id": "pm1-p-s-estate1785",
+      "title": "Medford Seth’s Penobscot property interest, 1785",
+      "kind": "document",
+      "personIds": [
+        "P-MEDFORD-SETH"
+      ],
+      "src": "assets/pm1-p-penobscot-petition-1785.jpg",
+      "fullSrc": "assets/pm1-p-penobscot-petition-1785.jpg",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR4-XQ12-W",
+      "caption": "Elizabeth Blodget’s 1785 petition puts a one-eighth interest in a mill stream at Penobscot in her late husband’s estate.",
+      "description": "Elizabeth Blodget’s 1785 petition puts a one-eighth interest in a mill stream at Penobscot in her late husband’s estate.",
+      "credit": "Probate record",
+      "branch": "paternal",
+      "sourceId": "P-S-ESTATE1785"
+    },
+    {
+      "id": "pm1-pm1-p-s-medford1771",
+      "title": "Captain Seth Blodgett in the 1771 Medford valuation",
+      "kind": "document",
+      "personIds": [
+        "P-MEDFORD-SETH"
+      ],
+      "src": "assets/pm1-p-medford-tax-1771.jpg",
+      "fullSrc": "assets/pm1-p-medford-tax-1771.jpg",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9Y5-3JGJ",
+      "caption": "The Medford valuation records Captain Seth Blodgett with one enslaved person aged 14–45 in 1771. The person is unnamed.",
+      "description": "The Medford valuation records Captain Seth Blodgett with one enslaved person aged 14–45 in 1771. The person is unnamed.",
+      "credit": "Original colonial tax return",
+      "branch": "paternal",
+      "sourceId": "PM1-P-S-MEDFORD1771"
+    },
+    {
+      "id": "pm1-pm1-p-s-medford-case1975",
+      "title": "Seth Blodgett of Medford, probate case 1975",
+      "kind": "document",
+      "personIds": [
+        "P-MEDFORD-SETH"
+      ],
+      "src": "assets/pm1-p-medford-estate-inventory.jpg",
+      "fullSrc": "assets/pm1-p-medford-estate-inventory.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/9069/records/2330397",
+      "caption": "The estate papers identify Elizabeth as the widow and administrator. They record land described as Eastward and an estate with unpaid debts.",
+      "description": "The estate papers identify Elizabeth as the widow and administrator. They record land described as Eastward and an estate with unpaid debts.",
+      "credit": "Original probate papers",
+      "branch": "paternal",
+      "sourceId": "PM1-P-S-MEDFORD-CASE1975"
+    },
+    {
+      "id": "pm1-p-s-medford1774",
+      "title": "Seth Blodget Jr. and Lucy Johnson marriage, 1774",
+      "kind": "document",
+      "personIds": [
+        "I13",
+        "I14"
+      ],
+      "src": "assets/pm1-p-medford-town-marriage-1774.jpg",
+      "fullSrc": "assets/pm1-p-medford-town-marriage-1774.jpg",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-897M-R93D-T",
+      "caption": "The Medford town manuscript names Seth Blodget Jr. and Lucy Johnson, both of Medford, married by the Reverend David Osgood on 11 October 1774.",
+      "description": "The Medford town manuscript names Seth Blodget Jr. and Lucy Johnson, both of Medford, married by the Reverend David Osgood on 11 October 1774.",
+      "credit": "Marriage record",
+      "branch": "paternal",
+      "sourceId": "P-S-MEDFORD1774"
+    },
+    {
+      "id": "pm1-pm1-p-s-church1774",
+      "title": "Seth Blodget Jr. and Lucy Johnson in the First Church marriage register",
+      "kind": "document",
+      "personIds": [
+        "I13",
+        "I14"
+      ],
+      "src": "assets/pm1-p-medford-church-marriage-1774.jpg",
+      "fullSrc": "assets/pm1-p-medford-church-marriage-1774.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2495/images/40369_268972__0159-00054",
+      "caption": "The church register records Seth Blodget Jr. and Lucy Johnson marrying on 11 October 1774.",
+      "description": "The church register records Seth Blodget Jr. and Lucy Johnson marrying on 11 October 1774.",
+      "credit": "Original church marriage register",
+      "branch": "paternal",
+      "sourceId": "PM1-P-S-CHURCH1774"
+    },
+    {
+      "id": "pm1-pm1-a-s-dyer1850",
+      "title": "Henry, Mary B. and Alonzo D. Dyer — original 1850 Montville census",
+      "kind": "document",
+      "personIds": [
+        "I75",
+        "I85",
+        "I86"
+      ],
+      "src": "assets/pm1-a-dyer1850-full.jpg",
+      "fullSrc": "assets/pm1-a-dyer1850-full.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/8054/images/4198861_00512?pId=9738326",
+      "caption": "Henry Dyer, 42, farmer, appears with Mary B., 37, and Alonzo D., 2, at Montville. The adults’ ages and the known child establish useful birth estimates and a living-year bound.",
+      "description": "Henry Dyer, 42, farmer, appears with Mary B., 37, and Alonzo D., 2, at Montville. The adults’ ages and the known child establish useful birth estimates and a living-year bound.",
+      "credit": "Original census population schedule",
+      "branch": "maternal",
+      "sourceId": "PM1-A-S-DYER1850"
+    },
+    {
+      "id": "pm1-pm1-a-s-dyer1833",
+      "title": "Henry Dyer and Mary French, 12 November 1833 — official copied marriage entry",
+      "kind": "document",
+      "personIds": [
+        "I85"
+      ],
+      "src": "assets/pm1-a-dyer1833-front.jpg",
+      "fullSrc": "assets/pm1-a-dyer1833-front.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1961/images/31515_204179-03867?pId=118545",
+      "caption": "The clerk copy records Henry Dyer and Mary French, 12 November 1833. Mary French’s residence is Montville. The record supplies no ages or parents.",
+      "description": "The clerk copy records Henry Dyer and Mary French, 12 November 1833. Mary French’s residence is Montville. The record supplies no ages or parents.",
+      "credit": "Official delayed clerk copy of an older marriage record",
+      "branch": "maternal",
+      "sourceId": "PM1-A-S-DYER1833"
+    },
+    {
+      "id": "pm1-pm1-m-s-william1670-card",
+      "title": "William Philbrick’s attached Hampton birth transcript",
+      "kind": "document",
+      "personIds": [
+        "M-WILLIAM-PHILBROOK",
+        "M-THOMAS-PHILBRICK-HAMPTON",
+        "M-HANNAH-FRENCH-WHITE"
+      ],
+      "src": "assets/pm1-m-william-philbrick-card.jpg",
+      "fullSrc": "assets/pm1-m-william-philbrick-card.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/4582/images/41267_308168-00384?pid=435819",
+      "caption": "The card gives William Philbrick, 27th day of the fourth month in 1670, father Thomas, mother Sarah. The Hampton town-record transcription gives Hannah.",
+      "description": "The card gives William Philbrick, 27th day of the fourth month in 1670, father Thomas, mother Sarah. The Hampton town-record transcription gives Hannah.",
+      "credit": "Later certified transcript of a town register",
+      "branch": "maternal",
+      "sourceId": "PM1-M-S-WILLIAM1670-CARD"
+    },
+    {
+      "id": "pm1-pm1-m-s-hampton1670",
+      "title": "William Philbrick, son of Thomas and Hannah, in the Hampton births",
+      "kind": "document",
+      "personIds": [
+        "M-WILLIAM-PHILBROOK",
+        "M-THOMAS-PHILBRICK-HAMPTON",
+        "M-HANNAH-FRENCH-WHITE"
+      ],
+      "src": "assets/pm1-m-hampton-town-births-p108.jpg",
+      "fullSrc": "assets/pm1-m-hampton-town-births-p108.jpg",
+      "sourceUrl": "https://occgs.com/projects/rescue/locations/new%20hampshire/VARIOUS%20Counties-MISC.pdf#page=43",
+      "caption": "The Hampton transcription identifies William as the son of Thomas Philbrick and his wife Hannah. It records his birth on day 27 of month four in 1670.",
+      "description": "The Hampton transcription identifies William as the son of Thomas Philbrick and his wife Hannah. It records his birth on day 27 of month four in 1670.",
+      "credit": "Published transcription of town records",
+      "branch": "maternal",
+      "sourceId": "PM1-M-S-HAMPTON1670"
+    },
+    {
+      "id": "pm1-pm1-m-s-dow1893",
+      "title": "Dow’s Hampton history identifies the family of Sergeant Thomas Philbrick",
+      "kind": "document",
+      "personIds": [
+        "M-WILLIAM-PHILBROOK",
+        "M-THOMAS-PHILBRICK-HAMPTON",
+        "M-HANNAH-FRENCH-WHITE"
+      ],
+      "src": "assets/pm1-m-dow-hampton-p918.jpg",
+      "fullSrc": "assets/pm1-m-dow-hampton-p918.jpg",
+      "sourceUrl": "https://archive.org/details/historytownhamp01dowgoog/page/n356/mode/1up",
+      "caption": "Dow identifies Thomas’s second wife as Hannah, widow of John White and daughter of Edward French. His account lists their son William’s 27 June 1670 birth and his marriage to Mary Neal.",
+      "description": "Dow identifies Thomas’s second wife as Hannah, widow of John White and daughter of Edward French. His account lists their son William’s 27 June 1670 birth and his marriage to Mary Neal.",
+      "credit": "Published town history",
+      "branch": "maternal",
+      "sourceId": "PM1-M-S-DOW1893"
+    },
+    {
+      "id": "pm2-pm2-m-s-hampton-philbrick",
+      "title": "Samuel and two Elizabeths in the Hampton birth records",
+      "kind": "document",
+      "personIds": [
+        "M-WILLIAM-PHILBROOK",
+        "M-THOMAS-PHILBRICK-HAMPTON",
+        "M-ANNE-KNAPP-PHILBRICK",
+        "M-SAMUEL-PHILBRICK-THOMAS1660",
+        "M-ELIZABETH-PHILBRICK-THOMAS1663",
+        "M-ELIZABETH-PHILBRICK-THOMAS1667"
+      ],
+      "src": "assets/pm2-root-hampton-births-p40.jpg",
+      "fullSrc": "assets/pm2-root-hampton-births-p40.jpg",
+      "sourceUrl": "https://occgs.com/projects/rescue/locations/new%20hampshire/VARIOUS%20Counties-MISC.pdf#page=40",
+      "caption": "The Hampton births name Thomas and Ann as parents of Samuel, born in 1660, and two separately recorded daughters named Elizabeth, born in 1663 and 1667.",
+      "description": "The Hampton births name Thomas and Ann as parents of Samuel, born in 1660, and two separately recorded daughters named Elizabeth, born in 1663 and 1667.",
+      "credit": "Published transcription of town records",
+      "branch": "maternal",
+      "sourceId": "PM2-M-S-HAMPTON-PHILBRICK"
+    },
+    {
+      "id": "pm2-pm2-p-s-blodgett1933-20-21",
+      "title": "Two Blodgett sibling generations in the 1933 family history",
+      "kind": "document",
+      "personIds": [
+        "I5",
+        "I7",
+        "I8",
+        "I9",
+        "I10",
+        "P-WILLIAM-TAPLEY-BLODGETT1896",
+        "P-LEWIS-WASSON-BLODGETT1898",
+        "P-DWIGHT-AUSTERLING-BLODGETT1900",
+        "P-LENA-PARKER-BLODGETT1910",
+        "P-LEWIS-BARKER-BLODGETT1858",
+        "P-HARRIET-WASSON-BLODGETT1860",
+        "P-GEORGE-WILL-BLODGETT1863"
+      ],
+      "src": "assets/pm2-p-blodgett1933-p20.jpg",
+      "fullSrc": "assets/pm2-p-blodgett1933-p20.jpg",
+      "sourceUrl": "https://archive.org/details/sethblodgettofbr00lime/page/n28/mode/1up",
+      "caption": "The published family account names three siblings of Alden Barker and four siblings of Seth born in 1894, under the same controlled parent couples.",
+      "description": "The published family account names three siblings of Alden Barker and four siblings of Seth born in 1894, under the same controlled parent couples.",
+      "credit": "Published family history, 1933",
+      "branch": "paternal",
+      "sourceId": "PM2-P-S-BLODGETT1933-20-21"
+    },
+    {
+      "id": "pm2-pm2-m-s-chapman-siblings",
+      "title": "Chapman’s complete Philbrook sibling lists, families 99 and 129",
+      "kind": "document",
+      "personIds": [
+        "M-ELBRIDGE-PHILBROOK",
+        "M-ANGELIA-PHILBROOK",
+        "M-JOB-JR-PHILBROOK",
+        "M-SYLVINA-PENDLETON",
+        "M-ELBRIDGE-MARION-PHILBROOK",
+        "M-FLORENCE-ANGELIA-PHILBROOK",
+        "M-HOLLIS-C-PHILBROOK",
+        "M-GEORGE-EVERETT-PHILBROOK",
+        "M-MELVIN-W-PHILBROOK",
+        "M-MARY-SEVERN-PHILBROOK",
+        "M-JOB-1803-PHILBROOK",
+        "M-HARRIET-PHILBROOK",
+        "M-MATILDA-PHILBROOK",
+        "M-DANIEL-PHILBROOK",
+        "M-ALMIRA-PHILBROOK",
+        "M-ISAAC-1821-PHILBROOK"
+      ],
+      "src": "assets/pm2-m-chapman-p112.png",
+      "fullSrc": "assets/pm2-m-chapman-p112.png",
+      "sourceUrl": "https://archive.org/details/genealogyofphilb00chap",
+      "caption": "Read the explicitly named parent couples and numbered child entries that establish these two sibling groups.",
+      "description": "Read the explicitly named parent couples and numbered child entries that establish these two sibling groups.",
+      "credit": "Published genealogy; retained work reread",
+      "branch": "maternal",
+      "sourceId": "PM2-M-S-CHAPMAN-SIBLINGS"
+    },
+    {
+      "id": "pm2-pm2-a-s-lawson1914",
+      "title": "Lawson Dyer — original Boston death return, 1914",
+      "kind": "document",
+      "personIds": [
+        "I64",
+        "I65",
+        "M-LAWSON-DYER"
+      ],
+      "src": "assets/pm2-a-lawson-death1914.jpg",
+      "fullSrc": "assets/pm2-a-lawson-death1914.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/2101/images/41262_b132293-00693?pId=8728249",
+      "caption": "Lawson Dyer died at Boston on 30 April 1914, aged 2 years 2 months 11 days. The return names Alonzo H. Dyer and Ines Gould as his parents.",
+      "description": "Lawson Dyer died at Boston on 30 April 1914, aged 2 years 2 months 11 days. The return names Alonzo H. Dyer and Ines Gould as his parents.",
+      "credit": "Original civil death return",
+      "branch": "maternal",
+      "sourceId": "PM2-A-S-LAWSON1914"
+    },
+    {
+      "id": "pm2-pm2-a-s-edwina1913",
+      "title": "Edwina Nina Dyer — original Maine birth return, 1913",
+      "kind": "document",
+      "personIds": [
+        "I64",
+        "I65",
+        "M-EDWINA-NINA-DYER"
+      ],
+      "src": "assets/pm2-a-edwina-birth1913.jpg",
+      "fullSrc": "assets/pm2-a-edwina-birth1913.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204102-15964?pId=454470",
+      "caption": "Edwina Nina Dyer’s birth card names Montville and parents Alonzo H. H. Dyer and Inez E. Gould. The owner tree reports Freedom instead.",
+      "description": "Edwina Nina Dyer’s birth card names Montville and parents Alonzo H. H. Dyer and Inez E. Gould. The owner tree reports Freedom instead.",
+      "credit": "Original civil birth return",
+      "branch": "maternal",
+      "sourceId": "PM2-A-S-EDWINA1913"
+    },
+    {
+      "id": "pm2-pm2-a-s-winona1920",
+      "title": "Winona Amy Dyer — original Maine birth return, 1920",
+      "kind": "document",
+      "personIds": [
+        "I64",
+        "I65",
+        "M-WINONA-AMY-DYER"
+      ],
+      "src": "assets/pm2-a-winona-birth1920.jpg",
+      "fullSrc": "assets/pm2-a-winona-birth1920.jpg",
+      "sourceUrl": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204102-16960?pId=626072",
+      "caption": "Winona Amy Dyer was born at Liberty on 6 July 1920. Her original card names parents Alonzo A. Dyer and Iniz E. Gould, with Boston and Troy birthplaces.",
+      "description": "Winona Amy Dyer was born at Liberty on 6 July 1920. Her original card names parents Alonzo A. Dyer and Iniz E. Gould, with Boston and Troy birthplaces.",
+      "credit": "Original civil birth return",
+      "branch": "maternal",
+      "sourceId": "PM2-A-S-WINONA1920"
+    },
+    {
+      "id": "pm2-pm2-p-s-town-charles1902",
+      "title": "Charles Joseph Ahearn: original Providence birth register, 1902",
+      "kind": "document",
+      "personIds": [
+        "I26"
+      ],
+      "src": "assets/pm2-p-town-charles-ahearn-birth1902.jpg",
+      "fullSrc": "assets/pm2-p-town-charles-ahearn-birth1902.jpg",
+      "sourceUrl": "https://www.ancestry.com/search/collections/62824/records/340468",
+      "caption": "Charles Joseph Ahearn was born 16 May 1902 at 109 Tobey, Providence, Rhode Island, to Joseph M. Ahearn and Edith M. Swenson.",
+      "description": "Charles Joseph Ahearn was born 16 May 1902 at 109 Tobey, Providence, Rhode Island, to Joseph M. Ahearn and Edith M. Swenson.",
+      "credit": "Original municipal birth register",
+      "branch": "paternal",
+      "sourceId": "PM2-P-S-TOWN-CHARLES1902"
+    },
+    {
+      "id": "photo-seth-blodgett-childhood",
+      "title": "Seth B. Blodgett as a child",
+      "kind": "photo",
+      "personIds": [
+        "I5"
+      ],
+      "src": "assets/seth-blodgett-childhood-family.jpg",
+      "fullSrc": "assets/seth-blodgett-childhood-family.jpg",
+      "dateLabel": "Childhood",
+      "caption": "Will identified the child in this family photograph as his great-grandfather, Seth B. Blodgett. The year and location are unknown.",
+      "description": "Will identified the child in this family photograph as his great-grandfather, Seth B. Blodgett. The year and location are unknown.",
+      "credit": "Family photograph shared and identified by Will Blodgett.",
+      "branch": "paternal",
+      "sourceId": "FB-S-SETH-CHILDHOOD",
+      "avatarFocusY": 21
+    },
+    {
+      "id": "pm2-pm2-s-gram-and-bampi",
+      "title": "Seth and Rosamond Blodgett, “Gram & Bampi”",
+      "kind": "photo",
+      "personIds": [
+        "I5",
+        "I6"
+      ],
+      "src": "assets/pm2-seth-rosamond-gram-bampi.jpg",
+      "fullSrc": "assets/pm2-seth-rosamond-gram-bampi.jpg",
+      "sourceUrl": "https://www.ancestry.com/mediaui-viewer/collection/1030/tree/115920848/person/340147973544/media/0df9d366-6804-4ecc-a7cd-1f40549ac332?galleryindex=1&sort=-created",
+      "caption": "The owner tree identifies the couple photo through its links to both Seth B. Blodgett and Rosamond Kathleen MacPherson. The family title is “Gram & Bampi.”",
+      "description": "The owner tree identifies the couple photo through its links to both Seth B. Blodgett and Rosamond Kathleen MacPherson. The family title is “Gram & Bampi.”",
+      "credit": "Family photograph originally shared by Kathleen Blodgett on Ancestry on 10 August 2018. The same image is attached to the owner-tree galleries of Seth B. Blodgett and Rosamond Kathleen MacPherson.",
+      "branch": "paternal",
+      "sourceId": "PM2-S-GRAM-AND-BAMPI"
+    },
+    {
+      "id": "ahearn-walter-portrait",
+      "title": "Walter Edwin Ahearn in uniform",
+      "kind": "photo",
+      "personIds": [
+        "P-WALTER-AHEARN"
+      ],
+      "src": "assets/ahearn-west-point-walter-portrait1976.png",
+      "fullSrc": "assets/ahearn-west-point-walter-portrait1976.png",
+      "sourceUrl": "https://usmalibrary.contentdm.oclc.org/digital/collection/assembly/id/17231/rec/45",
+      "dateLabel": "Published in 1976",
+      "caption": "West Point’s alumni magazine printed this portrait with Walter’s memorial. The photograph itself is undated.",
+      "description": "Faithful crop of the captioned photograph on printed page 123 of the December 1976 Assembly. The source note identifies the original memorial and summarizes what it reports.",
+      "credit": "Assembly, volume 35, number 3, December 1976, page 123. U.S. Military Academy Library digital collection.",
+      "branch": "paternal",
+      "sourceId": "AP-WP-MEMORIAL1976"
+    },
+    {
+      "id": "ahearn-record-ahearn-p-s-carroll1932",
+      "title": "Deputy Chief James Ahearn and family in Carroll’s 1932 Rhode Island biography",
+      "kind": "document",
+      "personIds": [
+        "I27",
+        "I29",
+        "I30",
+        "P-JAMES-AHEARN-POLICE",
+        "P-MARY-HANNAH-HINES",
+        "P-J-EDWARD-AHEARN",
+        "P-JOSEPH-LEO-AHEARN",
+        "P-WILLIAM-C-AHEARN"
+      ],
+      "src": "assets/ahearn-police-carroll1932-p232.jpg",
+      "fullSrc": "assets/ahearn-police-carroll1932-p232.jpg",
+      "sourceUrl": "https://archive.org/download/rhodeislandthree03carr/rhodeislandthree03carr.pdf",
+      "caption": "The 1932 biography identifies Deputy Chief James Ahearn’s parents, police career, wife and three sons. Its birth and birthplace reports differ from the original 1900 marriage register.",
+      "description": "The 1932 biography identifies Deputy Chief James Ahearn’s parents, police career, wife and three sons. Its birth and birthplace reports differ from the original 1900 marriage register.",
+      "credit": "Contemporary compiled biography",
+      "branch": "paternal",
+      "sourceId": "AHEARN-P-S-CARROLL1932"
+    },
+    {
+      "id": "ahearn-record-ahearn-p-s-police1889",
+      "title": "James Ahern Jr.: Providence force roster published in 1889",
+      "kind": "document",
+      "personIds": [
+        "P-JAMES-AHEARN-POLICE"
+      ],
+      "src": "assets/ahearn-police-1889-roster.jpg",
+      "fullSrc": "assets/ahearn-police-1889-roster.jpg",
+      "sourceUrl": "https://archive.org/download/ourpolicehistory00mannrich/ourpolicehistory00mannrich.pdf",
+      "caption": "The contemporary 1889 force roster lists James Ahern Jr., appointed 3 March 1887, at Station 3. It supports the later biography’s 1887 career start.",
+      "description": "The contemporary 1889 force roster lists James Ahern Jr., appointed 3 March 1887, at Station 3. It supports the later biography’s 1887 career start.",
+      "credit": "Contemporary printed police roster",
+      "branch": "paternal",
+      "sourceId": "AHEARN-P-S-POLICE1889"
+    },
+    {
+      "id": "ahearn-record-ap-wp-city-birth1904",
+      "title": "Walter E. Ahearn — Providence official printed birth index, 26 August 1904",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-AHEARN"
+      ],
+      "src": "assets/ahearn-west-point-birth-index1904.png",
+      "fullSrc": "assets/ahearn-west-point-birth-index1904.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Alphabetical_index_of_the_births%2C_marriages_and_deaths%2C_recorded_in_Providence_.._%28IA_alphabeticalinde18prov%29.pdf#page=16",
+      "caption": "Walter E. Ahearn was born 26 August 1904, with parents Joseph M. and Edith M., in the Providence city birth index.",
+      "description": "Walter E. Ahearn was born 26 August 1904, with parents Joseph M. and Edith M., in the Providence city birth index.",
+      "credit": "Official city birth index",
+      "branch": "paternal",
+      "sourceId": "AP-WP-CITY-BIRTH1904"
+    },
+    {
+      "id": "ahearn-record-ap-wp-usma1937",
+      "title": "Walter Edwin Ahearn/Ahern — official USMA historical cadet list, 1937",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-AHEARN"
+      ],
+      "src": "assets/ahearn-west-point-cadets1937.png",
+      "fullSrc": "assets/ahearn-west-point-cadets1937.png",
+      "sourceUrl": "https://usmalibrary.contentdm.oclc.org/digital/collection/p16919coll3/id/150/rec/3",
+      "caption": "The official historical cadet list names Walter Edwin under Ahearn and Ahern, both associated with Rhode Island.",
+      "description": "The official historical cadet list names Walter Edwin under Ahearn and Ahern, both associated with Rhode Island.",
+      "credit": "Official academy historical cadet register",
+      "branch": "paternal",
+      "sourceId": "AP-WP-USMA1937"
+    },
+    {
+      "id": "ahearn-record-ap-wp-congress-1930",
+      "title": "Cadet Walter Edwin Ahearn in the Congressional Record, 1930",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-AHEARN"
+      ],
+      "src": "assets/ahearn-congress-1930-p10118.jpg",
+      "fullSrc": "assets/ahearn-congress-1930-p10118.jpg",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1930-pt9-v72/pdf/GPO-CRECB-1930-pt9-v72-14.pdf#page=41",
+      "caption": "The printed list names Cadet Walter Edwin Ahearn at entry 233. The West Point alumni register records him in the Class of 1930.",
+      "description": "The printed list names Cadet Walter Edwin Ahearn at entry 233. The West Point alumni register records him in the Class of 1930.",
+      "credit": "Congressional Record",
+      "branch": "paternal",
+      "sourceId": "AP-WP-CONGRESS-1930"
+    },
+    {
+      "id": "ahearn-record-ap-wp-congress-1940",
+      "title": "Captain Walter Edwin Ahearn’s Army finance appointment, 1940",
+      "kind": "document",
+      "personIds": [
+        "P-WALTER-AHEARN"
+      ],
+      "src": "assets/ahearn-congress-1940-p12429.jpg",
+      "fullSrc": "assets/ahearn-congress-1940-p12429.jpg",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1940-pt11-v86/pdf/GPO-CRECB-1940-pt11-v86-12.pdf#page=1",
+      "caption": "The Senate record lists Captain Walter Edwin Ahearn of the Infantry for transfer to the Army Finance Department, with rank from 12 June 1940.",
+      "description": "The Senate record lists Captain Walter Edwin Ahearn of the Infantry for transfer to the Army Finance Department, with rank from 12 June 1940.",
+      "credit": "Congressional Record",
+      "branch": "paternal",
+      "sourceId": "AP-WP-CONGRESS-1940"
+    }
+  ]
+}

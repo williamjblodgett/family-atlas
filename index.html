@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203f36">
+  <meta name="description" content="A family atlas. Explore family connections, twelve generations of roots, life stories, photographs and original records.">
+  <title>Blodgett &amp; Poland | Family Atlas</title>
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="places.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to family history</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Family Atlas navigation">
+      <a class="brand" href="#tree" data-home-view aria-label="Family Atlas home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none"><path d="M20 39V20M20 30 9 20M20 22 30 12M20 15 13 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 20C2 19 2 11 3 8c7 0 11 6 6 12ZM30 12c-1-7 5-10 9-10 0 7-3 12-9 10ZM13 8C7 8 8 2 9 1c5 0 8 4 4 7Z" fill="currentColor"/></svg></span>
+        <span class="brand-type">Family Atlas</span>
+      </a>
+      <div class="sidebar-rule"></div>
+      <nav class="primary-nav" aria-label="Explore">
+        <button class="nav-item is-active" data-view="tree" type="button" aria-current="page"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1.4"/><rect x="2" y="16" width="6" height="5" rx="1.4"/><rect x="16" y="16" width="6" height="5" rx="1.4"/><path d="M12 8v4M5 16v-4h14v4"/></svg><span class="nav-label-long">Family tree</span><span class="nav-label-short">Tree</span></button>
+        <button class="nav-item" data-view="people" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M17 14a5 5 0 0 1 4 4v2"/></svg><span class="nav-label-long">People</span><span class="nav-label-short">People</span></button>
+        <button class="nav-item" data-view="places" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg><span class="nav-label-long">Places</span><span class="nav-label-short">Places</span></button>
+        <button class="nav-item" data-view="archive" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="5" rx="1.4"/><path d="M5 8v12h14V8M9 12h6"/></svg><span class="nav-label-long">Photos &amp; records</span><span class="nav-label-short">Archive</span></button>
+        <button class="nav-item" data-view="stories" type="button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1m0-15c3-2 6-2 9-1v15c-3-1-6-1-9 1m0-15v15"/></svg><span class="nav-label-long">Family stories</span><span class="nav-label-short">Stories</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="private-note"><span>Family archive</span></div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-actions">
+          <div class="global-search-wrap">
+            <label class="global-search-label" for="global-search">Find a relative</label>
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="global-search" type="search" placeholder="Search names" autocomplete="off" aria-controls="search-results" aria-label="Find someone in the family">
+            <div id="search-results" class="search-results" hidden></div>
+          </div>
+          <div id="identity-picker" class="identity-picker">
+            <label for="identity-input" class="identity-picker-label">Who are you?</label>
+            <div class="identity-input-wrap">
+              <input id="identity-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="identity-suggestions" aria-describedby="identity-help" placeholder="Type your name…" autocomplete="off" spellcheck="false">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>
+            </div>
+            <div id="identity-suggestions" class="identity-suggestions" role="listbox" aria-label="Matching family members" hidden></div>
+            <span id="identity-help" class="sr-only">Type a name, then choose a matching family member. You can also use the up and down keys and Enter.</span>
+            <span id="identity-status" class="sr-only" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content">
+        <section class="welcome" aria-labelledby="welcome-title">
+          <div class="welcome-copy"><h1 id="welcome-title">Blodgett &amp; Poland</h1></div>
+          <dl class="family-stats" aria-label="Family archive at a glance"><div><dt><span class="stat-label-long">Family members</span><span class="stat-label-short">people</span></dt><dd id="stat-people">—</dd></div><div><dt><span class="stat-label-long">Generations to explore</span><span class="stat-label-short">generations</span></dt><dd id="stat-generations">12</dd></div><div><dt><span class="stat-label-long">Photos &amp; records</span><span class="stat-label-short">records</span></dt><dd id="stat-documents">—</dd></div></dl>
+        </section>
+
+        <section id="view-tree" class="view" aria-labelledby="tree-title">
+          <div class="section-heading"><div><h2 id="tree-title">Your family tree</h2><p id="tree-subtitle" class="section-description">Choose a person to see their family.</p></div><button id="tree-reset" class="button button-secondary" type="button"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m3 9 7-6 7 6M5 8v9h10V8M8 17v-5h4v5"/></svg>Back to me</button></div>
+          <div id="tree-start" aria-hidden="true"></div>
+          <section id="family-generations" class="family-generations" aria-labelledby="family-generations-title" hidden>
+            <div class="family-older-heading"><h3 id="family-generations-title">Generations</h3><p>Choose a generation to see its relatives.</p></div>
+            <div id="family-generation-levels" class="generation-jumps" role="group" aria-label="Choose an ancestor generation"></div>
+          </section>
+          <div class="tree-controls">
+            <div class="tree-mode-control" role="group" aria-label="How to explore the family"><button class="is-active" type="button" data-tree-mode="family" aria-pressed="true" aria-label="Family view"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 8h16M8 8v9"/></svg><span class="mode-label-long">Family view</span><span class="mode-label-short">Family</span></button><button type="button" data-tree-mode="chart" aria-pressed="false" aria-label="Ancestor chart"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="7.5" y="2" width="5" height="4" rx="1"/><rect x="1.5" y="14" width="5" height="4" rx="1"/><rect x="13.5" y="14" width="5" height="4" rx="1"/><path d="M10 6v4M4 14v-4h12v4"/></svg><span class="mode-label-long">Ancestor chart</span><span class="mode-label-short">Chart</span></button><button id="browse-generations" type="button" aria-controls="family-generations"><span class="mode-label-long">Browse generations</span><span class="mode-label-short">Generations</span></button></div>
+            <div class="tree-toolbar">
+              <div class="segmented-control" aria-label="Family side"><button class="is-active" data-branch="both" type="button" aria-pressed="true" aria-label="Both sides"><span class="control-label-long">Both sides</span><span class="control-label-short">Both</span></button><button data-branch="paternal" type="button" aria-pressed="false" aria-label="Father's side"><span class="branch-dot paternal-dot" aria-hidden="true"></span><span class="control-label-long">Father’s side</span><span class="control-label-short">Father</span></button><button data-branch="maternal" type="button" aria-pressed="false" aria-label="Mother's side"><span class="branch-dot maternal-dot" aria-hidden="true"></span><span class="control-label-long">Mother’s side</span><span class="control-label-short">Mother</span></button></div>
+              <div class="generation-control"><label for="generation-select">Go back</label><div class="select-wrap"><select id="generation-select" aria-label="Generations back"><option value="2">2 generations</option><option value="3">3 generations</option><option value="4">4 generations</option><option value="5">5 generations</option><option value="6">6 generations</option><option value="7">7 generations</option><option value="8">8 generations</option><option value="9">9 generations</option><option value="10" selected>10 generations</option><option value="11">11 generations</option><option value="12">12 generations</option></select><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></div></div>
+            </div>
+          </div>
+          <div id="family-browser" class="family-browser">
+            <section id="family-older" class="family-group family-older" aria-labelledby="family-level-title"></section>
+            <nav id="family-trail" class="family-trail" aria-label="Your path through the family"></nav>
+            <div class="family-browser-layout">
+              <div class="family-browser-main">
+                <div id="family-focus" class="family-focus"><p class="family-loading">Opening your place in the family…</p></div>
+                <section id="family-parents" class="family-group"></section>
+                <section id="family-siblings" class="family-group"></section>
+                <section id="family-children" class="family-group"></section>
+              </div>
+              <aside class="family-browser-aside" aria-label="Family tree coverage and research">
+                <div id="family-upcoming" class="family-coverage"></div>
+                <section id="research-control" class="research-control"><label for="research-toggle"><input id="research-toggle" type="checkbox"><span>Include possible connections</span></label><p id="research-status">Keep the main tree focused on documented family connections.</p></section>
+              </aside>
+            </div>
+          </div>
+          <div id="chart-area" class="tree-frame" hidden>
+            <div class="canvas-caption"><span>Scroll to explore · Select a person to see their story</span></div>
+            <div id="tree-viewport" class="tree-viewport" tabindex="0" aria-label="Interactive family tree. Scroll to explore; select a person to open their profile.">
+              <div id="tree-stage" class="tree-stage"><svg id="tree-lines" class="tree-lines" aria-hidden="true"></svg><div id="tree-nodes" class="tree-nodes"></div></div>
+            </div>
+            <div id="tree-empty" class="tree-empty"><div class="loading-tree-mark" aria-hidden="true"><svg viewBox="0 0 44 44" fill="none"><rect x="17" y="3" width="10" height="9" rx="2"/><rect x="3" y="31" width="10" height="9" rx="2"/><rect x="31" y="31" width="10" height="9" rx="2"/><path d="M22 12v10M8 31v-9h28v9"/></svg></div><p>Opening your family tree</p><span>Bringing the branches together…</span></div>
+            <div class="canvas-tools" aria-label="Tree exploration and zoom controls"><button id="expand-all" class="expand-all" type="button" title="Show all available ancestors within the selected generations">Expand all</button><span class="tool-divider" aria-hidden="true"></span><button id="fit-tree" class="fit-tree" type="button" title="Fit the tree in view"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3H3v4M13 3h4v4M3 13v4h4M17 13v4h-4"/></svg><span>Fit tree</span></button><span class="tool-divider" aria-hidden="true"></span><button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10"/></svg></button><button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10M10 5v10"/></svg></button></div>
+          </div>
+          <div class="tree-context"><div id="tree-breadcrumb" class="tree-breadcrumb" aria-label="Current tree focus"></div><div id="tree-legend" class="tree-legend"><span><i class="branch-dot paternal-dot" aria-hidden="true"></i>Father’s side</span><span><i class="branch-dot maternal-dot" aria-hidden="true"></i>Mother’s side</span></div></div>
+          <p id="tree-summary" class="tree-summary" aria-live="polite">Your family’s connections will appear here.</p>
+        </section>
+
+        <section id="view-people" class="view" aria-labelledby="people-title" hidden>
+          <div class="section-heading"><div><h2 id="people-title">People</h2></div></div>
+          <div class="view-filter-bar"><div class="input-with-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="people-filter">Filter family members</label><input id="people-filter" type="search" placeholder="Search names or places…" autocomplete="off"></div><div class="people-scope" role="group" aria-label="Which family members to show"><button type="button" data-people-scope="all" class="is-active" aria-pressed="true">Everyone</button><button type="button" data-people-scope="ancestors" aria-pressed="false">Ancestors</button><button type="button" data-people-scope="relatives" aria-pressed="false">Relatives</button></div><span id="people-count" class="people-count" aria-live="polite"></span></div>
+          <div class="death-filter-row"><div class="death-filter"><label for="people-life-filter">Life details</label><div class="select-wrap"><select id="people-life-filter"><option value="all">Everyone</option><option value="deceased">Deceased relatives</option><option value="missing">Death year not found</option><option value="bounded">Death date range or bound</option><option value="living">Known living</option><option value="unknown">Life status not confirmed</option></select><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></div></div><p id="death-coverage" class="death-coverage"></p></div>
+          <div id="people-list" class="people-list card-grid"></div>
+        </section>
+
+        <section id="view-places" class="view" aria-labelledby="places-title" hidden>
+          <div class="section-heading"><h2 id="places-title">Places</h2></div>
+          <p id="places-loading" role="status">Opening the family map…</p>
+        </section>
+
+        <section id="view-archive" class="view" aria-labelledby="archive-title" hidden>
+          <div class="section-heading"><div><h2 id="archive-title">Family archive</h2></div></div>
+          <div id="archive-filters" class="archive-filters" aria-label="Filter the family archive"><button class="is-active" data-media-filter="all" type="button" aria-pressed="true">Everything</button><button data-media-filter="photo" type="button" aria-pressed="false">Photographs</button><button data-media-filter="document" type="button" aria-pressed="false">Documents</button><button data-media-filter="place" type="button" aria-pressed="false">Places</button></div>
+          <div id="archive-grid" class="archive-grid card-grid"></div>
+        </section>
+
+        <section id="view-stories" class="view" aria-labelledby="stories-title" hidden>
+          <div class="section-heading"><div><h2 id="stories-title">Family stories</h2></div></div>
+          <div id="stories-browse">
+            <p id="story-viewer" class="story-viewer"></p>
+            <div class="story-filter-bar">
+              <div class="story-search"><label for="story-filter">Find a story</label><input id="story-filter" type="search" placeholder="Search a name or story…" autocomplete="off"></div>
+              <div class="story-branch-filter" role="group" aria-label="Which side of your family"><button type="button" data-story-branch="both" aria-pressed="true">Both sides</button><button type="button" data-story-branch="paternal" aria-pressed="false">Father's side</button><button type="button" data-story-branch="maternal" aria-pressed="false">Mother's side</button></div>
+              <span id="story-count" class="story-count" role="status"></span>
+            </div>
+            <div id="stories-grid" class="stories-grid"></div>
+          </div>
+          <div id="story-reader" class="story-reader" hidden></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <button id="panel-backdrop" class="panel-backdrop" type="button" aria-label="Close family member profile" tabindex="-1" hidden></button>
+<aside id="person-panel" class="person-panel" role="dialog" aria-modal="true" aria-label="Family member profile" hidden><div class="panel-topbar"><button id="profile-back" class="button button-secondary" type="button" aria-label="Back to where you were"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m9 5-5 5 5 5m-5-5h12"/></svg>Back</button><span class="panel-label">Family profile</span><button id="panel-close" class="icon-button" type="button" aria-label="Close profile"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div><div id="person-content" class="person-content"></div></aside>
+
+  <dialog id="media-dialog" class="media-dialog reader-dialog" aria-label="Family archive reader">
+    <header class="reader-shell-header">
+      <div class="reader-shell-context"><button id="reader-back" class="button button-secondary" type="button" aria-label="Go back within the family archive" hidden>Back</button><div class="reader-shell-title"><strong>Family archive</strong></div></div>
+      <button id="media-close" class="reader-shell-close" type="button" aria-label="Close the family archive reader"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg><span>Close</span></button>
+    </header>
+    <div id="media-content" class="media-content reader-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript-notice">Please enable JavaScript to explore the interactive family tree.</div></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+
