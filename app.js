@@ -221,6 +221,7 @@ function siblingContext(personId, siblingId) {
   const connection = siblingConnection(people, personId, siblingId);
   if (!connection) return '';
   if (connection.type === 'full') return 'Same parents';
+  if (connection.type === 'recorded') return 'Sibling named in records';
   const parent = nameOf(people.get(connection.parentIds[0]));
   if (connection.type === 'half') return 'Half sibling through ' + parent;
   if (connection.type === 'possible') return 'Possible shared parent: ' + parent;
@@ -237,7 +238,8 @@ function renderFamily(known) {
   const siblings = siblingIds(people, focus.id), bloodAunts = [...new Set(parents.flatMap(id => siblingIds(people, id)))], aunts = [...new Set([...bloodAunts, ...bloodAunts.flatMap(id => people.get(id).spouses || [])])];
   $('family-focus').innerHTML = `<div class="family-focus-card">${avatar(focus, 'profile-avatar')}<div><p class="eyebrow">${h(relationship(focus.id))}</p><h3 class="name-with-markers"><span>${h(nameOf(focus))}</span>${markerBadges(personMarkers(focus))}</h3><p>${h(lifeLabel(focus))}</p>${cardPlaces(focus)}</div><button type="button" class="secondary-button" data-person="${h(focus.id)}">View profile</button></div>`;
   $('family-parents').innerHTML = `<h3>Parents</h3><div class="family-grid">${parents.length ? tiles(parents) : '<p class="muted">No earlier parents are connected yet. The profile shows the sources we have.</p>'}</div>`;
-  $('family-siblings').innerHTML = `<h3>Siblings</h3><div class="family-grid">${siblings.length ? siblings.map(id => familyTile(people.get(id), siblingContext(focus.id, id))).join('') : '<p class="muted">No siblings recorded.</p>'}</div><h3>Aunts &amp; uncles</h3><div class="family-grid">${aunts.length ? tiles(aunts) : '<p class="muted">No aunts or uncles are recorded here yet. Center on a parent or grandparent to explore their wider family.</p>'}</div>`;
+  const siblingTiles = siblings.map(id => familyTile(people.get(id), siblingContext(focus.id, id))).join('');
+  $('family-siblings').innerHTML = `<h3>Siblings</h3><div class="family-grid">${siblingTiles || `<p class="muted">${h(focus.siblingResearch?.note || 'No siblings recorded.')}</p>`}</div><h3>Aunts &amp; uncles</h3><div class="family-grid">${aunts.length ? tiles(aunts) : '<p class="muted">No aunts or uncles are recorded here yet. Center on a parent or grandparent to explore their wider family.</p>'}</div>`;
   $('family-children').innerHTML = `<h3>Children in this tree</h3><div class="family-grid">${focus.children?.length ? tiles(focus.children) : '<p class="muted">No children recorded.</p>'}</div>${focus.spouses?.length ? `<h3>Spouse${focus.spouses.length > 1 ? 's' : ''}</h3><div class="family-grid">${tiles(focus.spouses)}</div>` : ''}`;
   $('family-trail').innerHTML = state.trail.length ? `<span>Recently explored</span>${[...new Set(state.trail)].map(id => `<button type="button" data-family-focus="${h(id)}">${h(nameOf(people.get(id)))}</button>`).join('')}` : '<span>Tip: “Center here” follows a branch while keeping your perspective.</span>';
   state.familyGeneration = Math.min(state.generations, Math.max(2, state.familyGeneration));
@@ -452,6 +454,12 @@ function showPerson(id, trigger, previousProfile) {
   const children = (person.children || []).map(pid => people.get(pid)).filter(Boolean);
   const spouses = (person.spouses || []).map(pid => people.get(pid)).filter(Boolean);
   const siblings = siblingIds(people, id).map(pid => people.get(pid));
+  const siblingResearch = person.siblingResearch;
+  const siblingSection = siblings.length
+    ? siblings.map(sibling => personButton(sibling, 'related-person', siblingContext(id, sibling.id))).join('')
+    : siblingResearch
+      ? `<p class="profile-note">${h(siblingResearch.note)}</p><ul class="source-list">${sourceMarkup(siblingResearch.sourceIds)}</ul>`
+      : '<p class="muted">No siblings are recorded for this person yet.</p>';
   const aunts = auntUncleIds(people, id).map(pid => people.get(pid));
   const events = chronologicalEvents(person.events);
   const researchLink = (family.researchLinks || []).find(link => link.childId === id || link.parentId === id);
@@ -466,7 +474,7 @@ function showPerson(id, trigger, previousProfile) {
     ${path.length > 1 ? `<section class="detail-section"><h3>How you connect</h3><ol class="connection-path">${path.map(pid => `<li><button type="button" class="text-button" data-person="${h(pid)}">${h(nameOf(people.get(pid)))}</button><small>${h(relationship(pid))}</small></li>`).join('')}</ol></section>` : ''}
     ${events.length ? `<section class="detail-section"><h3>Life & milestones</h3><ol class="timeline">${events.map(event => `<li class="timeline-event"><span class="timeline-dot"></span><span class="timeline-date">${h(event.date || 'Date to discover')}</span><strong>${h(event.type)}</strong>${event.place ? `<p>${h(event.place)}</p>` : ''}${event.description ? `<p class="timeline-description">${h(event.description)}</p>` : ''}</li>`).join('')}</ol></section>` : ''}
     <section id="profile-family" class="detail-section profile-jump-target"><h3 tabindex="-1">Family connections</h3>${parents.length ? `<h4>Parents</h4>${parents.map(p => personButton(p, 'related-person')).join('')}` : '<p class="muted">Earlier parents have not yet been added to this branch.</p>'}${aunts.length ? `<h4>Aunts &amp; uncles</h4>${aunts.map(p => personButton(p, 'related-person')).join('')}` : ''}${spouses.length ? `<h4>Spouse${spouses.length > 1 ? 's' : ''}</h4>${spouses.map(p => personButton(p, 'related-person')).join('')}` : ''}${children.length ? `<h4>Children in this tree</h4>${children.map(p => personButton(p, 'related-person')).join('')}` : ''}</section>
-    <section id="profile-siblings" class="detail-section profile-jump-target"><h3 tabindex="-1">Siblings of ${h(nameOf(person))}</h3>${siblings.length ? siblings.map(sibling => personButton(sibling, 'related-person', siblingContext(id, sibling.id))).join('') : '<p class="muted">No siblings are recorded for this person yet.</p>'}</section>
+    <section id="profile-siblings" class="detail-section profile-jump-target"><h3 tabindex="-1">Siblings of ${h(nameOf(person))}</h3>${siblingSection}</section>
     ${relatedMedia.length ? `<section class="detail-section"><h3>From the family archive</h3><div class="gallery-grid">${relatedMedia.map(item => `<button type="button" class="gallery-tile" data-media="${h(item.id)}"><img src="${h(asset(item.src))}" alt="" loading="lazy"><span>${h(item.title)}</span></button>`).join('')}</div></section>` : ''}
     <section id="profile-sources" class="detail-section profile-jump-target"><h3 tabindex="-1">Records & sources</h3><ul class="source-list">${sourceMarkup(person.sourceIds)}</ul></section>`;
   panel.hidden = false; panel.setAttribute('aria-labelledby', 'profile-name');

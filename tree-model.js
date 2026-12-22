@@ -17,6 +17,12 @@ export function indexPeople(people) {
 
 export function connectedPeople(family, includeResearch = false) {
   const people = indexPeople(family.people.filter(person => includeResearch || !person.researchOnly));
+  for (const {firstId, secondId} of family.siblingLinks || []) {
+    const first = people.get(firstId), second = people.get(secondId);
+    if (!first || !second || firstId === secondId) continue;
+    people.set(firstId, { ...first, recordedSiblingIds: [...new Set([...(first.recordedSiblingIds || []), secondId])] });
+    people.set(secondId, { ...second, recordedSiblingIds: [...new Set([...(second.recordedSiblingIds || []), firstId])] });
+  }
   if (!includeResearch) return people;
   for (const link of family.researchLinks || []) {
     const child = people.get(link.childId);
@@ -60,16 +66,21 @@ export function initialExpansion(people, rootId) {
 }
 
 export function siblingIds(people, personId) {
-  const parents = new Set(parentIds(people.get(personId), people));
-  if (!parents.size) return [];
-  return [...people.values()].filter(person => person.id !== personId && parentIds(person, people).some(id => parents.has(id))).map(person => person.id);
+  const relative = people.get(personId);
+  const parents = new Set(parentIds(relative, people));
+  const recorded = new Set(relative?.recordedSiblingIds || []);
+  if (!parents.size && !recorded.size) return [];
+  return [...people.values()].filter(person =>
+    person.id !== personId && (recorded.has(person.id) || parentIds(person, people).some(id => parents.has(id)))
+  ).map(person => person.id);
 }
 
 export function siblingConnection(people, personId, siblingId) {
   const person = people.get(personId), sibling = people.get(siblingId);
   const first = parentIds(person, people), second = parentIds(sibling, people);
   const shared = first.filter(id => second.includes(id));
-  if (!shared.length || personId === siblingId) return null;
+  if (personId === siblingId) return null;
+  if (!shared.length) return person?.recordedSiblingIds?.includes(siblingId) ? { type: 'recorded', parentIds: [] } : null;
   const possible = shared.some(id => person.possibleParentIds?.includes(id) || sibling.possibleParentIds?.includes(id));
   const type = possible ? 'possible' : shared.length === 2 ? 'full' : first.length === 2 && second.length === 2 ? 'half' : 'one-recorded-parent';
   return { type, parentIds: shared };
@@ -100,7 +111,8 @@ export function connectionPath(people, fromId, toId) {
     const path = queue[head], id = path.at(-1);
     if (id === toId) return path;
     if (path.length >= 32) continue;
-    for (const next of [...parentIds(people.get(id), people), ...(children.get(id) || []), ...(people.get(id).spouses || [])]) {
+    const person = people.get(id);
+    for (const next of [...parentIds(person, people), ...(children.get(id) || []), ...(person.spouses || []), ...(person.recordedSiblingIds || [])]) {
       if (people.has(next) && !seen.has(next)) { seen.add(next); queue.push([...path, next]); }
     }
   }
@@ -169,6 +181,19 @@ export function relationTo(people, viewerId, targetId, includeMarriage = true) {
   const theirs = ancestors(people, targetId, 20);
   if (theirs.has(viewerId)) return `Your ${descendantLabel(target, theirs.get(viewerId).depth)}`;
   if ((viewer.spouses || []).includes(targetId)) return 'Your spouse';
+  const recordedRoutes = (target.recordedSiblingIds || []).map(id => mine.get(id)).filter(Boolean);
+  if (recordedRoutes.length) {
+    const depth = Math.min(...recordedRoutes.map(route => route.depth));
+    if (!depth) return `Your ${genderNoun(target, 'brother', 'sister', 'sibling')}`;
+    const prefix = depth === 2 ? 'great-' : depth > 2 ? `${depth - 1}× great-` : '';
+    return `Your ${prefix}${genderNoun(target, 'uncle', 'aunt', 'parent’s sibling')}`;
+  }
+  const siblingDescendantRoutes = (viewer.recordedSiblingIds || []).map(id => theirs.get(id)).filter(Boolean);
+  if (siblingDescendantRoutes.length) {
+    const depth = Math.min(...siblingDescendantRoutes.map(route => route.depth));
+    const prefix = depth === 2 ? 'great-' : depth > 2 ? `${depth - 1}× great-` : '';
+    return `Your ${prefix}${genderNoun(target, 'nephew', 'niece', 'sibling’s child')}`;
+  }
   const common = [...mine.values()].filter(node => theirs.has(node.id)).sort((a, b) =>
     (a.depth + theirs.get(a.id).depth) - (b.depth + theirs.get(b.id).depth));
   if (!common.length) {
