@@ -1,6 +1,197 @@
 {
-  "updated": "2026-12-22T20:23:03.134Z",
+  "updated": "2026-12-22T21:22:18.426Z",
   "items": [
+    {
+      "id": "wm-doc-royal-exchange",
+      "title": "The Royal Exchange tavern approval",
+      "kind": "document",
+      "personIds": [
+        "P-MEDFORD-SETH"
+      ],
+      "sourceId": "WM-S-BOSTON1764",
+      "src": "assets/wm-boston1764-p105.jpg",
+      "fullSrc": "assets/wm-boston1764-p105.jpg",
+      "dateLabel": "1764",
+      "caption": "Boston's selectmen approved Seth Blodget to keep the Royal Exchange tavern near the Town House, which he had lately hired.",
+      "description": "Boston's selectmen approved Seth Blodget to keep the Royal Exchange tavern near the Town House, which he had lately hired.",
+      "credit": "Boston Record Commissioners, printed page 105.",
+      "branch": "paternal"
+    },
+    {
+      "id": "wm-doc-medford-birth",
+      "title": "William Blodgett’s birth in the Medford records",
+      "kind": "document",
+      "personIds": [
+        "WM-P-WILLIAM1752",
+        "P-MEDFORD-SETH",
+        "P-ELIZABETH-WOBURN"
+      ],
+      "sourceId": "WM-S-MEDFORD1752",
+      "src": "assets/wm-medford1752-p25.jpg",
+      "fullSrc": "assets/wm-medford1752-p25.jpg",
+      "dateLabel": "1752",
+      "caption": "William, son of Seth and Elizabeth, was born on 2 July 1752 in Woburn.",
+      "description": "William, son of Seth and Elizabeth, was born on 2 July 1752 in Woburn.",
+      "credit": "Medford vital records (1907), printed page 25, Library of Congress image 29. Cropped detail.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-passengers",
+      "title": "The Blodgett family on the Increase",
+      "kind": "document",
+      "personIds": [
+        "P-THOMAS-IMMIGRANT",
+        "P-SUSAN-IMMIGRANT",
+        "P-DANIEL-IMMIGRANT",
+        "P-SAMUEL-1633"
+      ],
+      "src": "assets/blodgett-more-passengers.jpg",
+      "fullSrc": "assets/blodgett-more-passengers.jpg",
+      "dateLabel": "1635",
+      "sourceId": "P-S-HOTTEN1635",
+      "caption": "The port list gives Thomas’s trade and the ages of Thomas, Susan, Daniel and Samuel.",
+      "description": "The port list gives Thomas’s trade and the ages of Thomas, Susan, Daniel and Samuel.",
+      "credit": "John Camden Hotten’s 1874 published transcription, p. 61.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-will",
+      "title": "Thomas Blogget’s will",
+      "kind": "document",
+      "personIds": [
+        "P-THOMAS-IMMIGRANT",
+        "P-SUSAN-IMMIGRANT",
+        "P-DANIEL-IMMIGRANT",
+        "P-SAMUEL-1633",
+        "P-SUSANNA-IMMIGRANT"
+      ],
+      "src": "assets/blodgett-more-will.jpg",
+      "fullSrc": "assets/blodgett-more-will.jpg",
+      "dateLabel": "1641",
+      "sourceId": "P-S-THOMAS-WILL",
+      "caption": "The printed abstract names Susan and their children Daniel, Samuel and Susanna. Two images show the beginning and the legacies.",
+      "description": "The printed abstract names Susan and their children Daniel, Samuel and Susanna. Two images show the beginning and the legacies.",
+      "credit": "New England Historical and Genealogical Register, vol. 2 (1848), pp. 185–186.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-woburn-marriages",
+      "title": "The Blodgett and Thompson marriages",
+      "kind": "document",
+      "personIds": [
+        "P-SUSAN-IMMIGRANT",
+        "P-SUSANNA-IMMIGRANT",
+        "BLOD-P-JAMES-THOMPSON",
+        "BLOD-P-JONATHAN-THOMPSON"
+      ],
+      "src": "assets/blodgett-more-woburn-marriages.jpg",
+      "fullSrc": "assets/blodgett-more-woburn-marriages.jpg",
+      "dateLabel": "1644 and 1655",
+      "sourceId": "P-S-WOBURN-MARR27",
+      "caption": "Susan’s marriage to James Thompson appears near her daughter Susanna’s marriage to Jonathan Thompson.",
+      "description": "Susan’s marriage to James Thompson appears near her daughter Susanna’s marriage to Jonathan Thompson.",
+      "credit": "Edward F. Johnson, Woburn town records, marriages, p. 27.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-chelmsford-marriages",
+      "title": "Daniel’s Chelmsford marriages",
+      "kind": "document",
+      "personIds": [
+        "P-DANIEL-IMMIGRANT",
+        "BLOD-P-MARY-BUTTERFIELD",
+        "BLOD-P-SARAH-UNDERWOOD"
+      ],
+      "src": "assets/blodgett-more-chelmsford-marriages.jpg",
+      "fullSrc": "assets/blodgett-more-chelmsford-marriages.jpg",
+      "dateLabel": "1653 and 1669/70",
+      "sourceId": "BLOD-S-CHELMSFORD-MARRIAGES",
+      "caption": "The records name Daniel’s wives, Mary Butterfield and Sarah Underwood.",
+      "description": "The records name Daniel’s wives, Mary Butterfield and Sarah Underwood.",
+      "credit": "Essex Institute, Chelmsford vital records (1914), p. 188.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-chelmsford-births26",
+      "title": "The children of Daniel Blodgett",
+      "kind": "document",
+      "personIds": [
+        "P-DANIEL-IMMIGRANT",
+        "BLOD-P-MARY-BUTTERFIELD",
+        "BLOD-P-SARAH-UNDERWOOD",
+        "BLOD-P-THOMAS-CHELMSFORD-1654",
+        "BLOD-P-ANNA-CHELMSFORD",
+        "BLOD-P-DANIEL-CHELMSFORD-JR",
+        "BLOD-P-JONATHAN-CHELMSFORD",
+        "BLOD-P-SAMUEL-CHELMSFORD",
+        "BLOD-P-NATHANIEL-CHELMSFORD-1664",
+        "BLOD-P-NATHANIEL-CHELMSFORD-1670"
+      ],
+      "src": "assets/blodgett-more-chelmsford-births26.jpg",
+      "fullSrc": "assets/blodgett-more-chelmsford-births26.jpg",
+      "dateLabel": "1654–1670/71",
+      "sourceId": "BLOD-S-CHELMSFORD-BIRTHS",
+      "caption": "The two Chelmsford pages identify children in both of Daniel’s households and preserve several spellings of Blodgett.",
+      "description": "The two Chelmsford pages identify children in both of Daniel’s households and preserve several spellings of Blodgett.",
+      "credit": "Essex Institute, Chelmsford vital records (1914), pp. 26–27.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-woburn-guardians",
+      "title": "Guardians named for Daniel’s children",
+      "kind": "document",
+      "personIds": [
+        "P-DANIEL-IMMIGRANT",
+        "P-SAMUEL-1633",
+        "BLOD-P-SARAH-UNDERWOOD",
+        "BLOD-P-THOMAS-CHELMSFORD-1654",
+        "BLOD-P-DANIEL-CHELMSFORD-JR",
+        "BLOD-P-BENJAMIN-CHELMSFORD",
+        "BLOD-P-NATHANIEL-CHELMSFORD-1670"
+      ],
+      "src": "assets/blodgett-more-woburn-guardians.jpg",
+      "fullSrc": "assets/blodgett-more-woburn-guardians.jpg",
+      "dateLabel": "1672 and 1685",
+      "sourceId": "BLOD-S-DANIEL-GUARDIANS",
+      "caption": "A published court extract names the guardians the children chose after Daniel’s death.",
+      "description": "A published court extract names the guardians the children chose after Daniel’s death.",
+      "credit": "Woburn town records, marriages, p. 27, citing the Middlesex County Court Records.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-chelmsford-deaths",
+      "title": "Chelmsford deaths in Daniel’s family",
+      "kind": "document",
+      "personIds": [
+        "P-DANIEL-IMMIGRANT",
+        "BLOD-P-MARY-BUTTERFIELD",
+        "BLOD-P-NATHANIEL-CHELMSFORD-1664"
+      ],
+      "src": "assets/blodgett-more-chelmsford-deaths.jpg",
+      "fullSrc": "assets/blodgett-more-chelmsford-deaths.jpg",
+      "dateLabel": "1666 and 1672",
+      "sourceId": "BLOD-S-CHELMSFORD-DEATHS",
+      "caption": "The page records the deaths of Mary and her son Nathaniel in 1666 and Daniel in January 1672.",
+      "description": "The page records the deaths of Mary and her son Nathaniel in 1666 and Daniel in January 1672.",
+      "credit": "Essex Institute, Chelmsford vital records (1914), p. 367.",
+      "branch": "paternal"
+    },
+    {
+      "id": "blodgett-more-doc-stowmarket-walk",
+      "title": "A Stowmarket parish walk stopped at Bloggetts",
+      "kind": "document",
+      "personIds": [
+        "P-THOMAS-IMMIGRANT"
+      ],
+      "src": "assets/blodgett-more-stowmarket-walk.jpg",
+      "fullSrc": "assets/blodgett-more-stowmarket-walk.jpg",
+      "dateLabel": "1622 account",
+      "sourceId": "BLOD-S-STOWMARKET-WALK",
+      "caption": "The 1844 town history reproduces a churchwardens’ payment for refreshments on a walk around the parish bounds.",
+      "description": "The 1844 town history reproduces a churchwardens’ payment for refreshments on a walk around the parish bounds.",
+      "credit": "A. G. H. Hollingsworth, History of Stowmarket (1844), p. 158.",
+      "branch": "paternal"
+    },
     {
       "id": "delta-ao-doc-delta-ao-s-ahearn1860",
       "title": "The Ahearn family in Branford, Connecticut, 1860",

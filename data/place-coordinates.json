@@ -103,7 +103,7 @@
       "lat": 42.59981,
       "lon": -71.36728,
       "precision": "locality",
-      "source": "GeoNames 4932869, US country extract, retrieved 22 December 2026; https://www.geonames.org/4932869/ ; CC BY 4.0"
+      "source": "GeoNames 4932869, populated place, retrieved 22 December 2026; https://www.geonames.org/4932869/chelmsford.html ; CC BY 4.0"
     },
     "gn-4943629": {
       "label": "Medford, Massachusetts, USA",
@@ -573,6 +573,34 @@
       "lon": -66.74272,
       "precision": "locality",
       "source": "GeoNames 7302872, CA country extract, retrieved 22 December 2026; https://www.geonames.org/7302872/ ; CC BY 4.0"
+    },
+    "gn-4929004": {
+      "label": "Amesbury, Massachusetts, USA",
+      "lat": 42.85842,
+      "lon": -70.93005,
+      "precision": "locality",
+      "source": "GeoNames 4929004, US country extract, retrieved 22 December 2026; https://www.geonames.org/4929004/ ; CC BY 4.0"
+    },
+    "gn-5086628": {
+      "label": "Goffstown, New Hampshire, USA",
+      "lat": 43.02036,
+      "lon": -71.60035,
+      "precision": "locality",
+      "source": "GeoNames 5086628, US country extract, retrieved 22 December 2026; https://www.geonames.org/5086628/ ; CC BY 4.0"
+    },
+    "gn-4939085": {
+      "label": "Haverhill, Massachusetts, USA",
+      "lat": 42.7762,
+      "lon": -71.07728,
+      "precision": "locality",
+      "source": "GeoNames 4939085, US country extract, retrieved 22 December 2026; https://www.geonames.org/4939085/ ; CC BY 4.0"
+    },
+    "gn-4560349": {
+      "label": "Philadelphia, Pennsylvania, USA",
+      "lat": 39.95238,
+      "lon": -75.16362,
+      "precision": "locality",
+      "source": "GeoNames 4560349, US country extract, retrieved 22 December 2026; https://www.geonames.org/4560349/ ; CC BY 4.0"
     }
   },
   "matches": {
@@ -598,7 +626,6 @@
     "Castine, Hancock, Maine, USA": "gn-4960381",
     "Castine, Maine, USA": "gn-4960381",
     "Centredale, North Providence, Rhode Island, USA": "gn-5221330",
-    "Chelmsford, Massachusetts, USA": "gn-4932869",
     "Chippewa Township, Isabella County, Michigan, USA": "gn-4988779",
     "Coopers Mills, Maine, USA": "gn-4961475",
     "County Cork, Ireland": "gn-2965139",
@@ -677,6 +704,12 @@
     "Worcester, Massachusetts, USA": "gn-4956184",
     "Young's Point, Ontario, Canada": "gn-6185761",
     "Youngs Point, Ontario, Canada": "gn-6185761",
-    "Youngs Point, Smith Township, Peterborough, Ontario, Canada": "gn-6185761"
+    "Youngs Point, Smith Township, Peterborough, Ontario, Canada": "gn-6185761",
+    "Chelmsford, Middlesex, Massachusetts, USA": "gn-4932869",
+    "Amesbury, Massachusetts, USA": "gn-4929004",
+    "Belfast, Maine, USA": "gn-4957956",
+    "Goffstown, New Hampshire, USA": "gn-5086628",
+    "Haverhill, Massachusetts, USA": "gn-4939085",
+    "Philadelphia, Pennsylvania, USA": "gn-4560349"
   }
 }
