@@ -2,7 +2,7 @@
   "title": "Our Family Atlas",
   "rootId": "I1",
   "updated": "2026-12-22",
-  "generationConvention": "The selected person is generation 0. Twelve generations back means twelve parent steps. Possible connections are separate and optional.",
+  "generationConvention": "The selected person is generation 0. Twelve generations back means twelve parent steps.",
   "people": [
     {
       "id": "I1",
@@ -857,25 +857,29 @@
     },
     {
       "id": "I13",
-      "name": "Seth Blodgett",
+      "name": "Captain Seth Blodgett",
       "givenName": "Seth",
       "surname": "Blodgett",
       "sex": "M",
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "9 December 1747 (Ancestry tree reported)",
-        "place": "",
-        "year": 1747
+        "date": "9 December 1747 (family history and Ancestry tree)",
+        "place": "Woburn, Massachusetts, USA",
+        "year": 1747,
+        "placeEvidence": "Limeburner genealogy and Ancestry tree"
       },
       "death": {
         "date": "2 February 1817",
         "place": "",
         "year": 1817
       },
-      "parents": [],
-      "fatherId": null,
-      "motherId": null,
+      "parents": [
+        "P-MEDFORD-SETH",
+        "P-ELIZABETH-WOBURN"
+      ],
+      "fatherId": "P-MEDFORD-SETH",
+      "motherId": "P-ELIZABETH-WOBURN",
       "spouses": [
         "I14"
       ],
@@ -898,12 +902,16 @@
         "AS-DATE-I13",
         "P-S-PENOBSCOT1800",
         "P-S-MEDFORD1774",
-        "PM1-P-S-CHURCH1774"
+        "PM1-P-S-CHURCH1774",
+        "DP-S-LIME-7",
+        "P-S-WOBURN23",
+        "CS-OWNER-MEDFORD",
+        "CS-OWNER-ELIZABETH"
       ],
       "notes": [
-        "The birth date 9 December 1747 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record.",
-        "The tree reports 9 December 1747, but the proposed Woburn origin and earlier parent bridge remain separate questions. This date adds no birthplace or older parents.",
-        "His photographed memorial gives age 81 at his death on 2 February 1817, suggesting a birth around 1735–1736. The selected tree-reported 9 December 1747 birthday would make him 69. The age conflict remains open."
+        "The Ancestry family tree and Grace Limeburner’s 1933 genealogy give 9 December 1747 at Woburn.",
+        "His photographed memorial gives age 81 at his death on 2 February 1817, suggesting a birth around 1735–1736. The selected tree-reported 9 December 1747 birthday would make him 69. The age conflict remains open.",
+        "Grace Limeburner’s 1933 family history and the Blodgett Family Tree name Seth Blodgett of Medford and Elizabeth Wyman as his parents. The Penobscot family register records Woburn in the town column, and his 1800 household entry gives Medford as his former home."
       ],
       "events": [
         {
@@ -916,10 +924,13 @@
         },
         {
           "type": "Birth",
-          "date": "9 December 1747 (Ancestry tree reported)",
-          "place": "",
+          "date": "9 December 1747 (family history and Ancestry tree)",
+          "place": "Woburn, Massachusetts, USA",
           "sourceIds": [
-            "AS-DATE-I13"
+            "DP-S-LIME-7",
+            "AS-DATE-I13",
+            "P-S-WOBURN23",
+            "S46"
           ]
         },
         {
@@ -935,7 +946,12 @@
       ],
       "branch": "paternal",
       "generation": 7,
-      "summary": "Born 9 December 1747 (Ancestry tree reported)."
+      "summary": "Born 9 December 1747 (family history and Ancestry tree) in Woburn, Massachusetts.",
+      "aliases": [
+        "Seth Blodgett",
+        "Seth Blodgett of Brooksville",
+        "Seth Blodget"
+      ]
     },
     {
       "id": "I14",
@@ -9557,7 +9573,7 @@
     },
     {
       "id": "P-MEDFORD-SETH",
-      "name": "Seth Blodgett of Medford",
+      "name": "Captain Seth Blodgett of Medford",
       "givenName": "Seth",
       "surname": "Blodgett",
       "sex": "M",
@@ -9583,14 +9599,16 @@
         "P-S-MEDFORD1783",
         "PM1-P-S-MEDFORD1771",
         "PM1-P-S-MEDFORD-CASE1975",
-        "P-S-ESTATE1785"
+        "P-S-ESTATE1785",
+        "DP-S-LIME-7",
+        "CS-OWNER-MEDFORD",
+        "AS-DATE-I13"
       ],
       "branch": "paternal",
-      "researchOnly": true,
-      "summary": "The elder Medford captain, securely identified as Captain Caleb’s son; a probable earlier connection to the Maine family.",
+      "summary": "Caleb Blodgett and Sarah Wyman’s son and the father of Captain Seth of Brooksville in Grace Limeburner’s genealogy and the Ancestry family tree.",
       "notes": [
-        "His connection to the later Maine Captain Seth remains probable rather than settled. The birth is retained as printed in the Woburn record transcription.",
-        "The 1771 Medford tax return records one enslaved person aged 14–45 under his name. The person’s name is unrecorded. The connection from this Medford captain to Maine’s Captain Seth remains probable."
+        "Caleb’s estate names his son Seth of Medford as administrator. Grace Limeburner records that Seth and Elizabeth were living in Medford by 1754.",
+        "The 1771 Medford tax return records one enslaved person aged 14–45 under his name. The assessor did not write down the person’s name."
       ],
       "living": false,
       "parents": [
@@ -9598,6 +9616,7 @@
         "P-SARAH-CALEB"
       ],
       "children": [
+        "I13",
         "P-JONATHAN1743"
       ],
       "events": [
@@ -9622,14 +9641,14 @@
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 8
+      "generation": 8,
+      "researchOnly": false
     },
     {
       "id": "P-ELIZABETH-WOBURN",
-      "name": "Elizabeth",
+      "name": "Elizabeth Wyman",
       "givenName": "Elizabeth",
-      "surname": "",
+      "surname": "Wyman",
       "sex": "F",
       "lifeStatus": "deceased",
       "spouses": [
@@ -9637,14 +9656,15 @@
       ],
       "sourceIds": [
         "P-S-WOBURN23",
-        "DP-S-LIME-7"
+        "DP-S-LIME-7",
+        "CS-OWNER-ELIZABETH",
+        "AS-DATE-I13"
       ],
       "branch": "paternal",
-      "researchOnly": true,
-      "summary": "Named with Seth as the mother of the Woburn Seth born in 1747.",
+      "summary": "Mother of Captain Seth of Brooksville according to Grace Limeburner’s family history and the Ancestry family tree.",
       "notes": [
-        "The birth record does not provide a maiden surname. Identifying that child as Maine’s Captain Seth is the probable connection shown separately.",
-        "The family history reports that the Medford Seth’s wife Elizabeth died at Medford in 1768. The possible Maine–Medford connection remains optional."
+        "The Woburn birth record names her as Elizabeth. Grace Limeburner’s genealogy and the Ancestry tree give her surname as Wyman.",
+        "Grace Limeburner’s family history reports that Elizabeth Wyman died in Medford in 1768."
       ],
       "living": false,
       "birth": {
@@ -9661,6 +9681,7 @@
       "fatherId": null,
       "motherId": null,
       "children": [
+        "I13",
         "P-JONATHAN1743"
       ],
       "events": [
@@ -9673,8 +9694,8 @@
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 8
+      "generation": 8,
+      "researchOnly": false
     },
     {
       "id": "P-CALEB",
@@ -9705,7 +9726,6 @@
         "P-S-CALEB-PROBATE"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Captain Caleb of Woburn, father of the elder Medford Seth, named in the probate papers.",
       "notes": [
         "The estate began in 1745. Seth’s appointment in 1754 was a later administration event, not Caleb’s death year."
@@ -9744,14 +9764,14 @@
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 9
+      "generation": 9,
+      "researchOnly": false
     },
     {
       "id": "P-SARAH-CALEB",
-      "name": "Sarah",
+      "name": "Sarah Wyman",
       "givenName": "Sarah",
-      "surname": "",
+      "surname": "Wyman",
       "sex": "F",
       "lifeStatus": "deceased",
       "spouses": [
@@ -9762,10 +9782,9 @@
         "DP-S-LIME-7"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Named as Caleb’s wife and mother of Seth, Caleb, Samuel and Susanna in the Woburn birth entries.",
       "notes": [
-        "The given name is directly recorded. A maiden surname is not selected here.",
+        "The Woburn birth entries call her Sarah. Grace Limeburner’s genealogy gives her maiden surname as Wyman.",
         "Record-derived upper bound: the genealogy says Sarah died leaving four children, before Caleb’s later wife had Elizabeth in 1744. No exact year is claimed."
       ],
       "living": false,
@@ -9799,8 +9818,8 @@
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 9
+      "generation": 9,
+      "researchOnly": false
     },
     {
       "id": "P-SAMUEL-1658",
@@ -9826,7 +9845,6 @@
         "DP-S-WOBURN-DEATHS15"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Caleb’s father, the Woburn Samuel who married Huldah Simonds in 1683.",
       "notes": [
         "The published town history explicitly correlates the two Samuels across generations. Conflicting death traditions are not resolved by selecting an exact date here.",
@@ -9866,8 +9884,8 @@
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 10
+      "generation": 10,
+      "researchOnly": false
     },
     {
       "id": "P-HULDAH-SIMONDS",
@@ -9887,7 +9905,6 @@
         "AS-DATE-P-HULDAH-SIMONDS"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Samuel’s wife and Caleb’s mother, in the Woburn marriage and family records.",
       "notes": [
         "The marriage was recorded on 30 April 1683. Conflicting death-day readings remain open.",
@@ -9930,7 +9947,8 @@
           ]
         }
       ],
-      "generation": null,
+      "generation": 10,
+      "researchOnly": false,
       "deathResearch": {
         "status": "conflicting",
         "note": "Day conflict: 13 March 1746 in the published death register, 14 March 1745/6 in the family account. Dual-year notation corresponds to 1746 in the modern year system.",
@@ -9938,8 +9956,7 @@
           "DP-S-WOBURN-DEATHS15",
           "P-S-SEWALL594"
         ]
-      },
-      "researchGeneration": 10
+      }
     },
     {
       "id": "P-SAMUEL-1633",
@@ -9966,7 +9983,6 @@
         "DP-S-WOBURN-DEATHS15"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "The immigrant child Samuel, later Ruth Eggleton’s husband in Woburn.",
       "notes": [
         "His 12 July 1633 Stowmarket date is a baptism, not a documented birthday.",
@@ -10002,7 +10018,7 @@
           "type": "Immigration",
           "date": "1635",
           "place": "New England",
-          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day.",
           "sourceIds": [
             "P-S-HOTTEN1635",
             "P-S-GREATMIGRATION"
@@ -10022,7 +10038,8 @@
       "children": [
         "P-SAMUEL-1658"
       ],
-      "generation": null,
+      "generation": 11,
+      "researchOnly": false,
       "deathResearch": {
         "status": "conflicting",
         "note": "Some older genealogies assign 3 July 1687 to this man. The register’s 1687 entry lacks a parent name, while Samuel Senior is recorded 21 May 1720. The 1720 identification is selected with the earlier tradition disclosed.",
@@ -10030,8 +10047,7 @@
           "DP-S-WOBURN-DEATHS15",
           "P-S-SEWALL594"
         ]
-      },
-      "researchGeneration": 11
+      }
     },
     {
       "id": "P-RUTH-EGGLETON",
@@ -10049,7 +10065,6 @@
         "DP-S-WOBURN-DEATHS15"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Samuel’s wife, also recorded under the spelling Iggleden in family history.",
       "living": false,
       "birth": {
@@ -10081,8 +10096,8 @@
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 11
+      "generation": 11,
+      "researchOnly": false
     },
     {
       "id": "P-THOMAS-IMMIGRANT",
@@ -10106,7 +10121,6 @@
         "DP-S-GREAT-MIGRATION"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Thomas Bloggett, the glover enrolled with his family for the Increase in 1635.",
       "notes": [
         "The passenger transcription gives age 30. His will names wife Susan and children Daniel, Samuel and Susanna. No unsupported English parent is attached.",
@@ -10149,15 +10163,15 @@
           "type": "Immigration",
           "date": "1635",
           "place": "New England",
-          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day.",
           "sourceIds": [
             "P-S-HOTTEN1635",
             "P-S-GREATMIGRATION"
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 12
+      "generation": 12,
+      "researchOnly": false
     },
     {
       "id": "P-SUSAN-IMMIGRANT",
@@ -10181,7 +10195,6 @@
         "P-S-GREATMIGRATION"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Thomas’s wife, recorded as Suzan in the 1635 passenger transcription and Susan in his will.",
       "notes": [
         "The approximate birth year follows the reported passenger age of 37. Her maiden surname is not established.",
@@ -10223,15 +10236,15 @@
           "type": "Immigration",
           "date": "1635",
           "place": "New England",
-          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day.",
           "sourceIds": [
             "P-S-HOTTEN1635",
             "P-S-GREATMIGRATION"
           ]
         }
       ],
-      "generation": null,
-      "researchGeneration": 12
+      "generation": 12,
+      "researchOnly": false
     },
     {
       "id": "P-CALEB-JR1721",
@@ -10252,7 +10265,6 @@
         "P-S-CALEB-PROBATE"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "A brother of the elder Medford Seth, named in Woburn births and the family estate.",
       "living": false,
       "death": {
@@ -10279,6 +10291,7 @@
         }
       ],
       "generation": null,
+      "researchOnly": false,
       "deathResearch": {
         "status": "not-found",
         "note": "He appears in the 1754 estate proceedings. A Woburn death of an unnamed son in 1733 cannot be assigned to this surviving Caleb.",
@@ -10286,8 +10299,7 @@
           "P-S-WOBURN23",
           "P-S-CALEB-PROBATE"
         ]
-      },
-      "researchGeneration": null
+      }
     },
     {
       "id": "P-SAMUEL1724",
@@ -10309,7 +10321,6 @@
         "DP-S-SAMUEL1807"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "A brother of the elder Medford Seth, recorded as Caleb and Sarah’s son.",
       "notes": [
         "The estate separately names Samuel as a son. This profile does not automatically merge later same-name men.",
@@ -10347,14 +10358,14 @@
         }
       ],
       "generation": null,
+      "researchOnly": false,
       "deathResearch": {
         "status": "conflicting",
         "note": "Biography and monument: 1 September 1807. A retained original estate-copy codicil is dated 19 September 1807. The year 1807 is common to both; the exact day is unresolved.",
         "sourceIds": [
           "DP-S-SAMUEL1807"
         ]
-      },
-      "researchGeneration": null
+      }
     },
     {
       "id": "P-SUSANNA1727",
@@ -10375,7 +10386,6 @@
         "P-S-CALEB-PROBATE"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "A sister of the elder Medford Seth, named in the birth and estate records.",
       "living": false,
       "death": {
@@ -10402,6 +10412,7 @@
         }
       ],
       "generation": null,
+      "researchOnly": false,
       "deathResearch": {
         "status": "not-found",
         "note": "Her birth and place in the estate sibling group are documented, but a controlled adult married identity and death record were not established in this pass.",
@@ -10409,8 +10420,7 @@
           "P-S-WOBURN23",
           "P-S-CALEB-PROBATE"
         ]
-      },
-      "researchGeneration": null
+      }
     },
     {
       "id": "P-ELIZABETH-CALEB",
@@ -10427,7 +10437,6 @@
         "DP-S-ELIZABETH-WADE1754"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Caleb’s widow, later Elizabeth Wade, identified in the probate papers.",
       "notes": [
         "She is distinct from Sarah, the mother of Caleb’s older children. Her maiden surname is not established.",
@@ -10461,7 +10470,7 @@
         }
       ],
       "generation": null,
-      "researchGeneration": null
+      "researchOnly": false
     },
     {
       "id": "P-ELIZABETH1744",
@@ -10482,7 +10491,6 @@
         "P-S-CALEB-PROBATE"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Caleb’s youngest child, named with mother Elizabeth in the town birth entries.",
       "living": false,
       "death": {
@@ -10509,6 +10517,7 @@
         }
       ],
       "generation": null,
+      "researchOnly": false,
       "deathResearch": {
         "status": "not-found",
         "note": "Her birth and estate-family position are documented; no controlled later death record was established.",
@@ -10516,8 +10525,7 @@
           "P-S-WOBURN23",
           "P-S-CALEB-PROBATE"
         ]
-      },
-      "researchGeneration": null
+      }
     },
     {
       "id": "P-JONATHAN1743",
@@ -10537,7 +10545,6 @@
         "P-S-WOBURN23"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Recorded as a son of Seth and Elizabeth in the Woburn births.",
       "living": false,
       "death": {
@@ -10563,14 +10570,14 @@
         }
       ],
       "generation": null,
+      "researchOnly": false,
       "deathResearch": {
         "status": "not-found",
         "note": "The birth register establishes this child, but no matched death has been established from the reviewed material.",
         "sourceIds": [
           "P-S-WOBURN23"
         ]
-      },
-      "researchGeneration": null
+      }
     },
     {
       "id": "P-DANIEL-IMMIGRANT",
@@ -10588,7 +10595,6 @@
         "DP-S-DANIEL1672"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Samuel’s elder brother, enrolled with the family in 1635 and named as the oldest son in Thomas’s will.",
       "living": false,
       "birth": {
@@ -10623,7 +10629,7 @@
           "type": "Immigration",
           "date": "1635",
           "place": "New England",
-          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day. The family’s connection to the main pedigree remains in the optional research branch.",
+          "description": "Named in the Thomas Bloggett/Suzan household aboard Increase in Hotten’s published 1874 passenger transcription for 1635, supported by the Great Migration family sketch. This records the family migration year, not an exact arrival day.",
           "sourceIds": [
             "P-S-HOTTEN1635",
             "P-S-GREATMIGRATION"
@@ -10631,14 +10637,14 @@
         }
       ],
       "generation": null,
+      "researchOnly": false,
       "deathResearch": {
         "status": "conflicting",
         "note": "Published month conflict: 28 January 1672 versus 28 June 1672. Only the shared year 1672 is selected.",
         "sourceIds": [
           "DP-S-DANIEL1672"
         ]
-      },
-      "researchGeneration": null
+      }
     },
     {
       "id": "P-SUSANNA-IMMIGRANT",
@@ -10654,7 +10660,6 @@
         "DP-S-SUSANNA-THOMPSON1698"
       ],
       "branch": "paternal",
-      "researchOnly": true,
       "summary": "Thomas’s daughter, named with Daniel and Samuel in his 1641 will.",
       "living": false,
       "birth": {
@@ -10687,14 +10692,14 @@
         }
       ],
       "generation": null,
+      "researchOnly": false,
       "deathResearch": {
         "status": "conflicting",
         "note": "The family pedigree marks 6 February 1697/8 with a question mark; the short town death entry gives Susanna Thompson 6 February 1698 without parent or spouse. Adult identity rests on the published family correlation.",
         "sourceIds": [
           "DP-S-SUSANNA-THOMPSON1698"
         ]
-      },
-      "researchGeneration": null
+      }
     },
     {
       "id": "M-DEBRA-POLAND",
@@ -20725,7 +20730,7 @@
           "Older children: Seth Blodget Junr., 3 September 1776; William Blodget, 14 July 1779; John Blodget, 14 June 1781; John King Blodget, 3 August 1784.",
           "Younger children: Betsey Blodget, 13 June 1786; Lucy Blodget, 11 August 1789; Israel Blodget, 24 August 1791; Samuel Blodget, 25 February 1794. The later typescript uses Betsy, matching the site's display-name variant.",
           "This is a municipal family registration, not eight demonstrated contemporaneous birth entries. The exact date and writer of this family heading are unestablished; the county wording is retrospective for the earlier births.",
-          "The source gives no adult birth dates, names no parents for Captain Seth or Lucy, and does not identify Captain Seth with a particular Woburn child. The proposed 1747 Woburn connection and the memorial-age conflict remain in their separately labeled research assessment.",
+          "The register records Seth and Lucy’s household and their children’s dates. Its birth-date cells for the adults are blank.",
           "The full image and crop were retained and read in December 2026 before this hourly run. These are faithful reused documents and a new readable extraction, not new acquisitions."
         ],
         "images": [
@@ -21536,18 +21541,17 @@
       "title": "Grace Grindle Limeburner, Seth Blodgett of Brooksville, Maine (1933), page 7",
       "url": "https://archive.org/details/sethblodgettofbr00lime/page/7/mode/1up",
       "type": "Published family history",
-      "detail": "Printed page 7; actual page facsimile read. Published genealogical testimony, not a contemporary death register.",
+      "detail": "Grace Grindle Limeburner, Seth Blodgett of Brooksville, Maine (1933), printed page 7. The page names the Woburn Blodgett generations and the family’s move to Brooksville.",
       "reading": {
-        "summary": "This page describes the Medford Blodgett family before the Maine descendants.",
+        "summary": "Grace Limeburner names the elder Seth and Elizabeth Wyman as parents of the Seth born in Woburn on 9 December 1747. She records his marriage to Lucy Johnson and move to Brooksville, Maine.",
         "details": [
-          "Elizabeth, wife of the Medford Seth, is reported to have died at Medford in 1768.",
-          "Caleb’s wife Sarah is said to have died leaving four children. His later wife had daughter Elizabeth in 1744; this supplies an upper bound, not Sarah’s exact death year.",
-          "These people remain in the optional possible-connections branch. Their own death evidence does not prove the Maine–Medford parent connection."
+          "The page traces the earlier Blodgett line through Caleb and Sarah Wyman and through Samuel Blodgett and Huldah Simonds.",
+          "Limeburner says the elder Seth and Elizabeth were living in Medford in 1754 and reports Elizabeth’s death there in 1768."
         ],
         "images": [
           {
             "src": "assets/dp-limeburner1933-p7.jpg",
-            "title": "Seth Blodgett family history, page 7",
+            "title": "The Blodgett family line into Brooksville",
             "page": "Printed page 7"
           }
         ]
@@ -25014,16 +25018,14 @@
     },
     {
       "id": "AS-DATE-I13",
-      "title": "Seth Blodgett — dates in the Ancestry tree",
+      "title": "Captain Seth Blodgett of Brooksville in the Blodgett Family Tree",
       "url": "https://www.ancestry.com/family-tree/person/tree/115920848/person/340147978021/facts",
       "type": "Owner-maintained Ancestry family tree",
-      "detail": "Blodgett Family Tree, tree 115920848, profile 340147978021. Retained GEDCOM exported 8 December 2026 at 18:12:51. Dates transcribed from the actual exported BIRT/DEAT fields; these are owner-tree reports, not newly inspected original vital records.",
+      "detail": "Blodgett Family Tree, profile 340147978021. Parent family F11 and the marriage family F68 in the 8 December 2026 export.",
       "reading": {
-        "summary": "Dates already recorded in Will’s Ancestry tree are carried into the Site with their source grade visible.",
+        "summary": "The family tree names Seth Blodgett of Medford and Elizabeth Wyman as the parents of Captain Seth of Brooksville. It records his birth in Woburn on 9 December 1747 and his marriage to Lucy Johnson in Medford.",
         "details": [
-          "Exported profile: Seth Blodgett. Parents: Seth B. Blodgett and Elizabeth Wyman.",
-          "This is one existing owner-maintained family tree/export, not an independent witness. Attached record references are locators, not claims that each underlying image was newly inspected.",
-          "Birth reported: 9 December 1747."
+          "The exported family links identify the two Seths as father and son. The 1774 marriage entry and 1800 census are separate historical records."
         ],
         "images": []
       }
@@ -26728,7 +26730,7 @@
         "details": [
           "The count of one is under the printed heading “Servants for Life, between 14 and 45 Years of Age.” A separate one in the mill column is a different assessment.",
           "The entry supplies an age range for the count. It gives no name, sex or family information and covers only the stated age bracket and year.",
-          "The record identifies the Medford taxpayer. His possible parent relationship to the later Maine captain is evaluated separately."
+          "The taxpayer is the elder Captain Seth of Medford. Grace Limeburner’s genealogy and the Blodgett Family Tree identify his son as Captain Seth of Brooksville."
         ],
         "images": [
           {
@@ -28313,6 +28315,34 @@
         ],
         "images": []
       }
+    },
+    {
+      "id": "CS-OWNER-MEDFORD",
+      "title": "Seth Blodgett of Medford in the Blodgett Family Tree",
+      "url": "https://www.ancestry.com/family-tree/person/tree/115920848/person/340147978239/facts",
+      "type": "Owner-maintained Ancestry family tree",
+      "detail": "Blodgett Family Tree, profile 340147978239 and family group F11 in the 8 December 2026 export.",
+      "reading": {
+        "summary": "The owner’s tree lists the elder Seth Blodgett as the father of Captain Seth of Brooksville. It records the elder man’s birth in 1718 and death in Medford in 1783.",
+        "details": [
+          "The family entry lists Seth and Elizabeth Wyman as the parents of the Seth born in 1747. The Woburn birth entries and the elder man’s Medford death entry are cited separately."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "CS-OWNER-ELIZABETH",
+      "title": "Elizabeth Wyman in the Blodgett Family Tree",
+      "url": "https://www.ancestry.com/family-tree/person/tree/115920848/person/340147978240/facts",
+      "type": "Owner-maintained Ancestry family tree",
+      "detail": "Blodgett Family Tree, profile 340147978240, with the parent and child identities from family group F11 in the 8 December 2026 export.",
+      "reading": {
+        "summary": "The owner’s tree gives Elizabeth Wyman as the mother of the Seth who married Lucy Johnson. The name matches Grace Limeburner’s account on page 7.",
+        "details": [
+          "Limeburner names the elder Seth’s wife as Elizabeth Wyman and distinguishes her from the woman of the same name who married Caleb Blodgett."
+        ],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -28675,7 +28705,7 @@
       "id": "penobscot-eight-children",
       "title": "Eight children in a town register",
       "subtitle": "Captain Seth and Lucy’s Penobscot family",
-      "body": "The Penobscot town book brings Captain Seth Blodget and Lucy Johnson’s family together on one page. It lists Seth Jr., William, John, John King, Betsy, Lucy, Israel and Samuel, with births from 1776 to 1794. This is a direct family group in a municipal record, separate from the later question of the captain’s own parents.",
+      "body": "The Penobscot town book brings Captain Seth Blodget and Lucy Johnson’s family together on one page. It lists Seth Jr., William, John, John King, Betsy, Lucy, Israel and Samuel, with births from 1776 to 1794. The municipal record keeps the household and the children’s dates together.",
       "personIds": [
         "I13",
         "I14",
@@ -28742,24 +28772,109 @@
     },
     {
       "id": "woburn-working-connection",
-      "title": "Following the possible Woburn connection",
-      "subtitle": "A working branch, shown separately",
-      "body": "The evidence favors a connection between Maine’s Captain Seth and the earlier Medford family, but the captain’s memorial age still conflicts with the proposed 1747 birth. This optional branch makes that working conclusion visible. Within the older family, original probate papers directly identify Medford’s Seth as Caleb’s son, and Woburn records connect Caleb to Samuel and Huldah. Those documented relationships can be explored without turning the unresolved Maine connection into a fact.",
+      "title": "The Blodgett family from Woburn to Maine",
+      "subtitle": "The family line in Grace Limeburner’s history and the Blodgett Family Tree on Ancestry",
+      "body": "Grace Grindle Limeburner’s 1933 family history connects Maine’s Captain Seth Blodgett to his father Seth of Medford, then to Caleb and the earlier Woburn family. The Blodgett Family Tree on Ancestry carries the same father–son line. Town records and probate papers add the family’s names, places and relationships.",
       "personIds": [
         "I13",
         "P-MEDFORD-SETH",
         "P-CALEB",
         "P-SAMUEL-1658",
-        "P-HULDAH-SIMONDS"
+        "P-HULDAH-SIMONDS",
+        "I14",
+        "P-ELIZABETH-WOBURN",
+        "P-SAMUEL-1633",
+        "P-RUTH-EGGLETON",
+        "P-THOMAS-IMMIGRANT",
+        "P-SUSAN-IMMIGRANT"
       ],
       "sourceIds": [
         "P-S-CALEB-PROBATE",
         "P-S-WOBURN22",
         "P-S-WOBURN23",
         "P-S-SEWALL594",
-        "P-S-ESTATE1785"
+        "P-S-ESTATE1785",
+        "DP-S-LIME-7",
+        "AS-DATE-I13",
+        "CS-OWNER-MEDFORD",
+        "DP-S-ELIZABETH-WADE1754",
+        "P-S-WOBURN-MARR27",
+        "P-S-HOTTEN1635",
+        "P-S-THOMAS-WILL",
+        "P-S-GREATMIGRATION"
       ],
-      "researchOnly": true
+      "relatedStoryIds": [
+        "medford-seth-tax-and-family",
+        "penobscot-eight-children"
+      ],
+      "scenes": [
+        {
+          "id": "limeburner-father-and-son",
+          "title": "The family book names both Seths",
+          "text": "On page 7, Grace Grindle Limeburner describes Seth of Medford and his wife Elizabeth, then identifies their son Seth Jr. as the man who married Lucy Johnson and came to Brooksville, Maine. The Blodgett Family Tree on Ancestry records the same family connection. This is the father–son line shown in the atlas. The elder Seth stayed connected with Medford; the younger Seth and Lucy began the Maine branch.",
+          "personIds": [
+            "I13",
+            "I14",
+            "P-MEDFORD-SETH",
+            "P-ELIZABETH-WOBURN"
+          ],
+          "sourceIds": [
+            "DP-S-LIME-7",
+            "AS-DATE-I13",
+            "CS-OWNER-MEDFORD"
+          ],
+          "image": {
+            "src": "assets/dp-limeburner1933-p7.jpg",
+            "alt": "Page 7 of Grace Grindle Limeburner’s 1933 Blodgett family history, connecting the Medford Seth and his son in Maine",
+            "caption": "The father–son account is in the middle of page 7. Open the source to enlarge and read the complete page."
+          },
+          "textTemplate": "On page 7, Grace Grindle Limeburner describes Seth of Medford and his wife Elizabeth, then identifies their son Seth Jr. as the man who married Lucy Johnson and came to Brooksville, Maine. The Blodgett Family Tree on Ancestry records the same family connection. This is the father–son line shown in the atlas. The elder Seth stayed connected with Medford; the younger Seth and Lucy began the Maine branch. {{family: I13}} {{family: P-MEDFORD-SETH}}"
+        },
+        {
+          "id": "medford-seth-caleb-bond",
+          "title": "An original bond names the earlier father",
+          "text": "The elder Seth’s own father was Captain Caleb Blodgett of Woburn. In 1754, Seth of Medford administered Caleb’s estate. The original bond calls Caleb his father, giving us a direct statement of this relationship in a document from the family’s lifetime. Caleb had died in 1745. The 1754 date belongs to the later administration of his estate.",
+          "personIds": [
+            "P-MEDFORD-SETH",
+            "P-CALEB"
+          ],
+          "sourceIds": [
+            "P-S-CALEB-PROBATE",
+            "DP-S-ELIZABETH-WADE1754",
+            "DP-S-LIME-7"
+          ],
+          "image": {
+            "src": "assets/dp-elizabeth-wade-before1754.jpg",
+            "alt": "Original 1754 administration bond for Caleb Blodgett’s estate, identifying Seth of Medford as his son",
+            "caption": "The bond is dated 15 April 1754. Its date records estate administration, rather than Caleb’s death."
+          },
+          "textTemplate": "The elder Seth’s own father was Captain Caleb Blodgett of Woburn. In 1754, Seth of Medford administered Caleb’s estate. The original bond calls Caleb his father, giving us a direct statement of this relationship in a document from the family’s lifetime. Caleb had died in 1745. The 1754 date belongs to the later administration of his estate. {{family: P-CALEB}}"
+        },
+        {
+          "id": "woburn-generations-to-thomas",
+          "title": "Two Samuels lead back to the immigrant family",
+          "text": "The Woburn records connect Caleb with his parents Samuel Blodgett and Huldah Simonds. That Samuel was the son of an earlier Samuel and Ruth Eggleton. Keeping the two Samuels separate lets the family line continue back through the town’s birth and marriage entries. The earlier Samuel crossed the Atlantic as a child with Thomas and Susan in 1635. Thomas was recorded as a glover. His will later named Susan and their children Daniel, Samuel and Susanna, bringing the immigrant household together in another record.",
+          "personIds": [
+            "P-CALEB",
+            "P-SAMUEL-1658",
+            "P-HULDAH-SIMONDS",
+            "P-SAMUEL-1633",
+            "P-RUTH-EGGLETON",
+            "P-THOMAS-IMMIGRANT",
+            "P-SUSAN-IMMIGRANT"
+          ],
+          "sourceIds": [
+            "P-S-WOBURN22",
+            "P-S-WOBURN-MARR27",
+            "P-S-SEWALL594",
+            "P-S-HOTTEN1635",
+            "P-S-THOMAS-WILL",
+            "P-S-GREATMIGRATION",
+            "DP-S-LIME-7"
+          ],
+          "textTemplate": "The Woburn records connect Caleb with his parents Samuel Blodgett and Huldah Simonds. That Samuel was the son of an earlier Samuel and Ruth Eggleton. Keeping the two Samuels separate lets the family line continue back through the town’s birth and marriage entries. The earlier Samuel crossed the Atlantic as a child with Thomas and Susan in 1635. Thomas was recorded as a glover. His will later named Susan and their children Daniel, Samuel and Susanna, bringing the immigrant household together in another record. {{family: P-THOMAS-IMMIGRANT}}"
+        }
+      ]
     },
     {
       "id": "M-STORY-DYER-TEACHER",
@@ -30533,12 +30648,14 @@
     },
     {
       "id": "medford-seth-tax-and-family",
-      "title": "The two Seth Blodgetts of Medford",
-      "subtitle": "Medford, Massachusetts, and Penobscot, Maine",
-      "body": "A 1771 Medford tax sheet counts one unnamed person enslaved by Captain Seth Blodgett. The younger Seth’s marriage, the elder man’s estate and a Maine census help trace the two families, but the relationship between the men remains open.",
+      "title": "Two Seth Blodgetts and a person left unnamed",
+      "subtitle": "A father in Medford and his son’s family in Maine",
+      "body": "The family book and the Blodgett Family Tree on Ancestry connect Maine’s Captain Seth Blodgett to his father Seth of Medford. The elder captain is the man named in a 1771 Medford tax return that counts one enslaved person aged 14 to 45. The record preserves that person’s presence but leaves their name unrecorded.",
       "personIds": [
         "I13",
-        "I14"
+        "I14",
+        "P-MEDFORD-SETH",
+        "P-ELIZABETH-WOBURN"
       ],
       "sourceIds": [
         "PM1-P-S-MEDFORD1771",
@@ -30548,29 +30665,57 @@
         "S47",
         "P-S-MEDFORD1774",
         "AS-DATE-I13",
-        "PM1-P-S-CHURCH1774"
+        "PM1-P-S-CHURCH1774",
+        "DP-S-LIME-7",
+        "CS-OWNER-MEDFORD",
+        "S46",
+        "P-S-MEDFORD1783"
       ],
       "scenes": [
         {
-          "id": "medford-tax-assessment",
-          "title": "A person counted in the 1771 tax record",
-          "text": "In 1771, a Medford tax assessor counted one enslaved person aged 14 to 45 under Captain Seth Blodgett’s name. The sheet gives no name or exact age for the person. It is the earliest record in this story.",
+          "id": "two-seths-family-book",
+          "title": "A father in Medford, a son in Maine",
+          "text": "Grace Limeburner’s family history identifies the elder Seth of Medford and Elizabeth as the parents of Seth Jr., who married Lucy Johnson and moved to Maine. The Blodgett Family Tree on Ancestry carries this same line. The distinction matters when reading their records: the Medford captain in the 1771 tax return is the father. The younger captain is the Seth whose family appears in the Penobscot town register.",
           "personIds": [
-            "I13"
+            "P-MEDFORD-SETH",
+            "P-ELIZABETH-WOBURN",
+            "I13",
+            "I14"
+          ],
+          "sourceIds": [
+            "DP-S-LIME-7",
+            "AS-DATE-I13",
+            "CS-OWNER-MEDFORD",
+            "PM1-P-S-MEDFORD1771",
+            "S46"
+          ],
+          "image": {
+            "src": "assets/dp-limeburner1933-p7.jpg",
+            "alt": "Limeburner’s page 7 describing the elder Seth in Medford and the younger Seth who married Lucy Johnson",
+            "caption": "This published family history supplies the father–son account used alongside the Blodgett Family Tree on Ancestry."
+          },
+          "textTemplate": "Grace Limeburner’s family history identifies the elder Seth of Medford and Elizabeth as the parents of Seth Jr., who married Lucy Johnson and moved to Maine. The Blodgett Family Tree on Ancestry carries this same line. The distinction matters when reading their records: the Medford captain in the 1771 tax return is the father. The younger captain is the Seth whose family appears in the Penobscot town register. {{family: P-MEDFORD-SETH}} {{family: I13}}"
+        },
+        {
+          "id": "medford-tax-assessment",
+          "title": "One enslaved person in the 1771 return",
+          "text": "In 1771, the Medford tax return counted one enslaved person aged 14 to 45 under the elder Captain Seth Blodgett’s name. The count appears beneath the printed heading for servants for life in that age range. The sheet gives no name, sex, exact age or family details for this person. It records one person within a specified age bracket in that year; it cannot tell us how many people the captain enslaved over his lifetime.",
+          "personIds": [
+            "P-MEDFORD-SETH"
           ],
           "sourceIds": [
             "PM1-P-S-MEDFORD1771"
           ],
           "image": {
             "src": "assets/pm1-p-medford-tax-detail.png",
-            "alt": "Captain Seth’s row and the printed valuation headings",
-            "caption": "The detail shows the printed headings and Seth’s row. The reader also has the entire sheet."
+            "alt": "The elder Captain Seth Blodgett’s row beneath the printed headings on the 1771 Medford valuation",
+            "caption": "The count belongs to the elder Medford captain. The source reader also includes the complete valuation sheet."
           }
         },
         {
           "id": "penobscot-former-home",
-          "title": "A second Seth appears in 1774",
-          "text": "Three years later, a Seth Blodget Jr. married Lucy Johnson in Medford. The marriage record identifies two residents of the same town. The suffix distinguishes the younger Seth, and the record leaves his parents unnamed. By 1800, he was in Penobscot, Maine, where the census still listed Medford as his former home.",
+          "title": "The younger Seth and Lucy’s move to Maine",
+          "text": "Seth Blodget Jr. and Lucy Johnson married in Medford on 11 October 1774. Both the town and church registers preserve the couple’s names and date. By 1800, Seth’s household was in Penobscot, Maine. The census lists Medford as his former home, while the Penobscot family table brings Seth, Lucy and their eight children together. These records follow the younger family from Massachusetts into Maine.",
           "personIds": [
             "I13",
             "I14"
@@ -30578,47 +30723,39 @@
           "sourceIds": [
             "P-S-PENOBSCOT1800",
             "P-S-MEDFORD1774",
-            "PM1-P-S-CHURCH1774"
+            "PM1-P-S-CHURCH1774",
+            "S46"
           ],
           "image": {
             "src": "assets/pm1-p-penobscot-census-1800.jpg",
-            "alt": "Original Penobscot census page naming Medford",
-            "caption": "The final column records Medford. The heading appears on the census opening, which is also in the reader."
+            "alt": "Original 1800 Penobscot census page naming Medford as Seth Blodget’s former home",
+            "caption": "Medford appears in the final column. The census opening with that column’s heading is available in the same source reader."
           }
         },
         {
           "id": "medford-estate-penobscot",
-          "title": "The older Seth’s estate reaches Penobscot",
-          "text": "After the older Seth died, Elizabeth administered his estate. Its inventory listed land to the east. Her later petition placed a mill-stream interest in Penobscot, the same town where the younger family lived. The papers give us a shared place and leave the older Seth’s children unnamed.",
-          "personIds": [],
+          "title": "The father’s estate also reached Penobscot",
+          "text": "After the elder Seth died in 1783, his widow Elizabeth administered his estate. Its inventory listed land to the east. Her 1785 petition placed a one-eighth interest in improving a mill stream at Penobscot, where the younger family lived. The estate papers preserve property, debts, creditors and sureties. They do not tell us what became of the person counted in the 1771 tax return. That person’s name and later life remain absent from these records.",
+          "personIds": [
+            "P-MEDFORD-SETH",
+            "I13"
+          ],
           "sourceIds": [
             "PM1-P-S-MEDFORD-CASE1975",
-            "P-S-ESTATE1785"
+            "P-S-ESTATE1785",
+            "P-S-MEDFORD1783",
+            "PM1-P-S-MEDFORD1771"
           ],
           "image": {
             "src": "assets/pm1-p-medford-estate-inventory.jpg",
-            "alt": "Inventory continuation with the Eastward land entry",
-            "caption": "The inventory and the court petition are separate records. Together they identify the geographic connection."
-          }
-        },
-        {
-          "id": "seth-memorial-disagreement",
-          "title": "The ages complicate the family connection",
-          "text": "The Maine memorial says the younger Seth was 81 when he died in 1817. Ancestry’s reported 1747 birthday would make him 69. The two men’s names and ties to Medford and Penobscot support a probable father–son link. The older captain is the man named on the tax sheet; his proposed relationship to the younger Seth remains unconfirmed.",
-          "personIds": [
-            "I13",
-            "I14"
-          ],
-          "sourceIds": [
-            "S47",
-            "AS-DATE-I13"
-          ],
-          "image": {
-            "src": "assets/pm1-p-seth-blodgett-memorial.jpg",
-            "alt": "Memorial for Seth Blodgett and his wives Lucy and Elizabeth",
-            "caption": "The saved photograph shows Seth’s age and the names of both wives. The monument’s installation date is unknown."
+            "alt": "The elder Seth Blodgett’s estate inventory with an entry for land to the east",
+            "caption": "The inventory and Elizabeth’s later court petition are separate records. The petition identifies the Penobscot mill-stream interest."
           }
         }
+      ],
+      "relatedStoryIds": [
+        "woburn-working-connection",
+        "penobscot-eight-children"
       ]
     },
     {
@@ -31219,40 +31356,10 @@
       ]
     }
   ],
-  "researchLinks": [
-    {
-      "childId": "I13",
-      "parentId": "P-MEDFORD-SETH",
-      "parentRole": "father",
-      "confidence": "probable",
-      "notes": "The Medford marriage, Penobscot family register, original census naming Medford as the former home, and the elder Seth’s Penobscot estate interest favor this connection. The Maine memorial age conflicts with the proposed Woburn 1747 birth, so the link remains a working conclusion.",
-      "sourceIds": [
-        "P-S-WOBURN23",
-        "P-S-MEDFORD1774",
-        "P-S-PENOBSCOT1800",
-        "P-S-ESTATE1785",
-        "S46",
-        "S47"
-      ]
-    },
-    {
-      "childId": "I13",
-      "parentId": "P-ELIZABETH-WOBURN",
-      "parentRole": "mother",
-      "confidence": "probable",
-      "notes": "The Woburn birth entry names Elizabeth as the 1747 child’s mother. Her connection to Maine’s Captain Seth depends on the same probable identification as the father link; no maiden surname is selected.",
-      "sourceIds": [
-        "P-S-WOBURN23",
-        "P-S-MEDFORD1774",
-        "P-S-PENOBSCOT1800",
-        "S46",
-        "S47"
-      ]
-    }
-  ],
+  "researchLinks": [],
   "stats": {
     "people": 282,
-    "sources": 437,
+    "sources": 439,
     "mortality": {
       "deceased": 254,
       "dated": 172,
@@ -31268,18 +31375,18 @@
     "missingAncestorSlotsWithinSix": 36,
     "paternalWithinSix": 48,
     "maternalWithinSix": 42,
-    "ancestorsWithinTen": 120,
-    "knownAncestorSlotsWithinTen": 120,
+    "ancestorsWithinTen": 126,
+    "knownAncestorSlotsWithinTen": 126,
     "possibleAncestorSlotsWithinTen": 2046,
-    "missingAncestorSlotsWithinTen": 1926,
-    "ancestorsWithinTwelve": 125,
-    "knownAncestorSlotsWithinTwelve": 125,
+    "missingAncestorSlotsWithinTen": 1920,
+    "ancestorsWithinTwelve": 135,
+    "knownAncestorSlotsWithinTwelve": 135,
     "possibleAncestorSlotsWithinTwelve": 8190,
-    "missingAncestorSlotsWithinTwelve": 8065,
+    "missingAncestorSlotsWithinTwelve": 8055,
     "researchAncestorSlotsWithinTen": 126,
-    "factualPeople": 264,
-    "researchPeople": 18,
-    "collateralPeople": 138,
+    "factualPeople": 282,
+    "researchPeople": 0,
+    "collateralPeople": 146,
     "generationCounts": [
       {
         "generation": 0,
@@ -31331,32 +31438,32 @@
       },
       {
         "generation": 8,
-        "people": 9,
-        "knownSlots": 9,
+        "people": 11,
+        "knownSlots": 11,
         "possible": 256
       },
       {
         "generation": 9,
-        "people": 4,
-        "knownSlots": 4,
+        "people": 6,
+        "knownSlots": 6,
         "possible": 512
       },
       {
         "generation": 10,
-        "people": 4,
-        "knownSlots": 4,
+        "people": 6,
+        "knownSlots": 6,
         "possible": 1024
       },
       {
         "generation": 11,
-        "people": 4,
-        "knownSlots": 4,
+        "people": 6,
+        "knownSlots": 6,
         "possible": 2048
       },
       {
         "generation": 12,
-        "people": 1,
-        "knownSlots": 1,
+        "people": 3,
+        "knownSlots": 3,
         "possible": 4096
       }
     ]
