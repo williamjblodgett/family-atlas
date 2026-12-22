@@ -1500,3 +1500,232 @@ body.reader-open {overflow:hidden}
   font: 600 .875rem/1.25 var(--sans);
 }
 .profile-hero > .person-markers { margin: 9px 0 2px; }
+
+/* The atlas masthead, illustrated view headers and compact browsing controls. */
+:root {
+  --navy: #071e37;
+  --atlas-ink: #101d30;
+  --atlas-line: #afbdcc;
+  --atlas-gold: #f8c536;
+  --atlas-blue: #c9e2f5;
+  --map-water: #b9d9ed;
+  --forest: #193c5e;
+  --forest-light: #eaf2f8;
+  --line: #dbe3eb;
+}
+body { background: #fff; }
+.sidebar { background: var(--navy); color: #fff; border-color: var(--navy); }
+.sidebar .brand-mark { color: #fff; }
+.sidebar .brand-type, .masthead-home, .atlas-hero h2 { font-family: Georgia, "Times New Roman", serif; }
+.sidebar .nav-item { color: #fff; }
+.sidebar .nav-item[aria-current="page"] { color: var(--atlas-gold); background: #ffffff12; }
+.masthead { display: none; }
+.atlas-hero {
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(160px, 19vw, 270px);
+  margin: 0 0 16px;
+  padding: clamp(19px, 3vw, 35px);
+  border-radius: 10px;
+  color: white;
+  background-color: var(--navy);
+  background-image: linear-gradient(180deg, #05173115 20%, #03192ad9 100%), var(--hero-pattern);
+  background-size: cover;
+  background-position: center;
+}
+.atlas-hero-people { --hero-pattern: url("assets/atlas-hero-people.jpg"); }
+.atlas-hero-places { --hero-pattern: url("assets/atlas-hero-places.jpg"); }
+.atlas-hero-stories { --hero-pattern: url("assets/atlas-hero-stories.jpg"); }
+.atlas-hero h2 {
+  margin: 0;
+  font-size: clamp(2.55rem, 5vw, 4.1rem);
+  line-height: 1.04;
+  letter-spacing: -.037em;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 2px 9px #00142790;
+}
+body:is([data-view="people"], [data-view="places"], [data-view="stories"]) .welcome { display: none; }
+.atlas-search,
+.story-filter-bar .atlas-search {
+  display: flex;
+  position: relative;
+  align-items: center;
+  min-width: 0;
+  flex: 1 1 100%;
+  width: 100%;
+  margin: 0 0 10px;
+}
+.atlas-search > svg {
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  left: 13px;
+  color: var(--atlas-ink);
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+.atlas-search input,
+.story-filter-bar .atlas-search input {
+  width: 100%;
+  min-height: 45px;
+  font: 600 1rem/1.2 var(--sans);
+  padding: 8px 13px 8px 44px;
+  border: 1px solid var(--atlas-line);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--atlas-ink);
+}
+.atlas-search input::placeholder { color: #48566a; opacity: 1; }
+#people-identity { margin: 4px 0 8px; }
+#people-identity #identity-picker {
+  max-width: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+#people-identity .identity-picker-label { font-size: 1rem; margin: 0; }
+#people-identity .identity-input-wrap { width: min(100%, 265px); flex: 0 1 56%; border-color: var(--atlas-line); }
+.directory-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 10px 0 0; border-bottom: 1px solid var(--atlas-line); }
+.directory-heading h3, .places-view .places-detail h3 {
+  margin: 0 0 7px;
+  font: 700 clamp(1.45rem, 2.5vw, 2rem)/1.15 Georgia, serif;
+  letter-spacing: -.025em;
+  color: var(--atlas-ink);
+}
+.directory-heading .people-count { color: #4c5c72; }
+#people-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 22px; }
+#people-list > .directory-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  min-width: 0;
+  min-height: 66px;
+  width: 100%;
+  gap: 12px;
+  padding: 9px 28px 9px 7px;
+  position: relative;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 1px solid #d3dae3;
+  box-shadow: none;
+  background: white;
+}
+#people-list > .directory-card:hover { background: #f1f7fc; }
+#people-list > .directory-card::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-block-start: 2px solid var(--atlas-ink);
+  border-inline-end: 2px solid var(--atlas-ink);
+  transform: translateY(-50%) rotate(45deg);
+}
+#people-list .directory-avatar {
+  width: 47px;
+  height: 47px;
+  margin: 0;
+  flex: none;
+  background: var(--atlas-blue);
+  color: var(--navy);
+  font: 700 1.38rem Georgia, serif;
+}
+#people-list .directory-info { min-width: 0; }
+#people-list .directory-info > strong { font: 700 clamp(1.13rem, 2.2vw, 1.42rem)/1.13 Georgia, serif; color: var(--atlas-ink); }
+#people-list .directory-info > span { color: #26394e; font-size: .96rem; line-height: 1.25; }
+#people-list .directory-info .directory-dates,
+#people-list .directory-info .person-place { font-size: .8rem; margin-top: 2px; color: #57677a; }
+.atlas-options { margin: 7px 0 10px; color: #344b66; }
+.atlas-options > summary { width: fit-content; min-height: 40px; padding: 10px 1px; cursor: pointer; font-weight: 650; font-size: .92rem; }
+.atlas-options .people-scope { width: fit-content; flex-wrap: wrap; }
+#stories-browse .story-filter-bar { gap: 0 12px; padding: 0; margin: 0 0 12px; border: 0; }
+#stories-browse .story-viewer { display: none; }
+#stories-browse .story-count { color: #51617a; }
+#stories-grid { gap: 20px; }
+#stories-grid .story-card { border: 1px solid #dbe2e9; background: white; padding: 0; border-radius: 9px; overflow: hidden; box-shadow: none; }
+.story-options { margin: 0; }
+.story-options > summary { min-height: 30px; padding: 5px 1px; }
+body:is([data-view="people"], [data-view="places"], [data-view="stories"]) .view { animation: none; }
+#stories-grid .story-card .story-image { margin: 0; padding: 0; height: auto; width: 100%; border: 0; border-radius: 0; background: #f1f2f3; }
+#stories-grid .story-card .story-image img { display: block; width: 100%; height: auto; aspect-ratio: 2.05; object-fit: cover; }
+#stories-grid .story-card:first-child .story-image img[src$="atlas-waldoboro-postcard.jpg"] { filter: grayscale(1); }
+#stories-grid .story-body { padding: 16px; background: white; }
+#stories-grid .story-body h3 { color: var(--atlas-ink); font: 700 clamp(1.64rem, 3vw, 2.4rem)/1.04 Georgia, serif; letter-spacing: -.035em; margin: 3px 0 8px; }
+#stories-grid .story-body > .eyebrow { color: #245587; font-size: .79rem; font-weight: 750; letter-spacing: .075em; text-transform: uppercase; margin: 0; }
+#stories-grid .story-body > p:not(.eyebrow) { color: var(--atlas-ink); line-height: 1.4; font-size: 1rem; margin: 0 0 14px; }
+#stories-grid .story-read-button, .places-view .places-family-toggle {
+  color: white;
+  background: var(--navy);
+  border-color: var(--navy);
+  width: 100%;
+  min-height: 46px;
+  justify-content: center;
+  font: 700 1.23rem/1.2 Georgia, serif;
+  margin: auto 0 0;
+}
+.atlas-hero + .places-loading { margin-top: 12px; }
+.places-view.places-view .places-map { height: clamp(290px, 44vw, 535px); min-height: 0; background: var(--map-water); }
+.places-view.places-view .places-map-wrap { background: var(--map-water); border: 1px solid #c1d4e2; border-radius: 8px; }
+.places-view .places-detail { color: var(--atlas-ink); }
+.places-view .places-records[hidden] { display: none; }
+.places-view .places-marker.places-marker { background: transparent; border: 0; box-shadow: none; }
+.places-view .places-marker .places-marker-count {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  background: #185489;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  font-size: .8rem;
+  box-shadow: 0 2px 5px #071e3760;
+}
+.places-view .places-marker.is-active .places-marker-count { background: var(--navy); outline: solid 2px var(--atlas-gold); }
+@media (max-width: 760px) {
+  :root { --dock-clearance: env(safe-area-inset-bottom, 0px); --dock-height: calc(66px + var(--dock-clearance)); }
+  :root[data-sites-host] { --dock-clearance: calc(56px + env(safe-area-inset-bottom, 0px)); }
+  .sidebar { padding: 0 4px var(--dock-clearance); }
+  .primary-nav { height: 65px; gap: 1px; }
+  .sidebar .primary-nav .nav-item { min-height: 65px; color: white; background: var(--navy); position: relative; border-radius: 0; font-size: clamp(.73rem, 3.6vw, .87rem); }
+  .sidebar .primary-nav .nav-item[aria-current="page"] { color: var(--atlas-gold); background: var(--navy); }
+  .sidebar .primary-nav .nav-item[aria-current="page"]::before { content: ""; position: absolute; height: 4px; inset: 3px 8px auto; border-radius: 8px; background: currentColor; }
+  .primary-nav .nav-item svg { width: 23px; height: 23px; }
+  .topbar { display: block; top: 0; height: auto; min-height: 0; padding: 0; border: 0; background: var(--navy); }
+  .masthead { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 56px; color: white; padding: env(safe-area-inset-top, 0px) 15px 0; }
+  .masthead-home { display: flex; align-items: center; gap: 7px; color: white; text-decoration: none; font-weight: 700; font-size: clamp(1.16rem, 5.5vw, 1.5rem); }
+  .masthead-home svg { width: 29px; height: 31px; flex: none; }
+  .masthead-search { display: grid; place-items: center; flex: none; color: white; border: 0; border-radius: 6px; background: transparent; width: 44px; height: 44px; }
+  .masthead-search svg { width: 26px; height: 26px; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+  #atlas-tools { background: #fff; padding: 0 14px; position: relative; gap: 9px; }
+  #atlas-tools:has(.identity-picker) { padding-block: 6px; }
+  body:is([data-view="places"], [data-view="stories"], [data-view="archive"]) #atlas-tools:not(.search-open) { display: none; }
+  body:is([data-view="places"], [data-view="stories"], [data-view="archive"]) #atlas-tools .identity-picker { display: none; }
+  #atlas-global-search { display: none; }
+  #atlas-tools.search-open #atlas-global-search { display: block; margin: 6px 0; }
+  #atlas-tools.search-open { flex-wrap: wrap; }
+  #atlas-global-search input { padding-left: 36px; }
+  #atlas-global-search > .search-icon { left: 10px; top: auto; bottom: 12px; }
+  .global-search-wrap .global-search-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .main-content { padding: 12px 15px calc(var(--dock-height) + 18px); }
+  .atlas-hero { margin: -12px -15px 12px; min-height: 148px; padding: 16px 17px; border-radius: 0; }
+  .atlas-hero h2 { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+  #people-list, #stories-grid { grid-template-columns: 1fr; }
+  #people-list .directory-avatar { width: 43px; height: 43px; }
+  #stories-grid .story-card { border: 0; border-radius: 7px; border-bottom: 1px solid #dbe2e9; }
+  #stories-grid .story-body { padding: 10px 1px 16px; }
+  #stories-browse .story-count { font-size: .83rem; margin-left: auto; }
+  #stories-browse .story-filter-bar { margin-bottom: 8px; }
+  #stories-browse .atlas-search { margin-bottom: 1px; }
+  .places-view .places-options { margin: 0 0 6px; }
+  .places-view .places-options > summary { min-height: 32px; padding-block: 5px; }
+  .places-view.places-view .places-map { height: clamp(230px, 64vw, 330px); }
+  .places-view .places-layout { grid-template-columns: 1fr; gap: 13px; }
+  .places-view .places-list-panel { border: 0; box-shadow: none; padding: 0; }
+}

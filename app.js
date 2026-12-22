@@ -4,6 +4,7 @@ import { personalizeStory, storyConnectionSentence } from './story-perspective.j
 
 const $ = id => document.getElementById(id);
 const views = ['tree', 'people', 'places', 'archive', 'stories'];
+if (location.hostname.endsWith('.chatgpt.site')) document.documentElement.dataset.sitesHost = '';
 const h = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const asset = value => /^assets\/[a-zA-Z0-9_./-]+$/.test(value || '') && !value.includes('..') ? value : '';
 const readSaved = () => { try { return JSON.parse(localStorage.getItem('family-atlas-view') || '{}'); } catch { return {}; } };
@@ -132,6 +133,10 @@ function setView(view, { push = true } = {}) {
   const previousView = state.view;
   state.view = views.includes(view) ? view : 'tree';
   document.body.dataset.view = state.view;
+  const identity = $('identity-picker');
+  const identitySlot = $(state.view === 'people' ? 'people-identity' : 'atlas-tools');
+  if (identity.parentElement !== identitySlot) identitySlot.append(identity);
+  setMastheadSearch(false);
   if (!$('person-panel').hidden) closePerson();
   for (const section of views) $('view-' + section).hidden = section !== state.view;
   document.querySelectorAll('[data-view]').forEach(button => { const active = button.dataset.view === state.view; button.classList.toggle('is-active', active); button.setAttribute('aria-current', active ? 'page' : 'false'); });
@@ -298,6 +303,9 @@ function personButton(person, className = 'directory-card', context = '') {
 function renderPeople() {
   const direct = ancestors(people, state.viewerId, 20);
   const found = searchPeople(people, $('people-filter').value).filter(person => state.peopleScope === 'all' || (state.peopleScope === 'ancestors' ? person.id !== state.viewerId && direct.has(person.id) : !direct.has(person.id))).filter(person => state.lifeFilter === 'all' || (state.lifeFilter === 'living' ? person.living : state.lifeFilter === 'unknown' ? person.lifeStatus === 'unknown' : state.lifeFilter === 'deceased' ? person.lifeStatus === 'deceased' : person.lifeStatus === 'deceased' && deathPrecision(person) === state.lifeFilter));
+  $('people-list-title').textContent = $('people-filter').value.trim() ? 'Matching relatives' : 'Family members';
+  const viewerIndex = found.findIndex(person => person.id === state.viewerId);
+  if (viewerIndex > 0) found.unshift(...found.splice(viewerIndex, 1));
   const coverage = mortalitySummary(people);
   $('death-coverage').textContent = `${coverage.deceased} deceased relatives: ${coverage.dated} have a recorded death year or date, ${coverage.bounded} have a range or bound, and ${coverage.missing} still need a death year.`;
   document.querySelectorAll('[data-people-scope]').forEach(button => { const active = button.dataset.peopleScope === state.peopleScope; button.classList.toggle('is-active', active); button.setAttribute('aria-pressed', String(active)); });
@@ -374,6 +382,10 @@ function renderStories() {
     return [story.title, story.subtitle, personalizeStory(story.bodyTemplate || story.body, storyConnection), ...names, ...pages]
       .join(' ').toLocaleLowerCase().includes(needle);
   }).sort((a,b)=>storyDistance(a)-storyDistance(b));
+  if (!needle && storyState.branch === 'both') {
+    const feature = found.findIndex(story => story.id === 'carol-bill-family');
+    if (feature > 0) found.unshift(...found.splice(feature, 1));
+  }
   $('story-filter').value = storyState.query;
   $('story-viewer').textContent = `Showing stories closest to ${nameOf(people.get(state.viewerId))} first.`;
   $('story-count').textContent = `${found.length} ${found.length === 1 ? 'story' : 'stories'}`;
@@ -383,10 +395,15 @@ function renderStories() {
     const illustration = scenes.map(storyPicture).find(Boolean);
     const primary = (story.personIds || []).map(id=>people.get(id)).find(Boolean);
     const fallback = !illustration && primary && media.find(item=>item.personIds?.includes(primary.id) && story.sourceIds?.includes(item.sourceId) && asset(item.src));
-    const picture = illustration || (fallback ? {src:fallback.src,alt:fallback.title} : null);
+    const picture = story.id === 'carol-bill-family'
+      ? {src:'assets/atlas-waldoboro-postcard.jpg',alt:'Friendship Street, Waldoboro, circa 1920. Public-domain postcard via Wikimedia Commons.'}
+      : illustration || (fallback ? {src:fallback.src,alt:fallback.title} : null);
     const copy = personalizeStory(story.bodyTemplate || story.body || scenes[0]?.textTemplate || scenes[0]?.text, storyConnection);
-    const excerpt = copy.length > 240 ? copy.slice(0,237).replace(/\s+\S*$/,'') + '…' : copy;
-    return `<article class="story-card${picture ? ' has-illustration' : ''}">${picture ? `<button type="button" class="story-image" data-story="${h(story.id)}" aria-label="Read story: ${h(story.title)}"><img src="${h(asset(picture.src))}" alt="${h(picture.alt)}" loading="lazy"><span class="story-image-caption">${h(picture.alt)}</span></button>` : `<div class="story-symbol" aria-hidden="true">${icon('book')}</div>`}<div class="story-body">${story.subtitle ? `<p class="eyebrow">${h(story.subtitle)}</p>` : ''}<h3>${h(story.title)}</h3>${primary ? `<p class="story-relationship">${h(nameOf(primary))} · ${h(relationship(primary.id))}</p>` : ''}${story.researchOnly ? '<span class="research-badge">Possible connection</span>' : ''}<p>${h(excerpt)}</p><button type="button" class="primary-button story-read-button" data-story="${h(story.id)}">Read story<span>${scenes.length > 1 ? `${scenes.length} pages` : 'Short read'}</span></button>${storyPeopleMarkup(story.personIds?.slice(0,3))}</div></article>`;
+    const excerpt = story.id === 'carol-bill-family'
+      ? 'Carol Ann Ahearn and William Blodgett made their home in Waldoboro, Maine.'
+      : copy.length > 200 ? copy.slice(0,197).replace(/\s+\S*$/,'') + '…' : copy;
+    const topic = story.id === 'carol-bill-family' ? 'Waldoboro, Maine' : story.subtitle;
+    return `<article class="story-card${picture ? ' has-illustration' : ''}">${picture ? `<button type="button" class="story-image" data-story="${h(story.id)}" aria-label="Read story: ${h(story.title)}"><img src="${h(asset(picture.src))}" alt="${h(picture.alt)}" loading="lazy"></button>` : ''}<div class="story-body">${topic ? `<p class="eyebrow">${h(topic)}</p>` : ''}<h3>${h(story.title)}</h3>${story.researchOnly ? '<span class="research-badge">Possible connection</span>' : ''}<p>${h(excerpt)}</p><button type="button" class="primary-button story-read-button" data-story="${h(story.id)}">Read story</button></div></article>`;
   }).join('') || '<div class="empty-state"><h3>No stories match this search</h3><p>Try another name or include both sides of the family.</p><button type="button" class="secondary-button" data-reset-stories>Show all stories</button></div>';
 }
 function storySceneMarkup(scene, index, total) {
@@ -551,8 +568,22 @@ function closeSearch() {
   $('search-results').hidden = true; $('global-search').setAttribute('aria-expanded', 'false'); $('global-search').removeAttribute('aria-activedescendant');
 }
 
+function setMastheadSearch(open) {
+  const button = document.querySelector('.masthead-search');
+  button.setAttribute('aria-expanded', String(open));
+  $('atlas-tools').classList.toggle('search-open', open);
+  if (open) $('global-search').focus();
+  else closeSearch();
+}
+
 function bindEvents() {
-  document.querySelector('.brand').addEventListener('click', event => { event.preventDefault(); focusPerson(state.viewerId); });
+  document.querySelectorAll('[data-home-view]').forEach(link => link.addEventListener('click', event => {
+    event.preventDefault();
+    focusPerson(state.viewerId);
+  }));
+  document.querySelector('.masthead-search').addEventListener('click', event => {
+    setMastheadSearch(event.currentTarget.getAttribute('aria-expanded') !== 'true');
+  });
   document.addEventListener('click', async event => {
     const button = event.target.closest('button, a[data-home-view]');
     if (!button) return;
@@ -687,7 +718,10 @@ function bindEvents() {
   document.addEventListener('click', event => { if (!event.target.closest('#global-search, #search-results')) closeSearch(); if (!event.target.closest('#identity-picker') && !$('identity-suggestions').hidden) closeIdentity(); });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape') { closeSearch(); if (!$('media-dialog').open && !$('person-panel').hidden) closePerson(); }
-    if (event.key === '/' && !event.ctrlKey && !event.metaKey && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) { event.preventDefault(); $('global-search').focus(); }
+    if (event.key === '/' && !event.ctrlKey && !event.metaKey && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) {
+      event.preventDefault();
+      setMastheadSearch(true);
+    }
     if (event.key === 'Tab' && !$('person-panel').hidden && !$('media-dialog').open) {
       const buttons = [...$('person-panel').querySelectorAll('button, a[href], input, summary')].filter(el => !el.hidden && el.getClientRects().length && !el.disabled);
       const first = buttons[0], last = buttons.at(-1);

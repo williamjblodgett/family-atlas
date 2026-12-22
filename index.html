@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#203f36">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071e37">
   <meta name="description" content="A family atlas. Explore family connections, twelve generations of roots, life stories, photographs and original records.">
   <title>Blodgett &amp; Poland | Family Atlas</title>
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
@@ -16,7 +16,7 @@
     <aside class="sidebar" aria-label="Family Atlas navigation">
       <a class="brand" href="#tree" data-home-view aria-label="Family Atlas home">
         <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 44" fill="none"><path d="M20 39V20M20 30 9 20M20 22 30 12M20 15 13 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 20C2 19 2 11 3 8c7 0 11 6 6 12ZM30 12c-1-7 5-10 9-10 0 7-3 12-9 10ZM13 8C7 8 8 2 9 1c5 0 8 4 4 7Z" fill="currentColor"/></svg></span>
-        <span class="brand-type">Family Atlas</span>
+        <span class="brand-type">Our Family Atlas</span>
       </a>
       <div class="sidebar-rule"></div>
       <nav class="primary-nav" aria-label="Explore">
@@ -33,8 +33,12 @@
 
     <div class="workspace">
       <header class="topbar">
-        <div class="topbar-actions">
-          <div class="global-search-wrap">
+        <div class="masthead">
+          <a href="#tree" class="masthead-home" data-home-view><svg viewBox="0 0 32 34" aria-hidden="true"><path d="M3 31C11 22 17 14 24 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M9 24C3 21 4 15 7 12c3 4 4 8 2 12Zm6-7c-5-3-3-9 0-12 2 4 3 8 0 12Zm7-8c0-5 3-8 8-9-1 5-4 8-8 9ZM11 23c4-6 10-7 15-6-3 5-9 8-15 6Zm7-9c3-5 8-6 13-5-3 5-8 7-13 5Z" fill="currentColor"/></svg><span>Our Family Atlas</span></a>
+          <button class="masthead-search" type="button" aria-label="Find a relative" aria-expanded="false" aria-controls="atlas-global-search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+        </div>
+        <div class="topbar-actions" id="atlas-tools">
+          <div class="global-search-wrap" id="atlas-global-search">
             <label class="global-search-label" for="global-search">Find a relative</label>
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
             <input id="global-search" type="search" placeholder="Search names" autocomplete="off" aria-controls="search-results" aria-label="Find someone in the family">
@@ -102,9 +106,14 @@
         </section>
 
         <section id="view-people" class="view" aria-labelledby="people-title" hidden>
-          <div class="section-heading"><div><h2 id="people-title">People</h2></div></div>
-          <div class="view-filter-bar"><div class="input-with-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="people-filter">Filter family members</label><input id="people-filter" type="search" placeholder="Search names or places…" autocomplete="off"></div><div class="people-scope" role="group" aria-label="Which family members to show"><button type="button" data-people-scope="all" class="is-active" aria-pressed="true">Everyone</button><button type="button" data-people-scope="ancestors" aria-pressed="false">Ancestors</button><button type="button" data-people-scope="relatives" aria-pressed="false">Relatives</button></div><span id="people-count" class="people-count" aria-live="polite"></span></div>
-          <div class="death-filter-row"><div class="death-filter"><label for="people-life-filter">Life details</label><div class="select-wrap"><select id="people-life-filter"><option value="all">Everyone</option><option value="deceased">Deceased relatives</option><option value="missing">Death year not found</option><option value="bounded">Death date range or bound</option><option value="living">Known living</option><option value="unknown">Life status not confirmed</option></select><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></div></div><p id="death-coverage" class="death-coverage"></p></div>
+          <div class="atlas-hero atlas-hero-people"><h2 id="people-title">People</h2></div>
+          <div class="atlas-search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="people-filter">Find a relative</label><input id="people-filter" type="search" placeholder="Find a relative" autocomplete="off"></div>
+          <div id="people-identity"></div>
+          <details id="people-options" class="atlas-options"><summary>Family filters</summary>
+            <div class="people-scope" role="group" aria-label="Which family members to show"><button type="button" data-people-scope="all" class="is-active" aria-pressed="true">Everyone</button><button type="button" data-people-scope="ancestors" aria-pressed="false">Ancestors</button><button type="button" data-people-scope="relatives" aria-pressed="false">Relatives</button></div>
+            <div class="death-filter-row"><div class="death-filter"><label for="people-life-filter">Life details</label><div class="select-wrap"><select id="people-life-filter"><option value="all">Everyone</option><option value="deceased">Deceased relatives</option><option value="missing">Death year not found</option><option value="bounded">Death date range or bound</option><option value="living">Known living</option><option value="unknown">Life status not confirmed</option></select><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg></div></div><p id="death-coverage" class="death-coverage"></p></div>
+          </details>
+          <div class="directory-heading"><h3 id="people-list-title">Family members</h3><span id="people-count" class="people-count" aria-live="polite"></span></div>
           <div id="people-list" class="people-list card-grid"></div>
         </section>
 
@@ -120,12 +129,12 @@
         </section>
 
         <section id="view-stories" class="view" aria-labelledby="stories-title" hidden>
-          <div class="section-heading"><div><h2 id="stories-title">Family stories</h2></div></div>
+          <div class="atlas-hero atlas-hero-stories"><h2 id="stories-title">Family stories</h2></div>
           <div id="stories-browse">
             <p id="story-viewer" class="story-viewer"></p>
             <div class="story-filter-bar">
-              <div class="story-search"><label for="story-filter">Find a story</label><input id="story-filter" type="search" placeholder="Search a name or story…" autocomplete="off"></div>
-              <div class="story-branch-filter" role="group" aria-label="Which side of your family"><button type="button" data-story-branch="both" aria-pressed="true">Both sides</button><button type="button" data-story-branch="paternal" aria-pressed="false">Father's side</button><button type="button" data-story-branch="maternal" aria-pressed="false">Mother's side</button></div>
+              <div class="atlas-search story-search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="story-filter">Find a story</label><input id="story-filter" type="search" placeholder="Find a story" autocomplete="off"></div>
+              <details class="atlas-options story-options"><summary>Story filters</summary><div class="story-branch-filter" role="group" aria-label="Which side of your family"><button type="button" data-story-branch="both" aria-pressed="true">Both sides</button><button type="button" data-story-branch="paternal" aria-pressed="false">Father's side</button><button type="button" data-story-branch="maternal" aria-pressed="false">Mother's side</button></div></details>
               <span id="story-count" class="story-count" role="status"></span>
             </div>
             <div id="stories-grid" class="stories-grid"></div>

@@ -31,13 +31,12 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
   if (!section) throw new Error('The Places view needs a section.');
   section.classList.add('places-view');
   section.innerHTML = `
-    <div class="section-heading places-heading"><div><h2 id="places-title">Family places</h2><p class="section-description">Explore the towns and broader regions named in the family records.</p></div></div>
-    <div class="places-controls">
+    <div class="atlas-hero atlas-hero-places"><h2 id="places-title">Places</h2></div>
+    <div class="atlas-search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="place-filter">Find a place</label><input id="place-filter" type="search" placeholder="Find a place" autocomplete="off"></div>
+    <details class="atlas-options places-options"><summary>Map filters</summary><div class="places-controls">
       <fieldset class="places-segmented"><legend>Life event</legend><button type="button" data-place-type="birth" aria-pressed="true">Birthplaces</button><button type="button" data-place-type="death" aria-pressed="false">Places of death</button></fieldset>
       <fieldset class="places-segmented"><legend>Family members</legend><button type="button" data-place-scope="ancestors" aria-pressed="true">Your ancestors</button><button type="button" data-place-scope="everyone" aria-pressed="false">Everyone</button></fieldset>
-    </div>
-    <p class="places-summary" role="status" aria-live="polite"></p>
-    <p class="places-map-help">Nearby pins can overlap. Zoom in or choose a place from the list to explore its family records.</p>
+    </div><p class="places-summary" role="status" aria-live="polite"></p></details>
     <p class="places-notice" hidden></p>
     <div class="places-layout">
       <div class="places-map-wrap"><div class="places-map" role="region" aria-label="Map of recorded family places"></div><button type="button" class="places-fit secondary-button" data-places-fit>Fit places</button><p class="places-map-status" role="status">Loading the local map…</p></div>
@@ -57,7 +56,8 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
   const detail = find('.places-detail');
   const fitButton = find('[data-places-fit]');
   const credits = find('.places-coordinate-credits');
-  let context = null, eventType = 'birth', scope = 'ancestors', selectedId = '', groups = [];
+  const search = find('#place-filter');
+  let context = null, eventType = 'birth', scope = 'ancestors', selectedId = '', groups = [], inspectedId = '', initialMapView = true;
   let coordinateData = null, landData = null, boundaryData = null;
   let loadPromise = null, loaded = false, loadErrors = [], destroyed = false, controller = null;
   let map = null, landLayer = null, boundaryLayer = null, markerLayer = null, markerById = new Map();
@@ -136,7 +136,8 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
       return;
     }
     const typeLabel = eventType === 'birth' ? 'birthplace' : 'place of death';
-    detail.innerHTML = `<h3 tabindex="-1">${escapeHtml(group.label)}</h3><p class="places-place-meta">${group.located ? escapeHtml(precisionLabel(group.location.precision)) : 'No map pin: this recorded place has not been located.'} · ${plural(group.records.length, 'family record')}</p><ul class="places-records">${group.records.map(record => `<li><article><button type="button" class="places-person" data-person="${escapeHtml(record.person.id)}"><strong>${escapeHtml(safeName(record.person))}</strong><span>${escapeHtml(safeRelationship(record.person.id))}</span></button><p class="places-record-text">Recorded ${typeLabel}: ${escapeHtml(record.rawPlace)}</p>${record.evidence ? `<p class="places-evidence">${escapeHtml(record.evidence)}</p>` : ''}${record.sourceIds.length ? `<div class="places-record-sources">${record.sourceIds.map((id, index) => `<button type="button" class="text-button" data-source="${escapeHtml(id)}">${record.sourceIds.length === 1 ? 'Read family source' : `Source ${index + 1}`}</button>`).join('')}</div>` : ''}</article></li>`).join('')}</ul>`;
+    const open = inspectedId === selectedId;
+    detail.innerHTML = `<h3 tabindex="-1">${escapeHtml(group.label)}</h3><p class="places-place-meta">${group.located ? escapeHtml(precisionLabel(group.location.precision)) : 'Location recorded without a map pin'} · ${plural(group.records.length, 'family record')}</p><button type="button" class="primary-button places-family-toggle" data-place-family aria-expanded="${open}" aria-controls="place-family-records">${open ? 'Hide family records' : 'See family here'}</button><ul id="place-family-records" class="places-records"${open ? '' : ' hidden'}>${group.records.map(record => `<li><article><button type="button" class="places-person" data-person="${escapeHtml(record.person.id)}"><strong>${escapeHtml(safeName(record.person))}</strong><span>${escapeHtml(safeRelationship(record.person.id))}</span></button><p class="places-record-text">Recorded ${typeLabel}: ${escapeHtml(record.rawPlace)}</p>${record.evidence ? `<p class="places-evidence">${escapeHtml(record.evidence)}</p>` : ''}${record.sourceIds.length ? `<div class="places-record-sources">${record.sourceIds.map((id, index) => `<button type="button" class="text-button" data-source="${escapeHtml(id)}">${record.sourceIds.length === 1 ? 'Read family source' : `Source ${index + 1}`}</button>`).join('')}</div>` : ''}</article></li>`).join('')}</ul>`;
   }
 
   function renderList() {
@@ -173,12 +174,13 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
       const zoom = /country|nation/.test(precision) ? 4 : /state|province/.test(precision) ? 5 : /county|region/.test(precision) ? 6 : 9;
       map.setView([group.location.lat, group.location.lon], zoom, {animate: false});
     }
-    if (window.matchMedia('(max-width: 760px)').matches) detail.scrollIntoView({block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    if (fromMap) detail.querySelector('h3')?.focus({preventScroll: true});
   }
 
   function fitPlaces() {
     if (!map || !shown()) return;
     map.invalidateSize({pan: false, animate: false});
+    initialMapView = false;
     const points = groups.filter(group => group.located).map(group => [group.location.lat, group.location.lon]);
     if (points.length) map.fitBounds(L.latLngBounds(points), {padding: [36, 36], maxZoom: 8, animate: false});
     else map.setView([25, -30], 2, {animate: false});
@@ -190,8 +192,8 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
     if (landLayer) landLayer.remove();
     if (boundaryLayer) boundaryLayer.remove();
     const palette = getComputedStyle(section);
-    const water = palette.getPropertyValue('--paper').trim() || '#faf9f5';
-    const land = '#e4ebe3';
+    const water = palette.getPropertyValue('--map-water').trim() || '#b6d6e8';
+    const land = '#e3e9cc';
     try {
       landLayer = landData ? L.geoJSON(landData, {interactive: false, style: feature => ({color: '#b9c7bb', weight: 0.6, fillColor: feature.properties?.kind === 'water' ? water : land, fillOpacity: 1})}).addTo(map) : null;
       boundaryLayer = boundaryData ? L.geoJSON(boundaryData, {interactive: false, style: feature => ({color: '#819385', weight: feature.properties?.kind === 'country' ? 1 : 0.65, opacity: 0.7, fill: false, dashArray: feature.properties?.kind === 'disputed' ? '4 4' : undefined})}).addTo(map) : null;
@@ -229,16 +231,23 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
       frame = 0;
       if (destroyed || !shown() || !map) return;
       map.invalidateSize({pan: false, animate: false});
-      if (fitPending) fitPlaces();
+      const active = groups.find(group => group.id === selectedId);
+      if (initialMapView && !loaded) return;
+      if (initialMapView && active?.located) {
+        map.setView([active.location.lat, active.location.lon], 8, {animate: false});
+        initialMapView = false;
+        fitPending = false;
+      } else if (fitPending) fitPlaces();
     });
   }
 
   function ensureMap() {
     if (map || !shown()) return;
     try {
-      map = L.map(mapElement, {center: [25, -30], zoom: 2, minZoom: 1, maxZoom: 10, zoomSnap: 0.5, attributionControl: false, preferCanvas: true, scrollWheelZoom: false, maxBounds: [[-85, -180], [85, 180]], maxBoundsViscosity: 0.5});
+      map = L.map(mapElement, {center: [25, -30], zoom: 2, minZoom: 1, maxZoom: 10, zoomSnap: 0.5, zoomControl: false, attributionControl: false, preferCanvas: true, scrollWheelZoom: false, maxBounds: [[-85, -180], [85, 180]], maxBoundsViscosity: 0.5});
+      const zoom = L.control.zoom({position:'topright'}).addTo(map);
       markerLayer = L.layerGroup().addTo(map);
-      map.zoomControl.getContainer().setAttribute('aria-label', 'Map zoom controls');
+      zoom.getContainer().setAttribute('aria-label', 'Map zoom controls');
       mapElement.setAttribute('tabindex', '0');
     } catch {
       mapStatus.hidden = false;
@@ -250,8 +259,12 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
   function refresh() {
     if (destroyed || !context) return;
     const result = collectRecords();
-    groups = result.places;
-    if (!groups.some(group => group.id === selectedId)) selectedId = groups[0]?.id || '';
+    const query = search.value.trim().toLocaleLowerCase();
+    groups = result.places.filter(group => [group.label, ...group.records.map(record => record.rawPlace)].some(value => value.toLocaleLowerCase().includes(query)));
+    if (!groups.some(group => group.id === selectedId)) {
+      const featured = !query && groups.find(group => /^Waldoboro\b/i.test(group.label));
+      selectedId = (featured || groups[0])?.id || '';
+    }
     section.querySelectorAll('[data-place-type]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.placeType === eventType)));
     section.querySelectorAll('[data-place-scope]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.placeScope === scope)));
     const records = result.eligible - result.missing;
@@ -271,10 +284,22 @@ export function createPlacesView(section, {nameOf = person => person?.name || 'F
     if (button.dataset.placeType && button.dataset.placeType !== eventType) { eventType = button.dataset.placeType; selectedId = ''; fitPending = true; refresh(); }
     else if (button.dataset.placeScope && button.dataset.placeScope !== scope) { scope = button.dataset.placeScope; selectedId = ''; fitPending = true; refresh(); }
     else if (button.dataset.placeId) selectPlace(button.dataset.placeId);
+    else if (button.hasAttribute('data-place-family')) {
+      inspectedId = inspectedId === selectedId ? '' : selectedId;
+      renderDetail();
+      detail.querySelector('[data-place-family]')?.focus({preventScroll: true});
+    }
     else if (button.hasAttribute('data-places-fit')) fitPlaces();
     else if (button.hasAttribute('data-places-retry')) { loadReferences(); refresh(); }
   }
   section.addEventListener('click', onClick);
+  search.addEventListener('input', () => { selectedId = ''; inspectedId = ''; refresh(); });
+  search.addEventListener('keydown', event => {
+    if (event.key === 'Enter' && groups.length) {
+      event.preventDefault();
+      selectPlace(groups[0].id);
+    }
+  });
   const resizeObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (map && shown()) map.invalidateSize({pan: false, animate: false}); }) : null;
   resizeObserver?.observe(mapElement);
 
