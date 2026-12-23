@@ -280,7 +280,8 @@
         "PM2-S-GRAM-AND-BAMPI",
         "FB-S-SETH-CHILDHOOD",
         "B22-R-S-OWNER-RECENT",
-        "CD-S-SETH-MAINE1977"
+        "CD-S-SETH-MAINE1977",
+        "GR-S-BROOKSVILLE-WWI1936"
       ],
       "notes": [
         "His 1894 birth registration names Alden B. Blodgett and Marion P. Tapley as his parents.",
@@ -322,6 +323,16 @@
           "description": "The family account describes Seth as employed by the General Electric Company in New York. No job title, facility or start date is supplied.",
           "sourceIds": [
             "PM2-P-S-BLODGETT1933-20-21"
+          ]
+        },
+        {
+          "type": "Military service",
+          "date": "1917–1919 (World War I era)",
+          "place": "",
+          "description": "The 1950 census marks World War I service. The Brooksville history lists Seth among men who served in 1917–1919, with Miami beside his name. His branch, rank and precise dates remain open.",
+          "sourceIds": [
+            "S26",
+            "GR-S-BROOKSVILLE-WWI1936"
           ]
         }
       ],
@@ -369,7 +380,8 @@
         "PM2-S-GRAM-AND-BAMPI",
         "CS-P-S-BERNADINE1907",
         "CS-P-S-LITTLE1981",
-        "CS-P-S-ROSE1962"
+        "CS-P-S-ROSE1962",
+        "S26"
       ],
       "notes": [
         "Her Ontario birth registration records the surname McPherson; later records also use MacPherson.",
@@ -401,6 +413,15 @@
           "sourceIds": [
             "S18",
             "S7"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "25 April 1950",
+          "place": "Brooksville, Hancock, Maine, USA",
+          "description": "Worked as a U.S. Department of Commerce census taker and signed the Brooksville census sheet that includes her own household.",
+          "sourceIds": [
+            "S26"
           ]
         }
       ],
@@ -2067,7 +2088,8 @@
         "PM2-P-S-TOWN-CHARLES-TREE",
         "FB-S-CHARLES-RITA-PHOTO",
         "FB-S-CHARLES-AHEARN-STUDIO-PORTRAIT",
-        "AFS-S-AHEARN-DIRECTORY1930"
+        "AFS-S-AHEARN-DIRECTORY1930",
+        "GR-S-AHEARN-MARRIAGE1930"
       ],
       "notes": [
         "The family obituary reports death 6 November 1982 and calls him Of Needham, which establishes residence. The owner tree explicitly records Needham as the death place; that town is displayed as Ancestry tree reported, not as independently confirmed by the obituary.",
@@ -2098,6 +2120,15 @@
           "description": "Charles J. Ahearn, manager, appears at the same address as his parents Joseph M./Edith M. and aunt Mary E.",
           "sourceIds": [
             "AFS-S-AHEARN-DIRECTORY1930"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "25 September 1930",
+          "place": "",
+          "description": "The Providence marriage index records Charles J. Ahearn and Rita M. Fay on this date and cites volume 36, page 151. The ceremony venue remains open.",
+          "sourceIds": [
+            "GR-S-AHEARN-MARRIAGE1930"
           ]
         }
       ],
@@ -3009,7 +3040,8 @@
         "FB-S-CHARLES-RITA-PHOTO",
         "FB-S-RITA-FAY-PORTRAIT",
         "CS-AF-S-FAY1930",
-        "CS-AF-S-NILON1950"
+        "CS-AF-S-NILON1950",
+        "GR-S-AHEARN-MARRIAGE1930"
       ],
       "notes": [
         "The family obituary explicitly reports 14 April 1985 in Waldoboro."
@@ -3029,6 +3061,15 @@
           "place": "Waldoboro, Maine, USA",
           "sourceIds": [
             "DP-S-RITA-AHEARN1985"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "25 September 1930",
+          "place": "",
+          "description": "The Providence marriage index records Charles J. Ahearn and Rita M. Fay on this date and cites volume 36, page 151. The ceremony venue remains open.",
+          "sourceIds": [
+            "GR-S-AHEARN-MARRIAGE1930"
           ]
         }
       ],
@@ -4356,7 +4397,9 @@
         "S62",
         "DM-S-FRANK1909",
         "CD-S-FRANK-MAINE1969",
-        "CD-S-FRANK-OBIT1969"
+        "CD-S-FRANK-OBIT1969",
+        "GR-S-POLAND-WEDDING1932",
+        "M-S-POLAND1950"
       ],
       "notes": [
         "The Maine death index gives 25 December 1969 in Bristol. His obituary specifies his home in Round Pond and names his half-sister, Helen Sawyer."
@@ -4377,6 +4420,24 @@
           "sourceIds": [
             "CD-S-FRANK-MAINE1969",
             "CD-S-FRANK-OBIT1969"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "21 March 1932",
+          "place": "Wiscasset, Lincoln, Maine, USA",
+          "description": "The Rockland Courier-Gazette records the marriage of Frank Poland and Marjorie Gorham in Wiscasset.",
+          "sourceIds": [
+            "GR-S-POLAND-WEDDING1932"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "April 1950",
+          "place": "Bristol, Lincoln, Maine, USA",
+          "description": "The census gives fishing for lobster as his trade and records him as self-employed.",
+          "sourceIds": [
+            "M-S-POLAND1950"
           ]
         }
       ],
@@ -4425,12 +4486,20 @@
         "S51",
         "S60",
         "DM-S-MARJORIE1994",
-        "PM2-M-S-MARJORIE-TREE-DEATH"
+        "PM2-M-S-MARJORIE-TREE-DEATH",
+        "GR-S-POLAND-WEDDING1932",
+        "GR-S-MARJORIE-LA1931",
+        "GR-S-LA-AERIE2022",
+        "M-S-POLAND1950",
+        "CD-S-BUDDY-OBIT2019",
+        "CD-S-FRANK-OBIT1969"
       ],
       "notes": [
         "Also recorded as Marjorie Gorham; Marjorie G. Poland.",
         "The Maine death index reports 28 October 1994 in Waldoboro, Maine, and the owner Ancestry profile shows the same date and town. The cemetery entry gives 15 October 1994.",
-        "Display name follows the state death index and later records. The original 1914 birth return is genuinely typed Marjourie Hahurs Gorham; that birth spelling is preserved as an alias without inventing a different middle name."
+        "Display name follows the state death index and later records. The original 1914 birth return is genuinely typed Marjourie Hahurs Gorham; that birth spelling is preserved as an alias without inventing a different middle name.",
+        "The birth return calls Marjorie the third child. The older children have not been identified from that return.",
+        "Buddy’s family obituary describes four sons and three daughters of Frank and Marjorie. Six children appear at home in 1950 and six are named as survivors in Frank’s obituary. The additional daughter has not been identified."
       ],
       "events": [
         {
@@ -4448,6 +4517,34 @@
           "sourceIds": [
             "DM-S-MARJORIE1994",
             "PM2-M-S-MARJORIE-TREE-DEATH"
+          ]
+        },
+        {
+          "type": "Education",
+          "date": "1931",
+          "place": "Newcastle, Lincoln, Maine, USA",
+          "description": "Listed as Marjorie Gorham in Lincoln Academy’s class of 1931. A school memorial later lists Marjorie Gorham Poland with the same class year.",
+          "sourceIds": [
+            "GR-S-MARJORIE-LA1931",
+            "GR-S-LA-AERIE2022"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "21 March 1932",
+          "place": "Wiscasset, Lincoln, Maine, USA",
+          "description": "The Rockland Courier-Gazette records the marriage of Frank Poland and Marjorie Gorham in Wiscasset.",
+          "sourceIds": [
+            "GR-S-POLAND-WEDDING1932"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "April 1950",
+          "place": "Bristol, Lincoln, Maine, USA",
+          "description": "Lived with Frank and the six children enumerated in their household on Route 32.",
+          "sourceIds": [
+            "M-S-POLAND1950"
           ]
         }
       ],
@@ -4547,6 +4644,33 @@
           "sourceIds": [
             "D22-W-S-DYER-CENSUS1920"
           ]
+        },
+        {
+          "type": "Marriage",
+          "date": "12 October 1933",
+          "place": "Portsmouth, Rockingham, New Hampshire, USA",
+          "description": "LeRoy Dyer and Gladys Philbrook married before a justice of the peace. The return gives their homes as Freedom and Appleton, Maine.",
+          "sourceIds": [
+            "S58"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "13 May 1940",
+          "place": "Appleton, Knox, Maine, USA",
+          "description": "The Appleton census calls him a truck body builder.",
+          "sourceIds": [
+            "S50"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "15 April 1950",
+          "place": "Waldoboro, Lincoln, Maine, USA",
+          "description": "The Waldoboro census records him as a self-employed welder in garage repair.",
+          "sourceIds": [
+            "S52"
+          ]
         }
       ],
       "branch": "maternal",
@@ -4619,6 +4743,33 @@
           "sourceIds": [
             "PM2-M-S-GLADYS-TREE-TOWN",
             "DM2-S-GLADYS-SSDI"
+          ]
+        },
+        {
+          "type": "Marriage",
+          "date": "12 October 1933",
+          "place": "Portsmouth, Rockingham, New Hampshire, USA",
+          "description": "LeRoy Dyer and Gladys Philbrook married before a justice of the peace. The return gives their homes as Freedom and Appleton, Maine.",
+          "sourceIds": [
+            "S58"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "13 May 1940",
+          "place": "Appleton, Knox, Maine, USA",
+          "description": "The census records Gladys with LeRoy and two children in the Burkettville area.",
+          "sourceIds": [
+            "S50"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "15 April 1950",
+          "place": "Waldoboro, Lincoln, Maine, USA",
+          "description": "Listed with LeRoy and their three children, Clayton, Maxine and Donald, in Waldoboro.",
+          "sourceIds": [
+            "S52"
           ]
         }
       ],
@@ -4852,6 +5003,15 @@
           "place": "",
           "sourceIds": [
             "AS-DATE-I62"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "18 June 1914",
+          "place": "Round Pond, Lincoln, Maine, USA",
+          "description": "Marjorie’s birth return records her father Frank E. Gorham as the Round Pond postmaster.",
+          "sourceIds": [
+            "S56"
           ]
         }
       ],
@@ -29464,7 +29624,21 @@
       "title": "1950 census: Seth Blodgett household, Brooksville",
       "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Maine/43290879-Maine-003702/43290879-Maine-003702-0022.jpg",
       "type": "Census",
-      "detail": "Maine, Hancock County, Brooksville, ED5-11, sheet21, household223, lines10–13; sheet started25April1950"
+      "detail": "Maine, Hancock County, Brooksville, ED5-11, sheet21, household223, lines10–13; sheet started25April1950",
+      "reading": {
+        "summary": "Rosamond Blodgett signed this Brooksville census sheet as the enumerator. Her household includes Seth and their two sons.",
+        "details": [
+          "Brooksville, Hancock County, Maine, ED 5-11, sheet 21, April 25, 1950, dwelling 223, lines 10–13. Rosamond’s line lists census taking for the U.S. Department of Commerce.",
+          "Seth’s supplemental line 10 marks Yes for World War I service. The register has no branch, unit or rank."
+        ],
+        "images": [
+          {
+            "src": "assets/blodgett-brooksville-census-1950-full.jpg",
+            "title": "Brooksville census sheet signed by Rosamond Blodgett",
+            "page": "ED 5-11, sheet 21, lines 10–13 and supplemental line 10"
+          }
+        ]
+      }
     },
     {
       "id": "S27",
@@ -29889,7 +30063,15 @@
       "title": "1940 Dyer household, Appleton, Knox, Maine, ED 7-1, sheet 7B",
       "url": "https://www.ancestry.com/search/collections/2442/records/1610377",
       "type": "Census",
-      "detail": "A household record from the census."
+      "detail": "Original U.S. census, Appleton and Burkettville, Knox County, Maine, ED 7-1, sheet 7B, household 152, lines 64–67, 13 May 1940. NARA T627 roll 1482, image 18.",
+      "reading": {
+        "summary": "LeRoy and Gladys Dyer lived in the Burkettville area of Appleton with Clayton and Maxine. The original calls LeRoy a truck body builder.",
+        "details": [
+          "The surname on the original reads Dyer. The search index renders it Dyar and misreads some ages. The manuscript lists Gladys, age 23, as LeRoy’s wife and Maxine, age four, as their daughter.",
+          "The occupation and industry columns read Body Builder and Trucks on LeRoy’s row. The company name is open."
+        ],
+        "images": []
+      }
     },
     {
       "id": "S51",
@@ -29901,9 +30083,17 @@
     {
       "id": "S52",
       "title": "1950 Dyer household, Waldoboro, Lincoln, Maine, ED 8-27, sheet 14",
-      "url": "https://www.ancestry.com/search/collections/62308/records/17022048",
+      "url": "https://www.ancestry.com/search/collections/62308/records/17022045",
       "type": "Census",
-      "detail": "A household record from the census."
+      "detail": "Original U.S. census, Waldoboro, Lincoln County, Maine, ED 8-27, sheet 14, lines 4–8, 15 April 1950. NARA film image 43290879-Maine-017243-0015.",
+      "reading": {
+        "summary": "LeRoy and Gladys lived in Waldoboro with Clayton, Maxine and Donald. The census gives LeRoy’s work as welding and garage repair and identifies him as self-employed.",
+        "details": [
+          "The original lists LeRoy C., 39, as head, Gladys M., 33, as his wife, and Clayton A., Maxine G. and Donald L. as their children.",
+          "The house is marked as being on a farm, and LeRoy reported 48 hours of work the preceding week. His listed occupation is welder."
+        ],
+        "images": []
+      }
     },
     {
       "id": "S53",
@@ -29931,7 +30121,21 @@
       "title": "Marjourie Hahurs Gorham birth return, 18 June 1914",
       "url": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204107-16089?usePUB=true&usePUBJs=true&pId=1636110",
       "type": "Birth record",
-      "detail": "Maine birth records roll22; image31515_204107-16089"
+      "detail": "Maine birth records roll22; image31515_204107-16089",
+      "reading": {
+        "summary": "The birth return gives 18 June 1914 at Round Pond. It lists Frank E. Gorham as the local postmaster and calls Marjorie the third child.",
+        "details": [
+          "Marjorie’s given names are typed Marjourie Hahurs. Her mother is entered as Alice Maud Tarr, born in Bristol. The parents’ 1900 marriage return gives Alice’s surname as Farrin. Both forms remain in the profile notes.",
+          "The birth-order field implies earlier births. The card does not name the other children."
+        ],
+        "images": [
+          {
+            "src": "assets/marjourie-gorham-birth-1914-full.jpg",
+            "title": "Marjorie Gorham’s original birth return",
+            "page": "Bristol birth return, 18 June 1914"
+          }
+        ]
+      }
     },
     {
       "id": "S57",
@@ -30517,17 +30721,16 @@
       "type": "Census",
       "detail": "Bristol, Maine; ED 8-8, sheet 21, household 244, 10 April 1950, lines 18–25. Original names Edward F., Richard H., James R., Marie A., Kathleen J. and Jon G. as children of head Frank J.; Marjorie G. is his wife.",
       "reading": {
-        "summary": "The 1950 original supports approximate birth years for Kathleen J. Poland (about 1943) and Jon G. Poland (about 1946).",
+        "summary": "Frank and Marjorie Poland appear in Bristol with six children at home. Frank’s entry gives his work as fishing for lobster.",
         "details": [
-          "The complete retained original was read again on 22 December 2026. Bristol, ED 8-8, sheet 21, household 244, lines 18–25: Frank J., 41; wife Marjorie G., 35; Edward F., 17; Richard H., 15; James R., 14; Marie A., 11; Kathleen J., 7; Jon G., 4. Birthplace for all eight is Maine.",
-          "Kathleen’s age 7 supports about 1943 and Jon’s age 4 supports about 1946. These estimates agree with the approximate years in their stable original-tree profiles 342636289735 and 342636289734, checked live on 22 December 2026. The tree and this census age are not treated as independent date testimony when the tree derives from the census.",
-          "No exact birthday is inferred and no present life status is assigned from an enumeration in 1950. Richard’s original age is 15; the earlier index reading of 10 is not adopted."
+          "The manuscript places the family along Route 32, Bristol, ED 8-8, sheet 21, household 244, lines 18–25. The sheet was started 10 April 1950. Frank’s occupation is fisherman, his industry lobster, and his class of worker O, for his own business.",
+          "The children on the sheet range from Edward, 17, to Jon, 4. Kathleen is 7 and Richard is 15. The census lists people at home at the time."
         ],
         "images": [
           {
             "src": "assets/h10-a-poland1950-full.jpg",
             "title": "Frank and Marjorie Poland with six children",
-            "page": "Bristol, Maine, ED 8-8, sheet 21, 10 April 1950, household 244, lines 18–25"
+            "page": "Bristol, ED 8-8, sheet 21, lines 18–25"
           }
         ]
       }
@@ -39623,6 +39826,72 @@
         "details": [],
         "images": []
       }
+    },
+    {
+      "id": "GR-S-POLAND-WEDDING1932",
+      "title": "Frank Poland and Marjorie Gorham’s wedding notice",
+      "url": "https://fileserver-az.core.ac.uk/download/270235622.pdf#page=5",
+      "type": "Contemporary newspaper",
+      "detail": "Rockland Courier-Gazette, 29 March 1932, page 5, Friendship column. Read in the archive’s digitized text.",
+      "reading": {
+        "summary": "Frank Poland and Marjorie Gorham married in Wiscasset on 21 March 1932.",
+        "details": [
+          "The notice names Marjorie as the daughter of Mr. and Mrs. Frank Gorham of Round Pond and identifies Frank as Harry Poland’s son from Friendship. The civil return remains to be located."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "GR-S-AHEARN-MARRIAGE1930",
+      "title": "Charles Ahearn and Rita Fay in the Providence marriage index",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/alphabeticalinde08prov/alphabeticalinde08prov_bw.pdf#page=17",
+      "type": "Municipal marriage index",
+      "detail": "Alphabetical Index of the Births, Marriages and Deaths Recorded in Providence, 1921–1930, printed page 7. The entry points to marriage register volume 36, page 151. Library of Congress scan.",
+      "reading": {
+        "summary": "The city index lists Charles J. Ahearn and Rita M. Fay on 25 September 1930.",
+        "details": [
+          "The entry supplies the names and date. The register entry and the ceremony venue remain open."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "GR-S-MARJORIE-LA1931",
+      "title": "Marjorie Gorham in Lincoln Academy’s class of 1931",
+      "url": "https://lincolnacademy.org/alumni/class-lists/",
+      "type": "Official school class list",
+      "detail": "Lincoln Academy alumni class lists, Class of 1931.",
+      "reading": {
+        "summary": "Lincoln Academy lists Marjorie Gorham in its class of 1931. The school’s later memorial listing gives her married name and the same class year.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GR-S-LA-AERIE2022",
+      "title": "Lincoln Academy memorial lists Marjorie Gorham Poland",
+      "url": "https://lincolnacademy.org/wp-content/uploads/2022/11/DIGITAL-Aerie-Fall-2022.pdf#page=18",
+      "type": "Official school publication",
+      "detail": "Lincoln Academy Aerie, Fall 2022, printed page 32, memorial listing.",
+      "reading": {
+        "summary": "The publication names Marjorie Gorham Poland as a member of the class of 1931.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GR-S-BROOKSVILLE-WWI1936",
+      "title": "Seth Blodgett in Brooksville’s World War I list",
+      "url": "https://archives.mainegenealogy.net/2008/05/brooksville-military-men.html",
+      "type": "Published local history",
+      "detail": "Traditions and Records of Brooksville, Maine (1936), page 113, transcribed by Maine Genealogy Archives. List of men who served in 1917–1919.",
+      "reading": {
+        "summary": "The local list names Seth Blodgett alongside William T. Blodgett and puts Miami, Florida beside Seth’s name.",
+        "details": [
+          "The 1950 Brooksville census marks World War I service on Seth’s own line. The town list gives no service dates, unit or rank for Seth, and the meaning of the Miami listing is unspecified."
+        ],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -39734,7 +40003,7 @@
       "id": "ontario-to-maine",
       "title": "Rosamond MacPherson, from Ontario to Maine",
       "subtitle": "Peterborough, Ontario · Brooksville, Maine",
-      "body": "Rosamond Kathleen MacPherson was born on Patterson Street in Peterborough, Ontario. By 1940 she was living in Brooksville, Maine. A family photograph shows Rosamond and her husband, Seth.",
+      "body": "Rosamond was born in Peterborough, Ontario, a few doors from her grandfather. After moving to Maine, she worked as the Brooksville census taker in 1950 and recorded her own family on a page she signed. That same sheet records Seth’s World War I service.",
       "personIds": [
         "I6",
         "I20",
@@ -39753,9 +40022,10 @@
         "H1-S-PATTERSON1911",
         "H1-S-KATHERINE1908-ORIGINAL",
         "S26",
-        "PM2-S-GRAM-AND-BAMPI"
+        "PM2-S-GRAM-AND-BAMPI",
+        "GR-S-BROOKSVILLE-WWI1936"
       ],
-      "excerpt": "As a child, Rosamond lived a few doors from her grandfather in Peterborough. A family photograph shows her years later with Seth Blodgett.",
+      "excerpt": "At 41, Rosamond recorded her own Brooksville household on a census page she signed. It also records Seth’s World War I service.",
       "relatedStoryIds": [
         "H1-STORY-PATTERSON",
         "farmer-and-teacher"
@@ -39811,6 +40081,37 @@
             "PM2-S-GRAM-AND-BAMPI"
           ],
           "mediaId": "pm2-pm2-s-gram-and-bampi"
+        },
+        {
+          "id": "rosamond-signs-census",
+          "title": "The census page Rosamond signed",
+          "text": "In April 1950, Rosamond was taking the census for the U.S. Department of Commerce. Her signature is at the top of the Brooksville sheet that records her own household. Seth and Rosamond are on consecutive lines, with their two boys just below.",
+          "personIds": [
+            "I5",
+            "I6",
+            "P-CHARLES-SHANNON"
+          ],
+          "sourceIds": [
+            "S26"
+          ],
+          "mediaId": "doc-blodgett-1950",
+          "image": {
+            "caption": "Rosamond’s signature appears at the top. Her work is recorded beside her name on line 11.",
+            "src": "assets/blodgett-brooksville-census-1950.jpg",
+            "alt": "Brooksville census sheet recording Seth and Rosamond Blodgett’s household"
+          }
+        },
+        {
+          "id": "seth-world-war-one",
+          "title": "A check mark records Seth’s service",
+          "text": "The same census sheet asked Seth whether he had served in World War I. The answer marked beside his line is yes. A Brooksville history also lists him among the town’s men who served, with Miami beside his name. His unit and the dates of his service are still open.",
+          "personIds": [
+            "I5"
+          ],
+          "sourceIds": [
+            "S26",
+            "GR-S-BROOKSVILLE-WWI1936"
+          ]
         }
       ]
     },
@@ -43586,8 +43887,8 @@
       "id": "ahearn-charles-rita",
       "title": "Charles and Rita Ahearn, from Providence to Needham",
       "subtitle": "Rhode Island, New York and Massachusetts",
-      "excerpt": "Rita appears as Margaret in her birth record. Three family portraits accompany the story of her and Charles, from their Rhode Island roots to Carol’s childhood in Needham.",
-      "body": "Charles Joseph Ahearn and Rita Fay came from two Rhode Island families. A birth register calls her Margaret, and a later census calls her Rita. They were Carol Ahearn’s parents.",
+      "excerpt": "A Providence marriage index dates their wedding to 1930. Three family portraits follow the couple’s story through New York and Needham.",
+      "body": "Charles Ahearn and Rita Fay grew up in Rhode Island and were recorded as marrying in 1930. Family records follow them to New York and then Needham. Three family photographs survive, including Charles’s marked studio proof.",
       "personIds": [
         "I26",
         "I35",
@@ -43611,7 +43912,8 @@
         "S5",
         "DP-S-CHARLES-AHEARN1982",
         "DP-S-RITA-AHEARN1985",
-        "FB-S-CHARLES-RITA-PHOTO"
+        "FB-S-CHARLES-RITA-PHOTO",
+        "GR-S-AHEARN-MARRIAGE1930"
       ],
       "relatedStoryIds": [
         "johanna-costello-and-daughters",
@@ -43658,6 +43960,19 @@
             "alt": "Rita Fay in an oval studio portrait",
             "caption": "The family identifies this portrait as Rita Fay. Its date and studio are unknown."
           }
+        },
+        {
+          "id": "charles-and-rita-marriage1930",
+          "title": "Their names together in the marriage index",
+          "text": "On 25 September 1930, the Providence marriage index puts Charles J. Ahearn and Rita M. Fay on the same line. The entry points to page 151 in marriage register 36. Eight years later, their daughter Carol was born in Brooklyn.",
+          "personIds": [
+            "I26",
+            "I35"
+          ],
+          "sourceIds": [
+            "GR-S-AHEARN-MARRIAGE1930",
+            "S5"
+          ]
         },
         {
           "id": "charles-rita-new-york",
@@ -43860,8 +44175,8 @@
       "id": "frank-marjorie-and-buddy-round-pond",
       "title": "The Polands of Round Pond, from Frank’s household to Buddy’s wharf",
       "subtitle": "Friendship, Thomaston and Round Pond, Maine · 1909–1986",
-      "excerpt": "Frank and Marjorie raised six children in Bristol. Their eldest, Buddy, came home from Navy service, helped build his first lobster boat, and eventually sold lobster from his own wharf.",
-      "body": "The census counted eight Polands under one roof in 1950. Frank’s obituary later named a half-sister in Thomaston, and his son Buddy’s family remembered how a skiff and a second job became a waterfront business.",
+      "excerpt": "Frank’s 1950 census lists him as a lobster fisherman. His eldest son Buddy later helped build his first lobster boat and sold lobster from his own wharf.",
+      "body": "Frank and Marjorie married in 1932 and raised their family in Bristol. The 1950 census records Frank fishing for lobster. His son Buddy later built boats and opened a seafood business of his own.",
       "personIds": [
         "I56",
         "I57",
@@ -43874,17 +44189,31 @@
         "CD-S-FRANK-MAINE1969",
         "CD-S-FRANK-OBIT1969",
         "CD-S-HELEN-MARRIAGE1930",
-        "CD-S-BUDDY-OBIT2019"
+        "CD-S-BUDDY-OBIT2019",
+        "GR-S-POLAND-WEDDING1932"
       ],
       "relatedStoryIds": [
+        "marjorie-gorham-from-school-to-round-pond",
         "round-pond-and-waldoboro",
         "captain-poland-home"
       ],
       "scenes": [
         {
+          "id": "poland-gorham-wiscasset",
+          "title": "A 1932 wedding joins two villages",
+          "text": "Marjorie Gorham of the Round Pond family and Frank Poland, the son of Harry Poland of Friendship, married in Wiscasset on 21 March 1932. The Rockland Courier-Gazette printed the notice the following week.",
+          "personIds": [
+            "I56",
+            "I57"
+          ],
+          "sourceIds": [
+            "GR-S-POLAND-WEDDING1932"
+          ]
+        },
+        {
           "id": "poland-household-1950",
-          "title": "Eight Polands under one roof",
-          "text": "Frank was born in Friendship. By 1950, he and Marjorie were raising their family in Bristol. The census lists their six children at home, from seventeen-year-old Edward, known as Buddy, to four-year-old Jon.",
+          "title": "Frank’s household and his lobster trade",
+          "text": "The 1950 census lists Frank and Marjorie and six children at home in Bristol, from seventeen-year-old Buddy to four-year-old Jon. Read across Frank’s row to find fisherman in the occupation column and lobster in the industry column. He was working for himself.",
           "personIds": [
             "I56",
             "I57",
@@ -43895,7 +44224,12 @@
             "M-S-POLAND1950",
             "CD-S-BUDDY-OBIT2019"
           ],
-          "mediaId": "h10-m-s-poland1950"
+          "mediaId": "h10-m-s-poland1950",
+          "image": {
+            "caption": "Frank’s fishing entry is on line 18. Marjorie and six children follow.",
+            "src": "assets/h10-a-poland1950-full.jpg",
+            "alt": "The original Bristol census sheet for Frank and Marjorie Poland’s household"
+          }
         },
         {
           "id": "buddy-builds-skimmer",
@@ -43940,8 +44274,8 @@
       "id": "leroy-and-gladys-from-appleton-to-waldoboro",
       "title": "LeRoy and Gladys Dyer from Appleton to Waldoboro",
       "subtitle": "Maine and Portsmouth, New Hampshire · 1910–1953",
-      "excerpt": "Their Portsmouth marriage return names both families. Two censuses then trace their household from Appleton to Waldoboro.",
-      "body": "A Maine birth index, a New Hampshire marriage return and two census households trace LeRoy Dyer and Gladys Philbrook across four decades.",
+      "excerpt": "Their Portsmouth marriage return names both families. The censuses follow LeRoy from building truck bodies to working for himself as a welder.",
+      "body": "LeRoy Dyer and Gladys Philbrook married in Portsmouth in 1933. In Appleton, LeRoy built truck bodies. By 1950 their family had moved to Waldoboro, where he made a living welding and repairing vehicles.",
       "personIds": [
         "I58",
         "I59",
@@ -43953,7 +44287,8 @@
         "S58",
         "S50",
         "S52",
-        "M-S-CLAYTON-OBIT"
+        "M-S-CLAYTON-OBIT",
+        "D22-W-S-DYER-CENSUS1920"
       ],
       "relatedStoryIds": [
         "round-pond-and-waldoboro",
@@ -43988,18 +44323,96 @@
           "mediaId": "doc-dyer-philbrook-1933"
         },
         {
+          "id": "dyer-burkettville-truck-bodies",
+          "title": "Building truck bodies in Appleton",
+          "text": "In 1940, LeRoy and Gladys lived in the Burkettville part of Appleton with Clayton and Maxine. The enumerator recorded LeRoy as a truck body builder. The census spells the family name Dyer, even though the search index reads it as Dyar.",
+          "personIds": [
+            "I58",
+            "I59"
+          ],
+          "sourceIds": [
+            "S50"
+          ]
+        },
+        {
           "id": "dyer-family-to-waldoboro",
-          "title": "From Appleton to Waldoboro",
-          "text": "The 1940 census places the family in Appleton. By the 1950 census they were in Waldoboro. Their son Clayton graduated from high school there in 1953, before leaving for the Air Force and eventually teaching biology in South Portland.",
+          "title": "A welder’s household in Waldoboro",
+          "text": "In 1950, the census found LeRoy and Gladys in Waldoboro with Clayton, Maxine and Donald. LeRoy reported forty-eight hours of work the previous week and was listed as a self-employed welder in garage repair. Clayton graduated from high school in Waldoboro three years later.",
           "personIds": [
             "I58",
             "I59",
             "M-CLAYTON-DYER"
           ],
           "sourceIds": [
-            "S50",
             "S52",
             "M-S-CLAYTON-OBIT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marjorie-gorham-from-school-to-round-pond",
+      "title": "Marjorie Gorham from Lincoln Academy to Round Pond",
+      "subtitle": "Round Pond, Newcastle and Wiscasset, Maine · 1914–1950",
+      "excerpt": "Marjorie grew up in a postmaster’s household, was listed in Lincoln Academy’s class of 1931, and married Frank Poland in Wiscasset the next spring.",
+      "body": "Marjorie’s birth return and school records follow her from Round Pond to Lincoln Academy. A newspaper announcement records her wedding in Wiscasset, and the 1950 census shows the household she and Frank raised back in Bristol.",
+      "personIds": [
+        "I57",
+        "I62",
+        "I63",
+        "I56"
+      ],
+      "sourceIds": [
+        "S56",
+        "S60",
+        "GR-S-MARJORIE-LA1931",
+        "GR-S-LA-AERIE2022",
+        "GR-S-POLAND-WEDDING1932",
+        "M-S-POLAND1950"
+      ],
+      "relatedStoryIds": [
+        "frank-marjorie-and-buddy-round-pond",
+        "round-pond-and-waldoboro"
+      ],
+      "scenes": [
+        {
+          "id": "marjorie-postmasters-daughter",
+          "title": "A postmaster’s daughter in Round Pond",
+          "text": "Marjorie was born in Round Pond in 1914. Her birth return records her father, Frank E. Gorham, as the postmaster and spells her given names Marjourie Hahurs. Her parents’ marriage return names her mother as Alice Farrin.",
+          "personIds": [
+            "I57",
+            "I62",
+            "I63"
+          ],
+          "sourceIds": [
+            "S56",
+            "S60"
+          ],
+          "mediaId": "doc-marjourie-1914"
+        },
+        {
+          "id": "marjorie-lincoln-academy",
+          "title": "The Lincoln Academy class of 1931",
+          "text": "Lincoln Academy lists Marjorie Gorham in its class of 1931. Decades later, the school recorded a gift in memory of Marjorie Gorham Poland and printed the same class year beside her married name.",
+          "personIds": [
+            "I57"
+          ],
+          "sourceIds": [
+            "GR-S-MARJORIE-LA1931",
+            "GR-S-LA-AERIE2022"
+          ]
+        },
+        {
+          "id": "marjorie-wiscasset-round-pond",
+          "title": "A wedding in Wiscasset",
+          "text": "On 21 March 1932, Marjorie married Frank Poland in Wiscasset. The Rockland paper traced the couple back to their two villages, Marjorie to Round Pond and Frank to Friendship. By 1950 the couple’s household in Bristol included six children.",
+          "personIds": [
+            "I57",
+            "I56"
+          ],
+          "sourceIds": [
+            "GR-S-POLAND-WEDDING1932",
+            "M-S-POLAND1950"
           ]
         }
       ]
@@ -44028,7 +44441,7 @@
   ],
   "stats": {
     "people": 420,
-    "sources": 586,
+    "sources": 591,
     "mortality": {
       "deceased": 364,
       "dated": 229,
