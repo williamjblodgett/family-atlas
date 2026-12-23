@@ -30470,7 +30470,16 @@
       "title": "Clayton Arthur Dyer obituary, 2020",
       "url": "https://www.hobbsfuneralhome.com/obituaries/clayton-dyer",
       "type": "Obituary",
-      "detail": "Official funeral-home obituary. Identifies parents LeRoy C. Dyer and Gladys M. Philbrook Dyer, deceased brother Donald L., and sister Maxine Poland. Birth and death dates are family-reported."
+      "detail": "Official funeral-home obituary. Identifies parents LeRoy C. Dyer and Gladys M. Philbrook Dyer, deceased brother Donald L., and sister Maxine Poland. Birth and death dates are family-reported.",
+      "reading": {
+        "summary": "The family’s obituary follows Clayton from school in Waldoboro to Air Force service, a career teaching biology and family trips outdoors.",
+        "details": [
+          "Clayton finished high school in Waldoboro in 1953, worked as an Air Force radar technician from 1954 to 1957, and earned a science education degree at the University of Maine in 1961.",
+          "He taught at South Portland High School from 1961 to 1990, led the department for five years, helped develop the AP Biology course and received Maine’s biology teaching award from the National Association of Biology Teachers in 1969.",
+          "The family remembered a nine-week U.S. camping trip in 1972, a five-week trip to the Canadian Maritimes the following year and his first ski lessons at age 40."
+        ],
+        "images": []
+      }
     },
     {
       "id": "M-S-APPLETON1951",
@@ -39236,6 +39245,83 @@
         "details": [],
         "images": []
       }
+    },
+    {
+      "id": "STORY-S-CAROL-WALDOBORO2017",
+      "title": "Waldoboro’s 2016–2017 town report dedication to Carol Blodgett",
+      "url": "https://cms9files.revize.com/waldoborome/Document_Center/Government/Town%20Report/17townReport.pdf#page=5",
+      "type": "Municipal annual report",
+      "detail": "Jean Lawrence’s dedication, printed page 2, PDF page 5. Published by the Town of Waldoboro during Carol’s lifetime.",
+      "reading": {
+        "summary": "The town recognized Carol for years of work and volunteering in Waldoboro.",
+        "details": [
+          "The report describes Carol’s training at Becker College, her 1963 wedding, and the couple’s move to Waldoboro as Bill began teaching there.",
+          "Carol volunteered in the schools, worked as an aide at Miller Elementary and later took a medical secretary position at Miles Memorial Hospital in Damariscotta.",
+          "The dedication also records her work at the polls, on Waldoboro Day, with the Lions Club and as secretary to the historical society’s trustees. It describes Bill’s teaching and later public service."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-MAXINE-PENBAY2024",
+      "title": "Maxine Poland’s family obituary in the PenBay Pilot",
+      "url": "https://www.penbaypilot.com/print_boothbay_register/article/gail-maxine-poland-obituary/189993",
+      "type": "Family obituary",
+      "detail": "Published 13 August 2024. The family obituary is later testimony about the wedding, work and family traditions. The July 1955 engagement announcement is a contemporary source.",
+      "reading": {
+        "summary": "Maxine and Jimmy met at a dance, followed his Navy assignments west, and returned to raise their family in Round Pond.",
+        "details": [
+          "The obituary gives the wedding date as 6 August 1955 and says Maxine joined Jimmy in California and Washington while he was in the Navy.",
+          "It names Oakland Telephone Company and Masters Machine Company as her employers, and gives her time as a shipping clerk as 33 years.",
+          "The family remembers watching the Fourth of July parade from their home and the couple dancing to country music together."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-JUDSON-FARROW142",
+      "title": "Farrow’s record of the Philbrook inscriptions on Islesboro",
+      "url": "https://ldsgenealogy.com/books2/historyofislesbo00farr_0.pdf#page=188",
+      "type": "Published gravestone transcription",
+      "detail": "John Pendleton Farrow, History of Islesborough, Maine (1893), printed page 142. The source is a transcription in an island history.",
+      "reading": {
+        "summary": "The published inscriptions list a Judson Philbrook lost at sea in 1868 and a Judson Philbrook Jr. lost at sea in 1875.",
+        "details": [
+          "Farrow transcribes 30 January 1868 for the elder Judson and 23 April 1875 for Judson Jr. A separate compilation gives 31 January for the captain, so the profile retains the shared death year.",
+          "On the same page, Jane is identified as Judson’s wife and Deacon John Pendleton’s daughter. Her entry gives 18 January 1888.",
+          "The inscriptions record the losses but give no vessel or circumstances for either man. The later account of the Gulf Stream gale comes from Sinnett."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-JUDSON-ISLESBORO294",
+      "title": "Islesboro Historical Society’s family entry for the younger Judson",
+      "url": "https://www.islesborohistorical.org/year2/fam294.html",
+      "type": "Historical-society genealogy compilation",
+      "detail": "Family 294, child 3. The Year Round genealogy gives Judson Augustus as the son of Captain Judson and Jane Pendleton.",
+      "reading": {
+        "summary": "The compilation agrees that Judson Augustus was lost at sea in April 1875. It gives a different day and vessel from Sinnett.",
+        "details": [
+          "The compilation names 15 April and the schooner Mark Pendleton. Farrow’s transcribed inscription and Sinnett both give 23 April. Sinnett names the schooner Mary Pendleton.",
+          "It gives a birth year of 1855. Sinnett prints 1845 but also gives an age of nineteen at death in 1875. These details are left as reported."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-MARK-PENDLETON1916",
+      "title": "The schooner Mark Pendleton in the 1916 U.S. merchant vessel list",
+      "url": "https://gloucester-ma.gov/DocumentCenter/View/4717/1916?bidId=#page=57",
+      "type": "Federal vessel register",
+      "detail": "Merchant Vessels of the United States, 1916, printed page 49, official number 120006. Digital copy hosted by the City of Gloucester.",
+      "reading": {
+        "summary": "The register lists a schooner named Mark Pendleton built at Bath, Maine, in 1890, fifteen years after Judson Augustus was lost.",
+        "details": [
+          "The listed vessel could not have been the ship involved in 1875. The entry does not rule out an earlier namesake or establish the identity of the ship in Sinnett’s account."
+        ],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -39345,28 +39431,93 @@
     },
     {
       "id": "ontario-to-maine",
-      "title": "From Ontario to the Maine coast",
+      "title": "Rosamond MacPherson, from Ontario to Maine",
       "subtitle": "Peterborough, Ontario · Brooksville, Maine",
-      "body": "Rosamond Kathleen MacPherson was born in Peterborough, Ontario, in 1908 to Joseph Angus McPherson and Rose Shannon. By 1950 she was living in Brooksville, Maine, with her husband, Seth Blodgett, and their son William. Her obituary names another son, Charles Shannon Blodgett.",
+      "body": "Rosamond Kathleen MacPherson was born on Patterson Street in Peterborough, Ontario. By 1940 she was living in Brooksville, Maine. A family photograph shows Rosamond and her husband, Seth.",
       "personIds": [
         "I6",
         "I20",
         "I21",
-        "I3"
+        "I3",
+        "I22",
+        "P-KATHERINE-MAY-MACPHERSON",
+        "P-JOHN-ROBERT-BUCHANAN",
+        "I5",
+        "P-CHARLES-SHANNON"
       ],
       "sourceIds": [
         "S18",
         "S7",
-        "S6"
+        "S6",
+        "H1-S-PATTERSON1911",
+        "H1-S-KATHERINE1908-ORIGINAL",
+        "S26",
+        "PM2-S-GRAM-AND-BAMPI"
       ],
-      "excerpt": "Rosamond MacPherson was born in Ontario and later raised a family with Seth Blodgett in coastal Maine.",
-      "relatedStoryIds": []
+      "excerpt": "As a child, Rosamond lived a few doors from her grandfather in Peterborough. A family photograph shows her years later with Seth Blodgett.",
+      "relatedStoryIds": [
+        "H1-STORY-PATTERSON",
+        "farmer-and-teacher"
+      ],
+      "scenes": [
+        {
+          "id": "rosamond-patterson-birth",
+          "title": "Christmas Eve on Patterson Street",
+          "text": "Rosamond Kathleen was born on 24 December 1908 at 533 Patterson Street in Peterborough, Ontario. Her birth registration names Rose Shannon as her mother and Joseph Angus McPherson, a merchant, as her father.",
+          "personIds": [
+            "I6",
+            "I20",
+            "I21"
+          ],
+          "sourceIds": [
+            "S18"
+          ],
+          "mediaId": "doc-rosamond-1908"
+        },
+        {
+          "id": "rosamond-patterson-family",
+          "title": "Her grandfather lived a few doors away",
+          "text": "The 1911 census lists two-year-old Rosamond at number 533 with her parents and three older siblings. A few doors away at 525, her grandfather Angus lived with his daughter Katherine and her husband, John Buchanan. Both households appear on the same census page.",
+          "personIds": [
+            "I6",
+            "I20",
+            "I21",
+            "I22",
+            "P-KATHERINE-MAY-MACPHERSON",
+            "P-JOHN-ROBERT-BUCHANAN"
+          ],
+          "sourceIds": [
+            "H1-S-PATTERSON1911",
+            "S18",
+            "H1-S-KATHERINE1908-ORIGINAL"
+          ],
+          "mediaId": "h1-patterson-families-1911"
+        },
+        {
+          "id": "rosamond-and-seth-brooksville",
+          "title": "A family in Brooksville",
+          "text": "The 1940 census places Rosamond in Brooksville, Maine. In 1950, she and Seth were living there with their son William. Her obituary also names their son Charles. The family kept this photograph of the couple under the title “Gram & Bampi.” Its date and place are unknown.",
+          "personIds": [
+            "I6",
+            "I5",
+            "I3",
+            "P-CHARLES-SHANNON"
+          ],
+          "sourceIds": [
+            "S7",
+            "S26",
+            "S6",
+            "PM2-S-GRAM-AND-BAMPI"
+          ],
+          "mediaId": "pm2-pm2-s-gram-and-bampi"
+        }
+      ]
     },
     {
       "id": "round-pond-and-waldoboro",
-      "title": "Gail Dyer and James Poland",
-      "subtitle": "Lincoln County, Maine · 1955",
-      "body": "In 1955, Gail Dyer’s family lived in Waldoboro and James Poland’s in Round Pond. When they announced their engagement, James was serving in the Navy in Philadelphia. They married that August.",
+      "title": "Maxine and Jimmy Poland in Round Pond",
+      "subtitle": "Maine, California and Washington",
+      "body": "Maxine met Jimmy at a dance and married him in 1955. His Navy service took them to the West Coast. They came back to Round Pond, where they raised their family and still went out dancing together.",
       "personIds": [
         "I54",
         "I55",
@@ -39375,10 +39526,56 @@
       ],
       "sourceIds": [
         "S53",
-        "S54"
+        "S54",
+        "STORY-S-MAXINE-PENBAY2024"
       ],
-      "excerpt": "Gail’s family was in Waldoboro and James’s was in Round Pond. He was serving in Philadelphia when they announced their engagement.",
-      "relatedStoryIds": []
+      "excerpt": "They met at a dance in South Waldoboro, went west during Jimmy’s Navy service, and came home to raise a family in Round Pond.",
+      "relatedStoryIds": [
+        "M-STORY-DYER-TEACHER",
+        "captain-poland-home"
+      ],
+      "scenes": [
+        {
+          "id": "maxine-south-waldoboro-dance",
+          "title": "A dance in South Waldoboro",
+          "text": "Gail Maxine Dyer grew up in Waldoboro and went to business college after high school. She met Jimmy Poland at a dance in South Waldoboro. When the Bangor Daily News printed their engagement in July 1955, he was in the Navy, stationed in Philadelphia. They married on 6 August.",
+          "personIds": [
+            "I55",
+            "I54",
+            "I58"
+          ],
+          "sourceIds": [
+            "S53",
+            "STORY-S-MAXINE-PENBAY2024",
+            "S54"
+          ],
+          "mediaId": "photo-gail"
+        },
+        {
+          "id": "maxine-jimmy-west-coast",
+          "title": "California and Washington",
+          "text": "Maxine joined Jimmy on the West Coast while he was in the Navy. Her family remembered time in California and Washington and her job at the Oakland Telephone Company. Back in Maine, she worked as a shipping clerk at Masters Machine Company for thirty-three years, retiring in 2002.",
+          "personIds": [
+            "I55",
+            "I54"
+          ],
+          "sourceIds": [
+            "STORY-S-MAXINE-PENBAY2024"
+          ]
+        },
+        {
+          "id": "maxine-round-pond-parade",
+          "title": "The Fourth of July in Round Pond",
+          "text": "They raised their family in Round Pond, where friends and relatives came over to watch the Fourth of July parade. The two still went dancing to country music on Saturday nights. The family remembered other dancers making room on the floor to watch them. They had just marked sixty-nine years of marriage when Maxine died in 2024.",
+          "personIds": [
+            "I55",
+            "I54"
+          ],
+          "sourceIds": [
+            "STORY-S-MAXINE-PENBAY2024"
+          ]
+        }
+      ]
     },
     {
       "id": "cork-stonecutter",
@@ -39559,7 +39756,7 @@
       "id": "carol-bill-family",
       "title": "Carol and Bill Blodgett in Waldoboro",
       "subtitle": "Waldoboro, Maine",
-      "body": "Carol Ann Ahearn and William “Bill” Blodgett made their home in Waldoboro, Maine. Carol’s obituary remembers their life together and names their four children, Seth, John, Theresa and Kathleen.",
+      "body": "Carol grew up in Needham, trained as a medical secretary and made her home with Bill in Waldoboro. The town report dedicated a page to the work she did in the schools, at Miles Memorial Hospital and with local organizations.",
       "personIds": [
         "I3",
         "I4",
@@ -39573,13 +39770,14 @@
       "sourceIds": [
         "S3",
         "FB-S-CHARLES-RITA-PHOTO",
-        "S27"
+        "S27",
+        "STORY-S-CAROL-WALDOBORO2017"
       ],
       "scenes": [
         {
           "id": "carol-parents-charles-rita",
-          "title": "Charles and Rita’s only child",
-          "text": "Carol Ann Ahearn grew up in Needham, Massachusetts. Her obituary remembers her as the only child of Charles Ahearn and Rita Fay, pictured here beside a car.",
+          "title": "From Needham to Becker College",
+          "text": "Carol Ann Ahearn grew up in Needham, Massachusetts, the only child of Charles Ahearn and Rita Fay, pictured beside a car. Carol went to Becker College and trained as a medical secretary.",
           "personIds": [
             "I26",
             "I35",
@@ -39587,16 +39785,16 @@
           ],
           "sourceIds": [
             "FB-S-CHARLES-RITA-PHOTO",
-            "S27",
-            "S3"
+            "S3",
+            "STORY-S-CAROL-WALDOBORO2017"
           ],
           "mediaId": "photo-charles-rita-ahearn",
-          "textTemplate": "Carol Ann Ahearn grew up in Needham, Massachusetts. Her obituary remembers her as the only child of Charles Ahearn and Rita Fay, pictured here beside a car.\n\n{{family: I26}}"
+          "textTemplate": "Carol Ann Ahearn grew up in Needham, Massachusetts, the only child of Charles Ahearn and Rita Fay, pictured beside a car. Carol went to Becker College and trained as a medical secretary.\n\n{{family: I26}}"
         },
         {
           "id": "carol-bill-waldoboro",
-          "title": "Life in Waldoboro",
-          "text": "Carol and William “Bill” Blodgett made their home in Waldoboro, on the Maine coast. They had four children, Seth, John, Theresa and Kathleen. When Carol died in 2018, her obituary named them alongside the town where she and Bill had made their life together.",
+          "title": "Two careers and four children in Waldoboro",
+          "text": "Carol and Bill married on 24 August 1963 and came to Waldoboro as Bill began teaching at the high school. They raised four children. Carol volunteered in the schools and worked as a teacher’s aide at Miller Elementary. She later put her college training to use as a medical secretary at Miles Memorial Hospital in Damariscotta.",
           "personIds": [
             "I3",
             "I4",
@@ -39606,11 +39804,24 @@
             "P-KATHLEEN-LEEMAN"
           ],
           "sourceIds": [
+            "STORY-S-CAROL-WALDOBORO2017",
             "S3"
+          ],
+          "mediaId": "photo-carol"
+        },
+        {
+          "id": "carol-town-dedication",
+          "title": "The town dedicates a page to Carol",
+          "text": "By the time Waldoboro dedicated part of its 2016–2017 town report to Carol, many residents knew her from the polls, the Lions Club or Waldoboro Day. She served as secretary to the historical society’s trustees. Jean Lawrence’s dedication remembered the small jobs, too, including dusting the old Boggs Schoolhouse.",
+          "personIds": [
+            "I4"
+          ],
+          "sourceIds": [
+            "STORY-S-CAROL-WALDOBORO2017"
           ]
         }
       ],
-      "excerpt": "Carol grew up in Needham, Massachusetts. She and Bill Blodgett made their home in Waldoboro, Maine, and had four children.",
+      "excerpt": "Carol and Bill raised four children in Waldoboro. The town later honored Carol for her work in the schools, at the hospital and around the community.",
       "relatedStoryIds": [
         "ahearn-providence-police",
         "farmer-and-teacher"
@@ -39801,13 +40012,55 @@
       "body": "Clayton Arthur Dyer worked as an Air Force radar technician before becoming a biology teacher at South Portland High School. He taught there from 1961 to 1990 and was named Maine’s Biology Teacher of the Year in 1969.\n\nHis obituary remembers another side of his life at home. The family took long camping trips, including a nine-week trip across the United States in 1972.",
       "personIds": [
         "M-CLAYTON-DYER",
-        "I55"
+        "I55",
+        "I58",
+        "I59"
       ],
       "sourceIds": [
         "M-S-CLAYTON-OBIT"
       ],
-      "excerpt": "Clayton Dyer went from Air Force radar work to a biology classroom. He spent nearly thirty years teaching at South Portland High School.",
-      "relatedStoryIds": []
+      "excerpt": "Clayton went from Air Force radar work to teaching biology. He helped develop South Portland High’s AP Biology course and planned long camping trips with his family.",
+      "relatedStoryIds": [
+        "round-pond-and-waldoboro",
+        "H7-M-STORY-ARTHUR-BERNICE"
+      ],
+      "scenes": [
+        {
+          "id": "clayton-air-force",
+          "title": "From Waldoboro to the Air Force",
+          "text": "Clayton Dyer grew up in Waldoboro and graduated from the local high school in 1953. The next year he entered the Air Force, where he worked on aircraft radar. After his service, he studied science education at the University of Maine and graduated in 1961.",
+          "personIds": [
+            "M-CLAYTON-DYER",
+            "I58",
+            "I59"
+          ],
+          "sourceIds": [
+            "M-S-CLAYTON-OBIT"
+          ]
+        },
+        {
+          "id": "clayton-south-portland-classroom",
+          "title": "Twenty-nine years teaching biology",
+          "text": "Clayton began teaching at South Portland High School in 1961. He spent five years as department head and helped develop the school’s Advanced Placement Biology class. The National Association of Biology Teachers honored him as Maine’s Biology Teacher of the Year in 1969. He also spent a season coaching junior varsity baseball. His team went undefeated.",
+          "personIds": [
+            "M-CLAYTON-DYER"
+          ],
+          "sourceIds": [
+            "M-S-CLAYTON-OBIT"
+          ]
+        },
+        {
+          "id": "clayton-camping-with-family",
+          "title": "Nine weeks on the road",
+          "text": "The family remembered Clayton planning long camping trips. In 1972, they spent nine weeks crossing the United States, stopping at national parks and monuments. The next year they took five weeks to explore the Canadian Maritimes. Clayton liked to learn new things outdoors, too. He took up skiing at forty.",
+          "personIds": [
+            "M-CLAYTON-DYER"
+          ],
+          "sourceIds": [
+            "M-S-CLAYTON-OBIT"
+          ]
+        }
+      ]
     },
     {
       "id": "M-STORY-JUDSON-PARENTS",
@@ -39909,9 +40162,9 @@
     },
     {
       "id": "M-STORY-CAPTAIN-JUDSON",
-      "title": "The sea captain and the farmer named Judson",
+      "title": "The Philbrooks named Judson",
       "subtitle": "Islesboro, Maine · 1868",
-      "body": "Angelia Philbrook had two Judsons in her family. Her brother was a sea captain. Her son, born in 1848, became a farmer in Appleton.\n\nSinnett’s 1911 family history says the captain commanded ships for more than twenty-five years. His wife and young son joined him on some Atlantic voyages. The same account says he was knocked overboard from the brig Julia Arey in a gale on 30 January 1868. That account comes from the later family history.",
+      "body": "Angelia’s brother Judson became a sea captain. Her son Judson farmed in Appleton. The island’s gravestone inscriptions remember the captain and a third Judson, his son, both lost at sea.",
       "personIds": [
         "M-CAPTAIN-JUDSON-PHILBROOK",
         "M-JANE-PENDLETON",
@@ -39919,10 +40172,73 @@
         "I79"
       ],
       "sourceIds": [
-        "M-S-PERRY1911"
+        "M-S-PERRY1911",
+        "M-S-JUDSON1917",
+        "DM-S-PERRY-DATE-PAGES",
+        "STORY-S-JUDSON-FARROW142",
+        "STORY-S-JUDSON-ISLESBORO294",
+        "STORY-S-MARK-PENDLETON1916"
       ],
-      "excerpt": "Angelia’s brother commanded ships. Her son, who shared his uncle’s name, became a farmer in Appleton.",
-      "relatedStoryIds": []
+      "excerpt": "Angelia’s brother went to sea, while her son became a farmer. The captain and his own son both died at sea, seven years apart.",
+      "relatedStoryIds": [
+        "M-STORY-JUDSON-PARENTS",
+        "M-STORY-ISLAND-MARINERS"
+      ],
+      "scenes": [
+        {
+          "id": "judson-captain-and-farmer",
+          "title": "Angelia’s brother and her son",
+          "text": "Angelia Philbrook’s brother Judson went to sea. Her son Judson, born in 1848, later farmed in Appleton. The farmer’s death card names Angelia and Elbridge as his parents and gives his own occupation, keeping the two Judsons distinct.",
+          "personIds": [
+            "M-ANGELIA-PHILBROOK",
+            "M-CAPTAIN-JUDSON-PHILBROOK",
+            "I79"
+          ],
+          "sourceIds": [
+            "M-S-PERRY1911",
+            "M-S-JUDSON1917"
+          ],
+          "mediaId": "M-MEDIA-JUDSON-DEATH1917"
+        },
+        {
+          "id": "judson-voyages-and-gale",
+          "title": "Voyages with Jane and their son",
+          "text": "In Sinnett’s family history, the older Judson sailed to Scotland at sixteen and went on to command ships for more than twenty-five years. His wife Jane and their young son joined him on some Atlantic crossings.\n\nIn January 1868, he was commanding the brig Julia Arey in a Gulf Stream gale. Sinnett says a line broke and a block struck the captain, knocking him overboard.",
+          "personIds": [
+            "M-CAPTAIN-JUDSON-PHILBROOK",
+            "M-JANE-PENDLETON"
+          ],
+          "sourceIds": [
+            "M-S-PERRY1911",
+            "DM-S-PERRY-DATE-PAGES"
+          ],
+          "image": {
+            "src": "assets/dm-perry1911-p93.jpg",
+            "alt": "Printed page 93 of Sinnett’s Perry family history",
+            "caption": "Sinnett’s 1911 family history describes the voyages and the loss of the captain."
+          }
+        },
+        {
+          "id": "judson-island-inscriptions",
+          "title": "Two losses recorded on Islesboro",
+          "text": "In 1893, island historian John Pendleton Farrow recorded inscriptions for Captain Judson and his son, Judson Augustus. The captain was lost in 1868. His son was lost in April 1875. Jane’s inscription is on the same page.\n\nFarrow and Sinnett give 23 April for the son’s death. The historical society’s compilation gives 15 April and names the schooner Mark Pendleton, while Sinnett names the Mary Pendleton. The federal register lists a Mark Pendleton built fifteen years after the loss. The exact day and vessel remain open.",
+          "personIds": [
+            "M-CAPTAIN-JUDSON-PHILBROOK",
+            "M-JANE-PENDLETON"
+          ],
+          "sourceIds": [
+            "STORY-S-JUDSON-FARROW142",
+            "DM-S-PERRY-DATE-PAGES",
+            "STORY-S-JUDSON-ISLESBORO294",
+            "STORY-S-MARK-PENDLETON1916"
+          ],
+          "image": {
+            "src": "assets/dm-perry1911-p95.jpg",
+            "alt": "Sinnett’s printed account of Judson Augustus Philbrook’s loss at sea",
+            "caption": "Sinnett’s printed page 95 reports the loss and names the schooner Mary Pendleton."
+          }
+        }
+      ]
     },
     {
       "id": "DA-P-STORY-YOUNG-RECORDS",
@@ -40093,7 +40409,7 @@
         {
           "id": "patterson-533",
           "title": "Rosamond’s family down the street",
-          "text": "At 533 Patterson Street lived another Angus MacPherson with his wife Rose Shannon and their children James, Mary, Bertha and two-year-old Rosamond. Rosamond’s birth record gives her father’s full name as Joseph Angus and records the same address.",
+          "text": "At 533 Patterson Street lived Katherine’s brother Joseph Angus MacPherson with his wife Rose Shannon. The census lists Shannon, Mary A., Bernadine and two-year-old Rosamond. Rosamond’s birth registration gives her father’s full name as Joseph Angus and records the same address.",
           "personIds": [
             "I20",
             "I21",
@@ -40204,7 +40520,8 @@
       ],
       "excerpt": "Katherine MacPherson had family under her roof and down the street. After John died, she and her daughter Mary started a new household at Youngs Point.",
       "relatedStoryIds": [
-        "H7-P-STORY-MARY-RODDY"
+        "H7-P-STORY-MARY-RODDY",
+        "ontario-to-maine"
       ]
     },
     {
@@ -42949,7 +43266,7 @@
   ],
   "stats": {
     "people": 419,
-    "sources": 565,
+    "sources": 570,
     "mortality": {
       "deceased": 363,
       "dated": 228,
