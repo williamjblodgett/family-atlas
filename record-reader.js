@@ -76,12 +76,17 @@ export function createRecordReader({dialog, content, sources, media, people, nam
     content.innerHTML = `<header id="reader-header"><div><p class="eyebrow">${escape(item ? item.kind === 'photo' ? 'Family photograph' : item.kind === 'place' ? 'A place in our story' : 'Original record' : source?.type || 'Source notes')}</p><h2 id="reader-title">${escape(title)}</h2>${item?.dateLabel || item?.year ? `<p class="reader-subtitle">${escape(item.dateLabel || item.year)}</p>` : ''}</div></header>
       <div id="reader-tabs" class="reader-tabs" role="group" aria-label="Record view" ${!page ? 'hidden' : ''}><button type="button" data-reader-view="document" aria-pressed="${entry.pane === 'document'}">Record image</button><button type="button" data-reader-view="reading" aria-pressed="${entry.pane === 'reading'}">Read notes</button></div>
       <div id="reader-toolbar" role="toolbar" aria-label="Document controls" ${!page ? 'hidden' : ''}>
-        <div class="reader-zoom-controls"><button id="reader-zoom-out" type="button" aria-label="Zoom out">−</button><output id="reader-zoom-level" aria-live="polite">Fitting…</output><button id="reader-zoom-in" type="button" aria-label="Zoom in">+</button></div><button id="reader-fit" type="button">Fit width</button><button id="reader-fit-page" type="button">Whole page</button><button id="reader-actual" type="button">100%</button><button id="reader-rotate" type="button">Rotate</button>
-        ${pages.length > 1 ? `<div class="reader-page-controls"><button type="button" data-reader-page="-1" ${entry.page === 0 ? 'disabled' : ''}>Previous page</button><span>Saved page ${entry.page + 1} of ${pages.length}</span><button type="button" data-reader-page="1" ${entry.page === pages.length - 1 ? 'disabled' : ''}>Next page</button></div>` : ''}
+        <div class="reader-zoom-controls"><button id="reader-zoom-out" type="button" aria-label="Zoom out">−</button><output id="reader-zoom-level" aria-live="polite">Fitting…</output><button id="reader-zoom-in" type="button" aria-label="Zoom in">+</button></div>
+        <details class="reader-image-tools">
+          <summary>Image tools</summary>
+          <div class="reader-image-actions"><button id="reader-fit" type="button">Fit width</button><button id="reader-fit-page" type="button">Whole page</button><button id="reader-actual" type="button">Actual size</button><button id="reader-rotate" type="button">Rotate</button></div>
+        </details>
+        ${pages.length > 1 ? `<div class="reader-page-controls"><button type="button" data-reader-page="-1" aria-label="Previous page" ${entry.page === 0 ? 'disabled' : ''}>Previous</button><span role="status"><span class="sr-only">Saved page </span>${entry.page + 1} of ${pages.length}</span><button type="button" data-reader-page="1" aria-label="Next page" ${entry.page === pages.length - 1 ? 'disabled' : ''}>Next</button></div>` : ''}
       </div>
       <div id="reader-layout" data-reader-pane="${entry.pane}" class="${!page ? 'reader-no-image' : ''}">
         <section id="reader-document" aria-label="Saved record image" ${!page ? 'hidden' : ''}><div class="reader-image-hint">Use + to enlarge. Drag to move around the page; pinch on a touch screen.</div><div id="reader-image-viewport" tabindex="0" role="region" aria-label="Zoomable record image. Plus and minus zoom; zero fits the width; arrow keys scroll."><div id="reader-image-stage">${page ? `<img id="reader-image" src="${escape(asset(page.src))}" alt="${escape(page.title || title)}" draggable="false">` : ''}</div></div><p class="reader-page-caption">${escape(page?.title || '')}${page?.page ? ` · ${escape(page.page)}` : ''}</p></section>
         <section id="reader-reading-panel" aria-label="Readable record notes"><div class="reader-reading-copy"><p class="eyebrow">Readable notes</p><h3>${item ? 'What this record tells us' : 'About this source'}</h3><p>${escape(summary)}</p>${item?.caption && item.description && item.caption !== item.description ? `<p>${escape(item.caption)}</p>` : ''}
+          ${page?.page ? `<p class="reader-saved-page"><strong>Saved image</strong> · ${escape(page.page)}</p>` : ''}
           ${extraNotes.length ? `<ul class="reader-facts">${extraNotes.map(note => `<li>${escape(note)}</li>`).join('')}</ul>` : ''}
           ${!page ? '<p class="reader-availability">A record image has not been added for this citation. These are the preserved source details and research notes.</p>' : '<p class="reader-availability">These notes summarize the record; the saved image preserves the original wording.</p>'}
           ${events.length ? `<h3>Recorded details</h3><dl class="reader-record-facts">${events.map(recordedDetailMarkup).join('')}</dl>` : ''}
@@ -175,10 +180,23 @@ export function createRecordReader({dialog, content, sources, media, people, nam
     if(button.dataset.readerRetry){render();prepareImage();return;}
     if(button.dataset.readerSource)return open({type:'source',id:button.dataset.readerSource});
     if(button.dataset.readerPerson){close();return onPerson(button.dataset.readerPerson);}
-    if(button.dataset.readerPage){entry.page+=Number(button.dataset.readerPage);entry.zoom=null;entry.rotation=0;entry.left=0;entry.top=0;render();prepareImage();return;}
+    if (button.dataset.readerPage) {
+      const step = button.dataset.readerPage;
+      Object.assign(entry, {page:entry.page + Number(step),zoom:null,rotation:0,left:0,top:0});
+      render();
+      prepareImage();
+      const available = content.querySelector(`[data-reader-page="${step}"]:not(:disabled)`) || content.querySelector('[data-reader-page]:not(:disabled)');
+      available?.focus({preventScroll:true});
+      return;
+    }
     if(button.dataset.readerCopy){const source=sources().get(button.dataset.readerCopy);try{await navigator.clipboard.writeText(citationText(source));byId('reader-copy-status').textContent='Citation copied.';}catch{const text=document.createElement('textarea');text.readOnly=true;text.value=citationText(source);text.className='reader-copy-text';text.setAttribute('aria-label','Citation text to copy');button.after(text);text.focus();text.select();}return;}
     if(button.id==='reader-zoom-in')return zoomTo((entry.zoom||1)*1.25);
     if(button.id==='reader-zoom-out')return zoomTo((entry.zoom||1)*.8);
+    const tools = button.closest('.reader-image-tools');
+    if (tools) {
+      tools.open = false;
+      tools.querySelector('summary').focus({preventScroll:true});
+    }
     if(button.id==='reader-fit')return fit('width');
     if(button.id==='reader-fit-page')return fit('page');
     if(button.id==='reader-actual')return zoomTo(1);

@@ -258,11 +258,12 @@ function renderFamily(known) {
     const label = count ? `${count} ${count === 1 ? 'sibling' : 'siblings'} recorded` : '';
     return familyTile(people.get(id), label);
   }).join('');
-  const levels = $('family-generation-levels');
-  const scrollLeft = levels.dataset.focus === focus.id ? levels.scrollLeft : 0;
-  levels.dataset.focus = focus.id;
-  levels.innerHTML = Array.from({length: state.generations - 1}, (_, i) => i + 2).map(depth => `<button type="button" data-generation-level="${depth}" aria-controls="family-older" aria-pressed="${depth === state.familyGeneration}"><strong>${depth}</strong><span>${h(generationLabel(depth))}</span><small>${[...known.values()].filter(node => node.depth === depth).length} known</small></button>`).join('');
-  levels.scrollLeft = scrollLeft;
+  const generationButtons = Array.from({length: state.generations - 1}, (_, i) => i + 2).map(depth => `<button type="button" data-generation-level="${depth}" aria-controls="family-older" aria-pressed="${depth === state.familyGeneration}"><strong>${depth}</strong><span>${h(generationLabel(depth))}</span><small>${[...known.values()].filter(node => node.depth === depth).length} known</small></button>`);
+  $('family-generation-levels').innerHTML = generationButtons.slice(0, 4).join('');
+  $('family-earlier-levels').innerHTML = generationButtons.slice(4).join('');
+  const earlier = $('earlier-generations');
+  earlier.hidden = generationButtons.length <= 4;
+  if (state.familyGeneration >= 6) earlier.open = true;
   $('family-older').innerHTML = `<h3 id="family-level-title">${h(generationLabel(state.familyGeneration))}</h3><div class="family-grid">${rows.length ? ancestorTiles : '<p class="muted">No connected ancestors have been established at this level yet. Earlier names mentioned in surname research are kept separate until the family connection can be supported.</p>'}</div>`;
   const oldest = [...known.values()].filter(row => row.depth > 0).map(row => people.get(row.id)).filter(p => p.birth?.year).sort((a,b) => a.birth.year - b.birth.year)[0];
   const possible = [...known.values()].filter(row => row.depth > 0 && people.get(row.id).researchOnly).length;
@@ -332,7 +333,7 @@ async function renderPlaces() {
   }
 }
 function mediaCard(item) {
-  return `<button type="button" class="media-card" data-media="${h(item.id)}"><span class="media-image">${asset(item.src) ? `<img src="${h(asset(item.src))}" loading="lazy" alt="${h(item.title)}">` : icon('book')}<span class="media-kind">${h(item.kind === 'photo' ? 'Photograph' : item.kind === 'place' ? 'Place' : 'Document')}</span></span><span class="media-card-body"><span class="media-year">${h(item.dateLabel || item.year || 'Family archive')}</span><strong>${h(item.title)}</strong><span>${h(item.caption || item.description || '')}</span></span></button>`;
+  return `<button type="button" class="media-card" data-media="${h(item.id)}"><span class="media-image">${asset(item.src) ? `<img src="${h(asset(item.src))}" loading="lazy" alt="">` : icon('book')}<span class="media-kind">${h(item.kind === 'photo' ? 'Photograph' : item.kind === 'place' ? 'Place' : 'Document')}</span></span><span class="media-card-body"><span class="media-year">${h(item.dateLabel || item.year || 'Family archive')}</span><strong>${h(item.title)}</strong><span>${h(item.caption || item.description || '')}</span></span></button>`;
 }
 function renderArchive() {
   const items = media.filter(item => state.mediaFilter === 'all' || item.kind === state.mediaFilter);

@@ -68,7 +68,13 @@
           <div id="tree-start" aria-hidden="true"></div>
           <section id="family-generations" class="family-generations" aria-labelledby="family-generations-title" hidden>
             <div class="family-older-heading"><h3 id="family-generations-title">Generations</h3><p>Choose a generation to see its relatives.</p></div>
-            <div id="family-generation-levels" class="generation-jumps" role="group" aria-label="Choose an ancestor generation"></div>
+            <div class="generation-picker">
+              <div id="family-generation-levels" class="generation-jumps" role="group" aria-label="Choose an ancestor generation"></div>
+              <details id="earlier-generations">
+                <summary>Earlier generations</summary>
+                <div id="family-earlier-levels" class="generation-jumps" role="group" aria-label="Earlier ancestor generations"></div>
+              </details>
+            </div>
           </section>
           <div class="tree-controls">
             <div class="tree-mode-control" role="group" aria-label="How to explore the family"><button class="is-active" type="button" data-tree-mode="family" aria-pressed="true" aria-label="Family view"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 8h16M8 8v9"/></svg><span class="mode-label-long">Family view</span><span class="mode-label-short">Family</span></button><button type="button" data-tree-mode="chart" aria-pressed="false" aria-label="Ancestor chart"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="7.5" y="2" width="5" height="4" rx="1"/><rect x="1.5" y="14" width="5" height="4" rx="1"/><rect x="13.5" y="14" width="5" height="4" rx="1"/><path d="M10 6v4M4 14v-4h12v4"/></svg><span class="mode-label-long">Ancestor chart</span><span class="mode-label-short">Chart</span></button><button id="browse-generations" type="button" aria-controls="family-generations"><span class="mode-label-long">Browse generations</span><span class="mode-label-short">Generations</span></button></div>
