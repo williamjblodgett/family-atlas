@@ -230,6 +230,7 @@ function siblingContext(personId, siblingId) {
   if (!connection) return '';
   if (connection.type === 'full') return 'Same parents';
   if (connection.type === 'recorded') return 'Sibling named in records';
+  if (connection.type === 'half' && !connection.parentIds.length) return 'Half sibling named in records';
   const parent = nameOf(people.get(connection.parentIds[0]));
   if (connection.type === 'half') return 'Half sibling through ' + parent;
   if (connection.type === 'possible') return 'Possible shared parent: ' + parent;

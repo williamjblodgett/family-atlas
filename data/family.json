@@ -104,8 +104,8 @@
       "givenName": "William B.",
       "surname": "Blodgett",
       "sex": "M",
-      "living": false,
-      "lifeStatus": "unknown",
+      "living": true,
+      "lifeStatus": "living",
       "birth": {
         "date": "",
         "place": "Manhattan, New York, USA",
@@ -156,19 +156,7 @@
       ],
       "branch": "paternal",
       "generation": 2,
-      "summary": "Born in Manhattan, New York.",
-      "deathResearch": {
-        "status": "not-found",
-        "note": "The 2018 Carol obituary names Bill among her surviving family. No later death record was established in this reviewed source set; life status remains unknown.",
-        "sourceIds": [
-          "S26",
-          "S7",
-          "S4",
-          "S2",
-          "S6",
-          "S3"
-        ]
-      }
+      "summary": "Born in Manhattan, New York."
     },
     {
       "id": "I4",
@@ -256,10 +244,10 @@
         "year": 1894
       },
       "death": {
-        "date": "17 September 1977 (Ancestry tree reported)",
+        "date": "17 September 1977",
         "place": "Castine, Hancock, Maine, USA",
         "year": 1977,
-        "placeEvidence": "Ancestry tree reported"
+        "placeEvidence": "Maine death index"
       },
       "parents": [
         "I7",
@@ -291,11 +279,12 @@
         "PM2-P-S-TOWN-SETH-TREE",
         "PM2-S-GRAM-AND-BAMPI",
         "FB-S-SETH-CHILDHOOD",
-        "B22-R-S-OWNER-RECENT"
+        "B22-R-S-OWNER-RECENT",
+        "CD-S-SETH-MAINE1977"
       ],
       "notes": [
         "His 1894 birth registration names Alden B. Blodgett and Marion P. Tapley as his parents.",
-        "The owner Ancestry tree reports death on 17 September 1977 in Castine, Maine. The cemetery index and Rosamond’s obituary support the year 1977.",
+        "The Maine death index gives 17 September 1977 at Castine, matching the owner tree. The index records age 80, while his 1894 birth registration makes him 82. The cemetery index and Rosamond’s obituary support the death year.",
         "The retained tree reports an earlier marriage to Gertrude Hooper on 23 December 1919. The 1933 book also names her as his wife and a Sedgwick schoolteacher. No date or circumstances when the marriage ended are established; his later family with Rosamond remains intact."
       ],
       "events": [
@@ -309,12 +298,11 @@
         },
         {
           "type": "Death",
-          "date": "17 September 1977 (Ancestry tree reported)",
+          "date": "17 September 1977",
           "place": "Castine, Hancock, Maine, USA",
           "sourceIds": [
-            "PM2-P-S-TOWN-SETH-TREE",
-            "DP-S-BROOKSVILLE-2004",
-            "S6"
+            "CD-S-SETH-MAINE1977",
+            "PM2-P-S-TOWN-SETH-TREE"
           ]
         },
         {
@@ -2131,7 +2119,7 @@
         "year": 1868
       },
       "death": {
-        "date": "In or after 1948",
+        "date": "Between 1948 and April 1950",
         "place": "",
         "year": 1948
       },
@@ -2164,10 +2152,11 @@
         "AFS-S-AHEARN-DIRECTORY1930",
         "P-S-AHEARN1910",
         "AWP-S-JOSEPH-AHEARN1905",
-        "AWP-S-MARY-AHEARN1905"
+        "AWP-S-MARY-AHEARN1905",
+        "CD-S-EDITH-CENSUS1950"
       ],
       "notes": [
-        "The controlled couple appears in the actual 1948 city directory. In or after 1948 is a last-known-alive boundary, not an exact death year; either could have died during that year.",
+        "The 1948 Providence directory lists Joseph and Edith together. The April 1950 Cranston census records Edith as widowed. Joseph’s exact death date and town are still unverified.",
         "The selected About 1868 is age-based: Joseph Michael was 32 at his 25 October 1900 marriage and 34 when Charles was born on 16 May 1902. The 1920 census gives 53, a nearby but differing estimate (about 1866–1867). The retained owner tree itself contains both about 1868 and about 1875; about 1875 remains an Ancestry tree reported alternative, not an established birthday.",
         "His 1900 original marriage and son Charles’s 1902 original birth both call Joseph a police officer or policeman. The 1920 original census describes his work as policeman, City. These establish police work on those dates; no badge number, promotion, specific arrest or continuous service interval is inferred.",
         "The adjacent 1900 original marriage identifies another Providence police officer, James, with the same parents James and Bridget. The controlled biography names James’s mother Bridget O’Brien, father a Cork granite cutter, and wife Mary Hines, establishing the brother added here.",
@@ -2181,10 +2170,11 @@
       "events": [
         {
           "type": "Death",
-          "date": "In or after 1948",
+          "date": "Between 1948 and April 1950",
           "place": "",
           "sourceIds": [
-            "DI-S-AHEARN1948"
+            "DI-S-AHEARN1948",
+            "CD-S-EDITH-CENSUS1950"
           ]
         },
         {
@@ -2274,9 +2264,10 @@
       "summary": "Born 28 July 1868 (1905 census report) in Providence, Rhode Island.",
       "deathResearch": {
         "status": "documented",
-        "note": "The controlled couple appears in the actual 1948 city directory. In or after 1948 is a last-known-alive boundary, not an exact death year; either could have died during that year.",
+        "note": "The 1948 Providence directory lists Joseph and Edith together. The April 1950 Cranston census records Edith as widowed. Joseph’s exact death date and town are still unverified.",
         "sourceIds": [
-          "DI-S-AHEARN1948"
+          "DI-S-AHEARN1948",
+          "CD-S-EDITH-CENSUS1950"
         ]
       }
     },
@@ -2317,7 +2308,8 @@
         "S48",
         "DI-S-AHEARN1948",
         "HB-P-S-EDITH-GEORGIA1957",
-        "AP-WP-MEMORIAL1976"
+        "AP-WP-MEMORIAL1976",
+        "CD-S-EDITH-CENSUS1950"
       ],
       "notes": [
         "The 1948 directory lists Edith and Joseph together in Providence. The Georgia death index supplies Edith’s later death date and place.",
@@ -2340,6 +2332,15 @@
           "place": "New York City, New York, USA",
           "sourceIds": [
             "S48"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "April 1950",
+          "place": "Cranston, Providence, Rhode Island, USA",
+          "description": "Recorded as Edith M. Ahearn, widowed head of a one-person household on Garden City Drive.",
+          "sourceIds": [
+            "CD-S-EDITH-CENSUS1950"
           ]
         }
       ],
@@ -4190,8 +4191,8 @@
       "givenName": "James R.",
       "surname": "Poland",
       "sex": "M",
-      "living": false,
-      "lifeStatus": "unknown",
+      "living": true,
+      "lifeStatus": "living",
       "birth": {
         "date": "",
         "place": "",
@@ -4326,8 +4327,9 @@
       },
       "death": {
         "date": "25 December 1969",
-        "place": "Bristol, Lincoln, Maine, USA",
-        "year": 1969
+        "place": "Round Pond, Bristol, Lincoln, Maine, USA",
+        "year": 1969,
+        "placeEvidence": "Obituary and Maine death index"
       },
       "parents": [
         "I60",
@@ -4352,10 +4354,12 @@
         "S51",
         "S53",
         "S62",
-        "DM-S-FRANK1909"
+        "DM-S-FRANK1909",
+        "CD-S-FRANK-MAINE1969",
+        "CD-S-FRANK-OBIT1969"
       ],
       "notes": [
-        "Death date from the matching cemetery index; exact birth, spouse and parent pair correlate with the existing birth and census records."
+        "The Maine death index gives 25 December 1969 in Bristol. His obituary specifies his home in Round Pond and names his half-sister, Helen Sawyer."
       ],
       "events": [
         {
@@ -4369,9 +4373,10 @@
         {
           "type": "Death",
           "date": "25 December 1969",
-          "place": "Bristol, Lincoln, Maine, USA",
+          "place": "Round Pond, Bristol, Lincoln, Maine, USA",
           "sourceIds": [
-            "DM-S-FRANK1909"
+            "CD-S-FRANK-MAINE1969",
+            "CD-S-FRANK-OBIT1969"
           ]
         }
       ],
@@ -4472,9 +4477,10 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "25 October 1910 (Ancestry tree reported)",
+        "date": "25 October 1910",
         "place": "Unity, Maine, USA",
-        "year": 1910
+        "year": 1910,
+        "placeEvidence": "Maine birth index and marriage return"
       },
       "death": {
         "date": "9 November 1993",
@@ -4505,11 +4511,12 @@
         "DM-S-LEROY1993",
         "M-S-CLAYTON-OBIT",
         "AS-DATE-I58",
-        "D22-W-S-DYER-CENSUS1920"
+        "D22-W-S-DYER-CENSUS1920",
+        "CD-S-LEROY-BIRTH1910"
       ],
       "notes": [
         "The state death index reports 9 November 1993 Waldoboro; record name, location and age agree with the documented family.",
-        "The birth date 25 October 1910 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record.",
+        "Maine’s birth index gives 25 October 1910 at Unity and names Alonzo and Inez Dyer. His 1920 census and 1933 marriage ages fit that year.",
         "His 1933 marriage return and the birth place field in the retained owner Ancestry export both report Unity, Maine. An earlier Site note listed Waldoboro as a conflicting birthplace. The Maine death index records Waldoboro as his death place. The marriage return also names his parents Alonzo Dyer and Inez Gould, both named on his brother Alonzo’s 1922 birth return."
       ],
       "events": [
@@ -4524,11 +4531,12 @@
         },
         {
           "type": "Birth",
-          "date": "25 October 1910 (Ancestry tree reported)",
+          "date": "25 October 1910",
           "place": "Unity, Maine, USA",
           "sourceIds": [
+            "CD-S-LEROY-BIRTH1910",
             "S58",
-            "AS-DATE-I58"
+            "D22-W-S-DYER-CENSUS1920"
           ]
         },
         {
@@ -4543,7 +4551,7 @@
       ],
       "branch": "maternal",
       "generation": 3,
-      "summary": "Born 25 October 1910 (Ancestry tree reported) in Unity, Maine."
+      "summary": "Born 25 October 1910 in Unity, Maine."
     },
     {
       "id": "I59",
@@ -5040,9 +5048,10 @@
         "year": 1892
       },
       "death": {
-        "date": "1 September 1976",
-        "place": "Maine, USA",
-        "year": 1976
+        "date": "17 September 1976 (state index reported)",
+        "place": "Brewer, Penobscot, Maine, USA",
+        "year": 1976,
+        "placeEvidence": "Maine death index"
       },
       "parents": [
         "I77",
@@ -5071,10 +5080,11 @@
         "PM2-A-S-EDWINA1913",
         "PM2-A-S-WINONA1920",
         "D22-W-S-DYER-CENSUS1920",
-        "DP-CS-S-GOULD1900"
+        "DP-CS-S-GOULD1900",
+        "CD-S-INEZ-MAINE1976"
       ],
       "notes": [
-        "The matching cemetery entry supplies 1 September 1976.",
+        "The Maine death index reports 17 September 1976 in Brewer, age 84. The cemetery entry gives 1 September 1976. The state date is preferred pending the death certificate.",
         "Her own 23 July 1910 marriage reports age 18 and Detroit, Maine birthplace; About 1892 is approximate, not an exact birthday. Her son's 1933 marriage reverse gives her age as 40 and birthplace Troy, Maine; another child's original 1922 birth also names Troy. The nearby-town birthplace difference remains unresolved, so only Maine is selected in her birth field.",
         "The birth date 8 July 1892 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record.",
         "The child records for Lawson, Edwina Nina and Winona Amy name her as Ines Gould, Inez E. Gould and Iniz E. Gould respectively, each born Troy. These are controlled spelling variants within the Alonzo Dyer family.",
@@ -5083,9 +5093,10 @@
       "events": [
         {
           "type": "Death",
-          "date": "1 September 1976",
-          "place": "Maine, USA",
+          "date": "17 September 1976 (state index reported)",
+          "place": "Brewer, Penobscot, Maine, USA",
           "sourceIds": [
+            "CD-S-INEZ-MAINE1976",
             "DM-S-INEZ1976"
           ]
         },
@@ -11574,9 +11585,10 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "3 October 1932 (cemetery reported)",
+        "date": "30 October 1932 (family obituary)",
         "place": "Round Pond, Maine, USA",
-        "year": 1932
+        "year": 1932,
+        "placeEvidence": "Family obituary"
       },
       "death": {
         "date": "21 December 2019",
@@ -11594,12 +11606,13 @@
       "sourceIds": [
         "M-S-POLAND1950",
         "M-S-POLAND1940",
-        "DM-S-EDWARD2019"
+        "DM-S-EDWARD2019",
+        "CD-S-BUDDY-OBIT2019"
       ],
       "notes": [
-        "The cemetery entry establishes death as well as the reported birthday. The earlier note withholding birth because life status was unknown no longer applies; the displayed birth date remains cemetery reported.",
-        "The matching cemetery entry names his parents and supplies 21 December 2019.",
-        "The already retained cemetery-index reading explicitly reports this birthday and names the matching parents Frank Joseph and Marjorie Poland. The person is established deceased in that same source. This is a volunteer cemetery report, not an original civil birth certificate."
+        "His family obituary gives 30 October 1932 in Round Pond and names his parents as Frank and Marjorie.",
+        "His family obituary and the cemetery entry both give 21 December 2019 as his death date.",
+        "The volunteer cemetery entry gives 3 October 1932. The family obituary’s 30 October is preferred pending a birth record."
       ],
       "events": [
         {
@@ -11612,9 +11625,10 @@
         },
         {
           "type": "Birth",
-          "date": "3 October 1932 (cemetery reported)",
+          "date": "30 October 1932 (family obituary)",
           "place": "Round Pond, Maine, USA",
           "sourceIds": [
+            "CD-S-BUDDY-OBIT2019",
             "DM-S-EDWARD2019"
           ]
         }
@@ -29097,6 +29111,66 @@
         "note": "No death date has been added from a cited source yet.",
         "sourceIds": []
       }
+    },
+    {
+      "id": "CD-HELEN-POLAND-SAWYER",
+      "name": "Helen Mildred Poland Sawyer",
+      "givenName": "Helen Mildred",
+      "surname": "Poland",
+      "aliases": [
+        "Helen Poland",
+        "Helen M. Sawyer"
+      ],
+      "sex": "F",
+      "branch": "maternal",
+      "lifeStatus": "deceased",
+      "birth": {
+        "date": "1904 or 1905",
+        "place": "Maine, USA",
+        "year": 1904
+      },
+      "death": {
+        "date": "25 March 1999",
+        "place": "Camden, Knox, Maine, USA",
+        "year": 1999
+      },
+      "sourceIds": [
+        "CD-S-FRANK-OBIT1969",
+        "CD-S-HELEN-CENSUS1910",
+        "CD-S-HELEN-MARRIAGE1930",
+        "CD-S-HELEN-DEATH1999"
+      ],
+      "summary": "Frank Poland’s obituary names Helen Sawyer of Thomaston as his half-sister.",
+      "notes": [
+        "Frank’s obituary gives the relationship explicitly. The shared parent remains unidentified. The marriage index connects Helen Poland to Maurice Sawyer in Thomaston. The 1910 census candidate and the death-index age support an estimated birth around 1904 or 1905."
+      ],
+      "events": [
+        {
+          "type": "Marriage",
+          "date": "19 July 1930",
+          "place": "Maine, USA",
+          "description": "Married Maurice Sawyer. Both were recorded as residents of Thomaston.",
+          "sourceIds": [
+            "CD-S-HELEN-MARRIAGE1930"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "25 March 1999",
+          "place": "Camden, Knox, Maine, USA",
+          "sourceIds": [
+            "CD-S-HELEN-DEATH1999"
+          ]
+        }
+      ],
+      "living": false,
+      "parents": [],
+      "fatherId": null,
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "generation": null,
+      "researchOnly": false
     }
   ],
   "sources": [
@@ -39395,6 +39469,160 @@
         ],
         "images": []
       }
+    },
+    {
+      "id": "CD-S-SETH-MAINE1977",
+      "title": "Seth Blodgett in the Maine death index",
+      "url": "https://www.ancestry.com/search/collections/6703/records/186520",
+      "type": "State death index",
+      "detail": "Maine Death Index, 1960–1997. Certificate 7706980.",
+      "reading": {
+        "summary": "The index records Seth Blodgett’s death on 17 September 1977 in Castine, Maine.",
+        "details": [
+          "The reported age is 80. His November 1894 birth registration makes him 82 on that date. The death date and town agree with the owner tree, and the cemetery and his wife’s obituary support the year."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-FRANK-MAINE1969",
+      "title": "Frank J. Poland in the Maine death index",
+      "url": "https://www.ancestry.com/search/collections/6703/records/104464",
+      "type": "State death index",
+      "detail": "Maine Death Index, 1960–1997. Certificate 6910304.",
+      "reading": {
+        "summary": "Frank J. Poland died on 25 December 1969 at age 60 in Bristol, Maine. His obituary specifies Round Pond, a village in Bristol.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-FRANK-OBIT1969",
+      "title": "Frank J. Polland obituary, Daily Kennebec Journal",
+      "url": "https://www.newspapers.com/image/858313772/?article=bc0eb734-95ea-4820-9d84-7565e7dea802",
+      "type": "Newspaper obituary",
+      "detail": "Daily Kennebec Journal, 27 December 1969, page 2. The newspaper uses the spelling Polland.",
+      "reading": {
+        "summary": "The newspaper reports that Frank died on Christmas Day at his home in Round Pond. It names Marjorie, their six children, and his half-sister Mrs. Helen Sawyer of Thomaston.",
+        "details": [
+          "The notice gives his birth as 21 January 1909 at Friendship and names Harry and Ina Flanders Polland as his parents.",
+          "The notice does not identify which parent Frank and Helen shared."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-LEROY-BIRTH1910",
+      "title": "LeRoy Dyer in the Maine birth index",
+      "url": "https://www.ancestry.com/search/collections/1960/records/379929",
+      "type": "State birth index",
+      "detail": "Maine Birth Records, 1715–1922, roll 17. Indexed given name L Royte.",
+      "reading": {
+        "summary": "The index lists a birth on 25 October 1910 at Unity to Alonzo H. Dyer and Inez Dyer.",
+        "details": [
+          "LeRoy’s 1933 marriage return names the same parents and gives Unity as his birthplace. His age at marriage and in the 1920 census fits 1910. The underlying birth image was not inspected."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-INEZ-MAINE1976",
+      "title": "Inez E. Dyer in the Maine death index",
+      "url": "https://www.ancestry.com/search/collections/6703/records/178378",
+      "type": "State death index",
+      "detail": "Maine Death Index, 1960–1997. Certificate 7609044.",
+      "reading": {
+        "summary": "The state index records Inez E. Dyer’s death on 17 September 1976 at age 84 in Brewer, Maine.",
+        "details": [
+          "A volunteer cemetery entry for Inez Gould Dyer, wife of Alonzo, gives 1 September 1976. The state index is the preferred date. The original certificate has not been read."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-EDITH-CENSUS1950",
+      "title": "Edith M. Ahearn in the 1950 Cranston census",
+      "url": "https://www.ancestry.com/imageviewer/collections/62308/images/43290879-Rhode_Island-189214-0014?pid=14416634",
+      "type": "Original U.S. census",
+      "detail": "1950 U.S. census, Cranston, Providence County, Rhode Island, ED 4-83, sheet 13, dwelling 149, line 17. Sheet dated 20 April 1950.",
+      "reading": {
+        "summary": "Edith M. Ahearn was the head of a one-person household on Garden City Drive. The enumerator recorded her as widowed, age 68 and born in New York.",
+        "details": [
+          "Her name and reported birthplace agree with her marriage record. The 1948 Providence directory still lists Edith and Joseph together. The two records narrow the period of Joseph’s death."
+        ],
+        "images": [
+          {
+            "src": "assets/edith-ahearn-1950-row.jpg",
+            "title": "Edith Ahearn’s census row",
+            "page": "Cranston, ED 4-83, sheet 13, line 17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CD-S-BUDDY-OBIT2019",
+      "title": "Edward “Buddy” Poland’s family obituary",
+      "url": "https://www.stronghancock.com/obituary/EdwardBuddy-PolandSr",
+      "type": "Funeral-home obituary",
+      "detail": "Strong-Hancock Funeral Home, family obituary for Edward F. Poland Sr.",
+      "reading": {
+        "summary": "The family gives his birth as 30 October 1932 in Round Pond and his death as 21 December 2019. It names Frank and Marjorie as his parents.",
+        "details": [
+          "The obituary recounts Navy service during the Korean War, his launch of the Skimmer in 1962, his boatbuilding and the opening of Round Pond Lobster in 1986.",
+          "A volunteer cemetery entry gives 3 October 1932, which differs from the date reported by his family."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-HELEN-CENSUS1910",
+      "title": "Helen Poland in the 1910 Cushing census",
+      "url": "https://www.ancestry.com/imageviewer/collections/7884/images/31111_4330011-00601?pid=10029437",
+      "type": "Original U.S. census",
+      "detail": "1910 U.S. census, Cushing, Knox County, Maine, ED 141, sheet 5A, dwelling 62, family 65, lines 24–26, 20 April 1910.",
+      "reading": {
+        "summary": "A Maine-born Helen Poland, age five, is listed as a boarder in Franklin D. and Edith Hathorn’s household.",
+        "details": [
+          "The name, age and location are consistent with Helen Sawyer’s later records. The boarder entry does not identify a parent."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-HELEN-MARRIAGE1930",
+      "title": "Helen Poland and Maurice Sawyer in the Maine marriage index",
+      "url": "https://www.mainegenealogy.net/marriage_record.aspx?id=246839",
+      "type": "State marriage index",
+      "detail": "Marriage index entry 246839, 19 July 1930.",
+      "reading": {
+        "summary": "The index records the marriage of Helen Poland and Maurice Sawyer, both of Thomaston.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-HELEN-DEATH1999",
+      "title": "Helen M. Sawyer in the Maine death index",
+      "url": "https://www.mainegenealogy.net/death_record.aspx?id=542087",
+      "type": "State death index",
+      "detail": "State death index entry 542087.",
+      "reading": {
+        "summary": "Helen M. Sawyer died on 25 March 1999 in Camden at age 94.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "CD-S-BILL-INTERVIEW2023",
+      "title": "Bill Blodgett interviewed by Waldoboro Voices",
+      "url": "https://waldoborovoices.com/bill-blodgett/",
+      "type": "Community oral history",
+      "detail": "Waldoboro Voices, 19 October 2023. Interview with Bill Blodgett.",
+      "reading": {
+        "summary": "Bill recalled getting involved with the county committee in the early 1960s and losing campaigns for county commissioner and the Maine Legislature before winning a seat.",
+        "details": [],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -39604,6 +39832,8 @@
       ],
       "excerpt": "They met at a dance in South Waldoboro, went west during Jimmy’s Navy service, and came home to raise a family in Round Pond.",
       "relatedStoryIds": [
+        "frank-marjorie-and-buddy-round-pond",
+        "leroy-and-gladys-from-appleton-to-waldoboro",
         "M-STORY-DYER-TEACHER",
         "captain-poland-home"
       ],
@@ -39822,6 +40052,7 @@
       "excerpt": "Frank Poland went to sea at fourteen. An 1892 local history also pictures the Friendship home he shared with Helen Simmons and their children.",
       "relatedStoryIds": [
         "eva-poland-fiske-working-life",
+        "frank-marjorie-and-buddy-round-pond",
         "round-pond-and-waldoboro"
       ]
     },
@@ -40096,8 +40327,8 @@
       ],
       "excerpt": "Clayton went from Air Force radar work to teaching biology. He helped develop South Portland High’s AP Biology course and planned long camping trips with his family.",
       "relatedStoryIds": [
-        "round-pond-and-waldoboro",
-        "H7-M-STORY-ARTHUR-BERNICE"
+        "leroy-and-gladys-from-appleton-to-waldoboro",
+        "round-pond-and-waldoboro"
       ],
       "scenes": [
         {
@@ -42125,8 +42356,8 @@
     {
       "id": "ahearn-providence-police",
       "title": "Two Ahearn brothers in the Providence police",
-      "subtitle": "Providence, Rhode Island · 1887–1930",
-      "body": "Joseph Michael Ahearn and his brother James were Providence police officers. The marriage register puts them on the same page. A city census and a history of the department follow their careers.",
+      "subtitle": "Providence and Cranston, Rhode Island · 1887–1950",
+      "body": "In 1900, two Providence police officers with the same parents married on the same day. A night-patrol roster, a department history and later household records follow Joseph and James Ahearn and the lives their families built.",
       "personIds": [
         "I27",
         "P-JAMES-AHEARN-POLICE",
@@ -42150,7 +42381,9 @@
         "AP-S-PROVIDENCE-UNIFORM1889",
         "AFS-S-AHEARN-DIRECTORY1930",
         "P-S-AHEARN1910",
-        "AP-S-JOSEPH-CENSUS1925"
+        "AP-S-JOSEPH-CENSUS1925",
+        "DI-S-AHEARN1948",
+        "CD-S-EDITH-CENSUS1950"
       ],
       "relatedStoryIds": [
         "ahearn-walter-west-point",
@@ -42180,6 +42413,20 @@
           }
         },
         {
+          "id": "joseph-uniform-portrait",
+          "title": "Joseph on the night patrol",
+          "text": "The city’s 1901 manual lists Joseph on night patrol at the Fourth Station on Knight Street. His family photograph shows him in uniform, with three chevrons on his sleeve consistent with a sergeant’s rank. The date of the portrait is unknown.",
+          "personIds": [
+            "I27"
+          ],
+          "sourceIds": [
+            "AP-S-JOSEPH-LABELED-PORTRAIT",
+            "AP-S-JOSEPH-ROSTER1901",
+            "AP-S-PROVIDENCE-UNIFORM1889"
+          ],
+          "mediaId": "photo-joseph-ahearn-police-uniform"
+        },
+        {
           "id": "joseph-police-and-family",
           "title": "Joseph and Edith raise a family",
           "text": "Joseph was still listed as a policeman when Edith gave birth to Charles in 1902. In 1920, Charles, Walter and their sister Virginia were at home with their parents. Joseph’s sister Mary lived with them, and Joseph was still working for the city police.",
@@ -42199,20 +42446,6 @@
             "caption": "Read across Joseph’s row to see his occupation and the entry for the city."
           },
           "textTemplate": "Joseph was still listed as a policeman when Edith gave birth to Charles in 1902. In 1920, Charles, Walter and their sister Virginia were at home with their parents. Joseph’s sister Mary lived with them, and Joseph was still working for the city police.\n\n{{family: I26}}"
-        },
-        {
-          "id": "joseph-uniform-portrait",
-          "title": "Joseph on the night patrol",
-          "text": "The city’s 1901 manual lists Joseph on night patrol at the Fourth Station on Knight Street. His family photograph shows him in uniform, with three chevrons on his sleeve consistent with a sergeant’s rank. The date of the portrait is unknown.",
-          "personIds": [
-            "I27"
-          ],
-          "sourceIds": [
-            "AP-S-JOSEPH-LABELED-PORTRAIT",
-            "AP-S-JOSEPH-ROSTER1901",
-            "AP-S-PROVIDENCE-UNIFORM1889"
-          ],
-          "mediaId": "photo-joseph-ahearn-police-uniform"
         },
         {
           "id": "james-police-deputy",
@@ -42248,9 +42481,27 @@
             "P-S-AHEARN1920",
             "AP-S-JOSEPH-CENSUS1925"
           ]
+        },
+        {
+          "id": "edith-alone-in-cranston",
+          "title": "Edith in Cranston",
+          "text": "The 1948 Providence directory still lists Joseph and Edith together. In April 1950, the census found Edith in Cranston, heading a one-person household on Garden City Drive. Her entry says she was widowed. That single word puts Joseph’s death between the directory and the census.",
+          "personIds": [
+            "I27",
+            "I28"
+          ],
+          "sourceIds": [
+            "DI-S-AHEARN1948",
+            "CD-S-EDITH-CENSUS1950"
+          ],
+          "image": {
+            "src": "assets/edith-ahearn-1950-row.jpg",
+            "alt": "Edith M. Ahearn’s row in the 1950 Cranston census",
+            "caption": "The census marks Edith as widowed in the marital status column."
+          }
         }
       ],
-      "excerpt": "Joseph and James Ahearn married on the same day. Both served in the city police, and James went on to become deputy chief."
+      "excerpt": "Joseph and James Ahearn married on the same day. Joseph worked night patrol and James rose to deputy chief. Later records follow Joseph’s family into Cranston."
     },
     {
       "id": "ahearn-walter-west-point",
@@ -43533,8 +43784,8 @@
       "id": "bill-blodgett-classroom-and-public-service",
       "title": "Bill Blodgett from the classroom to public office",
       "subtitle": "Waldoboro, Augusta and Lincoln County",
-      "excerpt": "Bill taught government in Waldoboro, represented the area in Augusta, and went on to chair the Lincoln County commission.",
-      "body": "Bill Blodgett taught high school government and served three terms in the Maine House. In 1977 he presented a tribute to Medomak Valley’s state basketball champions. He later chaired the Lincoln County commission.",
+      "excerpt": "Bill Blodgett lost his first two campaigns. He went on to bring his school’s basketball champions to the attention of the Maine House and later chaired Lincoln County.",
+      "body": "Bill Blodgett spent thirty-five years teaching high school government. He lost two early campaigns before representing Waldoboro in Augusta, where in 1977 he presented a tribute to Medomak Valley’s state basketball champions. He later chaired the Lincoln County commission.",
       "personIds": [
         "I3",
         "I4"
@@ -43545,7 +43796,8 @@
         "STORY-S-BILL-MEDOMAK1977",
         "STORY-S-BILL-CHAIR2013",
         "STORY-S-BILL-HONOR2025",
-        "STORY-S-BILL-HOUSE1979"
+        "STORY-S-BILL-HOUSE1979",
+        "CD-S-BILL-INTERVIEW2023"
       ],
       "relatedStoryIds": [
         "carol-bill-family",
@@ -43563,6 +43815,18 @@
           "sourceIds": [
             "STORY-S-CAROL-WALDOBORO2017",
             "STORY-S-BILL-HONOR2025"
+          ]
+        },
+        {
+          "id": "bill-first-campaigns",
+          "title": "Two campaigns before a seat",
+          "text": "In a Waldoboro Voices interview, Bill remembered attending his first county committee meeting in the early 1960s. He ran for county commissioner in 1970 and lost. He tried for the Maine Legislature in 1972 and lost again. By 1975 the state directory listed him as a representative.",
+          "personIds": [
+            "I3"
+          ],
+          "sourceIds": [
+            "CD-S-BILL-INTERVIEW2023",
+            "STORY-S-BILL-HOUSE1975"
           ]
         },
         {
@@ -43591,6 +43855,154 @@
           ]
         }
       ]
+    },
+    {
+      "id": "frank-marjorie-and-buddy-round-pond",
+      "title": "The Polands of Round Pond, from Frank’s household to Buddy’s wharf",
+      "subtitle": "Friendship, Thomaston and Round Pond, Maine · 1909–1986",
+      "excerpt": "Frank and Marjorie raised six children in Bristol. Their eldest, Buddy, came home from Navy service, helped build his first lobster boat, and eventually sold lobster from his own wharf.",
+      "body": "The census counted eight Polands under one roof in 1950. Frank’s obituary later named a half-sister in Thomaston, and his son Buddy’s family remembered how a skiff and a second job became a waterfront business.",
+      "personIds": [
+        "I56",
+        "I57",
+        "CD-HELEN-POLAND-SAWYER",
+        "M-EDWARD-F-POLAND"
+      ],
+      "sourceIds": [
+        "DM-S-FRANK1909",
+        "M-S-POLAND1950",
+        "CD-S-FRANK-MAINE1969",
+        "CD-S-FRANK-OBIT1969",
+        "CD-S-HELEN-MARRIAGE1930",
+        "CD-S-BUDDY-OBIT2019"
+      ],
+      "relatedStoryIds": [
+        "round-pond-and-waldoboro",
+        "captain-poland-home"
+      ],
+      "scenes": [
+        {
+          "id": "poland-household-1950",
+          "title": "Eight Polands under one roof",
+          "text": "Frank was born in Friendship. By 1950, he and Marjorie were raising their family in Bristol. The census lists their six children at home, from seventeen-year-old Edward, known as Buddy, to four-year-old Jon.",
+          "personIds": [
+            "I56",
+            "I57",
+            "M-EDWARD-F-POLAND"
+          ],
+          "sourceIds": [
+            "DM-S-FRANK1909",
+            "M-S-POLAND1950",
+            "CD-S-BUDDY-OBIT2019"
+          ],
+          "mediaId": "h10-m-s-poland1950"
+        },
+        {
+          "id": "buddy-builds-skimmer",
+          "title": "From a skiff to the Skimmer",
+          "text": "Buddy served on the USS Myles C. Fox during the Korean War. Back in Maine, he worked at Sylvania and hauled lobster traps from a skiff. In 1962 he launched the Skimmer, a 32-foot boat he had helped build.",
+          "personIds": [
+            "M-EDWARD-F-POLAND"
+          ],
+          "sourceIds": [
+            "CD-S-BUDDY-OBIT2019"
+          ]
+        },
+        {
+          "id": "frank-obituary-and-helen",
+          "title": "Frank’s obituary names a half-sister",
+          "text": "Frank died at his Round Pond home on Christmas Day in 1969. The newspaper listed Marjorie and their six children among his survivors and also named Mrs. Helen Sawyer of Thomaston as his half-sister. Maine’s marriage index records Helen Poland marrying Maurice Sawyer in 1930.",
+          "personIds": [
+            "I56",
+            "I57",
+            "CD-HELEN-POLAND-SAWYER"
+          ],
+          "sourceIds": [
+            "CD-S-FRANK-MAINE1969",
+            "CD-S-FRANK-OBIT1969",
+            "CD-S-HELEN-MARRIAGE1930"
+          ]
+        },
+        {
+          "id": "buddy-round-pond-wharf",
+          "title": "A lobster business on the wharf",
+          "text": "Buddy went on to build three more boats. In 1986 he opened Round Pond Lobster and bought and sold lobster from his wharf. His family remembered his wife Gwen working as his sternman aboard the Amity.",
+          "personIds": [
+            "M-EDWARD-F-POLAND"
+          ],
+          "sourceIds": [
+            "CD-S-BUDDY-OBIT2019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leroy-and-gladys-from-appleton-to-waldoboro",
+      "title": "LeRoy and Gladys Dyer from Appleton to Waldoboro",
+      "subtitle": "Maine and Portsmouth, New Hampshire · 1910–1953",
+      "excerpt": "Their Portsmouth marriage return names both families. Two censuses then trace their household from Appleton to Waldoboro.",
+      "body": "A Maine birth index, a New Hampshire marriage return and two census households trace LeRoy Dyer and Gladys Philbrook across four decades.",
+      "personIds": [
+        "I58",
+        "I59",
+        "M-CLAYTON-DYER"
+      ],
+      "sourceIds": [
+        "CD-S-LEROY-BIRTH1910",
+        "S63",
+        "S58",
+        "S50",
+        "S52",
+        "M-S-CLAYTON-OBIT"
+      ],
+      "relatedStoryIds": [
+        "round-pond-and-waldoboro",
+        "M-STORY-DYER-TEACHER"
+      ],
+      "scenes": [
+        {
+          "id": "dyer-and-philbrook-childhood",
+          "title": "Two childhoods in Maine",
+          "text": "LeRoy was born in Unity in 1910 and appears with Alonzo and Inez Dyer in Liberty in 1920. Gladys was born in Union in 1916. Her birth return says her father, Arthur Philbrook, farmed in Appleton.",
+          "personIds": [
+            "I58",
+            "I59"
+          ],
+          "sourceIds": [
+            "CD-S-LEROY-BIRTH1910",
+            "D22-W-S-DYER-CENSUS1920",
+            "S63"
+          ]
+        },
+        {
+          "id": "dyer-philbrook-portsmouth-wedding",
+          "title": "A wedding in Portsmouth",
+          "text": "On 12 October 1933, a justice of the peace married LeRoy and Gladys in Portsmouth, New Hampshire. The return gives LeRoy’s home as Freedom and Gladys’s as Appleton. Turn it over and both sets of parents appear, including two details about their fathers: Alonzo was a millman and Arthur was a farmer.",
+          "personIds": [
+            "I58",
+            "I59"
+          ],
+          "sourceIds": [
+            "S58"
+          ],
+          "mediaId": "doc-dyer-philbrook-1933"
+        },
+        {
+          "id": "dyer-family-to-waldoboro",
+          "title": "From Appleton to Waldoboro",
+          "text": "The 1940 census places the family in Appleton. By the 1950 census they were in Waldoboro. Their son Clayton graduated from high school there in 1953, before leaving for the Air Force and eventually teaching biology in South Portland.",
+          "personIds": [
+            "I58",
+            "I59",
+            "M-CLAYTON-DYER"
+          ],
+          "sourceIds": [
+            "S50",
+            "S52",
+            "M-S-CLAYTON-OBIT"
+          ]
+        }
+      ]
     }
   ],
   "researchLinks": [],
@@ -43603,18 +44015,27 @@
         "P-S-AHEARN1920",
         "AP-S-JOSEPH-CENSUS1925"
       ]
+    },
+    {
+      "firstId": "I56",
+      "secondId": "CD-HELEN-POLAND-SAWYER",
+      "relationship": "half",
+      "sourceIds": [
+        "CD-S-FRANK-OBIT1969",
+        "CD-S-HELEN-MARRIAGE1930"
+      ]
     }
   ],
   "stats": {
-    "people": 419,
-    "sources": 575,
+    "people": 420,
+    "sources": 586,
     "mortality": {
-      "deceased": 363,
-      "dated": 228,
+      "deceased": 364,
+      "dated": 229,
       "bounded": 53,
       "missing": 82,
-      "living": 3,
-      "unknown": 53
+      "living": 5,
+      "unknown": 51
     },
     "generationCounts": [
       {
@@ -43696,9 +44117,9 @@
         "possible": 4096
       }
     ],
-    "factualPeople": 419,
+    "factualPeople": 420,
     "researchPeople": 0,
-    "collateralPeople": 237,
+    "collateralPeople": 238,
     "knownPeopleWithinSix": 94,
     "paternalWithinSix": 51,
     "maternalWithinSix": 42,

@@ -17,11 +17,14 @@ export function indexPeople(people) {
 
 export function connectedPeople(family, includeResearch = false) {
   const people = indexPeople(family.people.filter(person => includeResearch || !person.researchOnly));
-  for (const {firstId, secondId} of family.siblingLinks || []) {
-    const first = people.get(firstId), second = people.get(secondId);
-    if (!first || !second || firstId === secondId) continue;
-    people.set(firstId, { ...first, recordedSiblingIds: [...new Set([...(first.recordedSiblingIds || []), secondId])] });
-    people.set(secondId, { ...second, recordedSiblingIds: [...new Set([...(second.recordedSiblingIds || []), firstId])] });
+  for (const {firstId, secondId, relationship} of family.siblingLinks || []) {
+    if (!people.has(firstId) || !people.has(secondId) || firstId === secondId) continue;
+    for (const [id, siblingId] of [[firstId, secondId], [secondId, firstId]]) {
+      const person = people.get(id);
+      const linked = { ...person, recordedSiblingIds: [...new Set([...(person.recordedSiblingIds || []), siblingId])] };
+      if (relationship === 'half') linked.recordedHalfSiblingIds = [...new Set([...(person.recordedHalfSiblingIds || []), siblingId])];
+      people.set(id, linked);
+    }
   }
   if (!includeResearch) return people;
   for (const link of family.researchLinks || []) {
@@ -80,6 +83,7 @@ export function siblingConnection(people, personId, siblingId) {
   const first = parentIds(person, people), second = parentIds(sibling, people);
   const shared = first.filter(id => second.includes(id));
   if (personId === siblingId) return null;
+  if (person?.recordedHalfSiblingIds?.includes(siblingId)) return { type: 'half', parentIds: shared };
   if (!shared.length) return person?.recordedSiblingIds?.includes(siblingId) ? { type: 'recorded', parentIds: [] } : null;
   const possible = shared.some(id => person.possibleParentIds?.includes(id) || sibling.possibleParentIds?.includes(id));
   const type = possible ? 'possible' : shared.length === 2 ? 'full' : first.length === 2 && second.length === 2 ? 'half' : 'one-recorded-parent';
@@ -232,9 +236,11 @@ export function chronologicalEvents(events = []) {
 const boundedDate = /\b(before|after|between|about|circa|by|bef|aft|abt|bet|estimated|calculated|earlier|later|uncertain)\b|\d{4}\s*(or|[–\/-])\s*\d{1,4}/i;
 const qualifiedDate = new RegExp(`${boundedDate.source}|\\breported\\b`, 'i');
 const dayAndMonth = new RegExp(`\\b(?:\\d{1,2}(?:\\s+(?:or|and)\\s+\\d{1,2})?\\s+)?(?:${months.join('|')})(?:\\s+\\d{1,2},)?\\s+(?=\\d{4}\\b)`, 'gi');
+function yearOnlyDate(value) {
+  return value.replace(dayAndMonth, '').replace(/\b(\d{4})-\d{2}-\d{2}\b/g, '$1').trim();
+}
 export function birthLabel(person) {
-  const date = (person.birth?.date || '').split('(')[0]
-    .replace(dayAndMonth, '').replace(/\b(\d{4})-\d{2}-\d{2}\b/g, '$1').trim();
+  const date = yearOnlyDate((person.birth?.date || '').split('(')[0]);
   const year = String(person.birth?.year || yearOf(date));
   return year && boundedDate.test(date) ? date : year;
 }
@@ -251,7 +257,7 @@ export function lifeLabel(person) {
   if (person.living) return person.birth?.year ? `${person.birth.year}–Living` : 'Living';
   const birth = birthLabel(person), death = person.death?.year || yearOf(person.death?.date);
   const deathText = person.death?.date || '';
-  if (death && qualifiedDate.test(deathText)) return `${birth ? birth + ' · ' : ''}Died ${deathText}`;
+  if (death && qualifiedDate.test(deathText)) return `${birth ? birth + ' · ' : ''}Died ${yearOnlyDate(deathText)}`;
   if (birth && death) return boundedDate.test(birth) ? `Born ${birth} · Died ${death}` : `${birth}–${death}`;
   if (death) return `Died ${death}`;
   if (person.lifeStatus === 'deceased') return `${birth ? birth + ' · ' : 'Deceased · '}${person.deathResearch?.status === 'conflicting' ? 'death year uncertain' : 'death year not found'}`;

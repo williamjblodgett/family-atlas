@@ -182,6 +182,13 @@
       "precision": "locality",
       "source": "GeoNames 4958721, US country extract, retrieved 22 December 2026; https://www.geonames.org/4958721/ ; CC BY 4.0"
     },
+    "gn-4959246": {
+      "label": "Brewer, Maine, USA",
+      "lat": 44.78356,
+      "lon": -68.73516,
+      "precision": "locality",
+      "source": "GeoNames 4959246, City of Brewer; https://www.geonames.org/4959246/ ; CC BY 4.0"
+    },
     "gn-4959312": {
       "label": "Bristol, Maine, USA",
       "lat": 43.95758,
@@ -195,6 +202,13 @@
       "lon": -68.68364,
       "precision": "locality",
       "source": "GeoNames 4959371, US country extract, retrieved 22 December 2026; https://www.geonames.org/4959371/ ; CC BY 4.0"
+    },
+    "gn-4959908": {
+      "label": "Camden, Maine, USA",
+      "lat": 44.2098,
+      "lon": -69.06476,
+      "precision": "locality",
+      "source": "GeoNames 4959908, Camden; https://www.geonames.org/4959908/ ; CC BY 4.0"
     },
     "gn-4960381": {
       "label": "Castine, Maine, USA",
@@ -420,13 +434,6 @@
       "precision": "locality",
       "source": "GeoNames 5110302, US country extract, retrieved 22 December 2026; https://www.geonames.org/5110302/ ; CC BY 4.0"
     },
-    "gn-5125771": {
-      "label": "Manhattan, New York, USA",
-      "lat": 40.78343,
-      "lon": -73.96625,
-      "precision": "locality",
-      "source": "GeoNames 5125771, US country extract, retrieved 22 December 2026; https://www.geonames.org/5125771/ ; CC BY 4.0"
-    },
     "gn-5128581": {
       "label": "New York City, New York, USA",
       "lat": 40.71427,
@@ -616,12 +623,13 @@
     "Boston, Suffolk, Massachusetts, USA": "gn-4930956",
     "Branford, Connecticut, USA": "gn-5283054",
     "Bristol, Bristol, Rhode Island, USA": "gn-5221077",
-    "Bristol, Lincoln, Maine, USA": "gn-4959312",
+    "Brewer, Penobscot, Maine, USA": "gn-4959246",
     "Bristol, Maine, USA": "gn-4959312",
     "Brooklyn, New York, USA": "gn-5110302",
     "Brooksville, Hancock, Maine, USA": "gn-4959371",
     "Bures St Mary, Suffolk, England (Ancestry tree reported)": "gn-2654313",
     "Cambridge, Massachusetts, USA": "gn-4931972",
+    "Camden, Knox, Maine, USA": "gn-4959908",
     "Canada": "gn-6251999",
     "Castine, Hancock, Maine, USA": "gn-4960381",
     "Castine, Maine, USA": "gn-4960381",
@@ -652,7 +660,6 @@
     "Liberty, Waldo, Maine, USA": "gn-4969470",
     "Lincolnville, Maine, USA": "gn-4969592",
     "Maine, USA": "gn-4971068",
-    "Manhattan, New York, USA": "gn-5125771",
     "Marmora, Hastings, Ontario, Canada": "gn-6066654",
     "Medford, Massachusetts, USA": "gn-4943629",
     "Montville, Maine, USA": "gn-4972413",
@@ -674,6 +681,7 @@
     "Rockland, Knox, Maine, USA": "gn-4832458",
     "Rockland, Maine, USA": "gn-4832458",
     "Rockport, Knox, Maine, USA": "gn-4976817",
+    "Round Pond, Bristol, Lincoln, Maine, USA": "gn-4977024",
     "Round Pond, Lincoln, Maine, USA": "gn-4977024",
     "Round Pond, Maine, USA": "gn-4977024",
     "San Antonio, Bexar, Texas, USA": "gn-4726206",
