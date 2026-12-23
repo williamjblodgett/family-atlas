@@ -39322,6 +39322,79 @@
         ],
         "images": []
       }
+    },
+    {
+      "id": "STORY-S-BILL-HOUSE1975",
+      "title": "Maine House directory, 107th Legislature",
+      "url": "https://lldc.mainelegislature.org/Open/Registers/1975%20107th%20Legislature.pdf#page=75",
+      "type": "Official legislative register",
+      "detail": "Directory of the House, printed page 72. District 62 entry.",
+      "reading": {
+        "summary": "The 1975 directory lists Bill Blodgett of Waldoboro as both an educator and the representative for District 62.",
+        "details": [
+          "The district included Bremen, Bristol, Damariscotta, Monhegan Plantation and Waldoboro.",
+          "It lists him on the Ways and Means, Marine Resources, and Natural Resources committees."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-BILL-MEDOMAK1977",
+      "title": "Maine House recognizes the Medomak Valley basketball team",
+      "url": "https://lldc.mainelegislature.org/Open/LegRec/108/House/LegRec_1977-03-15_HP_p0257-0268.pdf#page=8",
+      "type": "Official legislative proceedings",
+      "detail": "House proceedings, 15 March 1977, H.P. 799, Expressions of Legislative Sentiment.",
+      "reading": {
+        "summary": "Bill presented a legislative tribute to the Medomak Valley High School boys’ basketball team for winning Maine’s Class B championship.",
+        "details": [
+          "Representative Post of Owls Head cosponsored H.P. 799. The House passed it and sent it to the Senate for concurrence.",
+          "The same day’s record also lists Bill presenting H.P. 833 on the standards Maine used to establish land-use district boundaries."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-BILL-HOUSE1979",
+      "title": "Maine House directory, 109th Legislature",
+      "url": "https://lldc.mainelegislature.org/Open/Registers/1979%20109th%20Legislature.pdf#page=90",
+      "type": "Official legislative register",
+      "detail": "Directory of the House, printed page 87. District 62 entry.",
+      "reading": {
+        "summary": "The 1979 House directory lists Bill as chair of Energy and Natural Resources.",
+        "details": [
+          "The directory also places him on Marine Resources and Ways and Means."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-BILL-CHAIR2013",
+      "title": "Lincoln County commissioners choose their chair in January 2013",
+      "url": "https://www.boothbayregister.com/article/county-commissioners-judge-probate-sworn-office/8094",
+      "type": "Contemporary newspaper report",
+      "detail": "John Maguire, Boothbay Register, 11 January 2013, reporting the January 2 ceremony and board meeting.",
+      "reading": {
+        "summary": "The county board chose Bill as its chair at the first meeting of 2013 after two new commissioners took office.",
+        "details": [
+          "It also appointed him to represent Lincoln County on the Maine County Commissioners Association Board and Risk Pool."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "STORY-S-BILL-HONOR2025",
+      "title": "Boothbay Register reports a 2025 service award for Commissioner Blodgett",
+      "url": "https://www.boothbayregister.com/article/commissioner-blodgett-honored/255298",
+      "type": "Contemporary newspaper report",
+      "detail": "Published 7 March 2025. The article summarizes the award announcement and Bill’s career.",
+      "reading": {
+        "summary": "The Maine chapter of the Spirit of America Foundation honored Bill for community service after three decades on the Lincoln County commission.",
+        "details": [
+          "The article credits him with 35 years teaching high school government and six years serving in the Maine House.",
+          "It also describes his volunteer work with the food pantry, the historical society and Waldoboro’s bicentennial committee."
+        ],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -39823,6 +39896,8 @@
       ],
       "excerpt": "Carol and Bill raised four children in Waldoboro. The town later honored Carol for her work in the schools, at the hospital and around the community.",
       "relatedStoryIds": [
+        "ahearn-charles-rita",
+        "bill-blodgett-classroom-and-public-service",
         "ahearn-providence-police",
         "farmer-and-teacher"
       ]
@@ -42078,7 +42153,8 @@
         "AP-S-JOSEPH-CENSUS1925"
       ],
       "relatedStoryIds": [
-        "ahearn-walter-west-point"
+        "ahearn-walter-west-point",
+        "ahearn-charles-rita"
       ],
       "scenes": [
         {
@@ -42197,7 +42273,8 @@
         "HB-P-S-EDITH-GEORGIA1957"
       ],
       "relatedStoryIds": [
-        "ahearn-providence-police"
+        "ahearn-providence-police",
+        "ahearn-charles-rita"
       ],
       "scenes": [
         {
@@ -42548,8 +42625,11 @@
         }
       ],
       "excerpt": "Margaret and John each signed a bank register at the same Providence address. Their niece’s household supplies a clue to where Dennis fits.",
-      "bodyTemplate": "The Fay family can be followed through signed bank entries, a marriage register and a household that called Dennis an uncle. John, Margaret and Dennis each lead back to County Monaghan. Their records also show where certainty ends: the county is established, while a particular Irish house or grave remains unproved. {{family: I36}}",
-      "relatedStoryIds": []
+      "relatedStoryIds": [
+        "johanna-costello-and-daughters",
+        "ahearn-charles-rita"
+      ],
+      "bodyTemplate": "The Fay family can be followed through signed bank entries, a marriage register and a household that called Dennis an uncle. John, Margaret and Dennis each lead back to County Monaghan. Their records also show where certainty ends: the county is established, while a particular Irish house or grave remains unproved. {{family: I36}}"
     },
     {
       "id": "delta-ahearn-obrien-parishes",
@@ -43250,6 +43330,267 @@
       ],
       "excerpt": "Alden farmed and later worked as an undertaker. Among his sons were farmers, a mechanic, and a General Electric employee.",
       "relatedStoryIds": []
+    },
+    {
+      "id": "ahearn-charles-rita",
+      "title": "Charles and Rita Ahearn, from Providence to Needham",
+      "subtitle": "Rhode Island, New York and Massachusetts",
+      "excerpt": "Rita appears as Margaret in her birth record. Three family portraits accompany the story of her and Charles, from their Rhode Island roots to Carol’s childhood in Needham.",
+      "body": "Charles Joseph Ahearn and Rita Fay came from two Rhode Island families. A birth register calls her Margaret, and a later census calls her Rita. They were Carol Ahearn’s parents.",
+      "personIds": [
+        "I26",
+        "I35",
+        "I4",
+        "I27",
+        "I28",
+        "HB-P-MARY-AHEARN",
+        "I36",
+        "I37",
+        "CS-AF-P-GLADYS-FAY",
+        "CS-AF-P-ETHEL-FAY"
+      ],
+      "sourceIds": [
+        "PM2-P-S-TOWN-CHARLES1902",
+        "S28",
+        "S3",
+        "AFS-S-AHEARN-DIRECTORY1930",
+        "CS-AF-S-FAY1930",
+        "FB-S-RITA-FAY-PORTRAIT",
+        "FB-S-CHARLES-AHEARN-STUDIO-PORTRAIT",
+        "S5",
+        "DP-S-CHARLES-AHEARN1982",
+        "DP-S-RITA-AHEARN1985",
+        "FB-S-CHARLES-RITA-PHOTO"
+      ],
+      "relatedStoryIds": [
+        "johanna-costello-and-daughters",
+        "ahearn-providence-police",
+        "carol-bill-family"
+      ],
+      "scenes": [
+        {
+          "id": "charles-tobey-street",
+          "title": "Charles’s family on Tobey Street",
+          "text": "Charles was born at 109 Tobey Street in Providence in 1902. The birth register calls him the first child of Joseph Ahearn and Edith Swenson. Joseph was a city policeman. By 1930 Charles was listed as a manager and shared a Broad Street address with his parents and his aunt Mary. The directory gives his job title without naming his employer.",
+          "personIds": [
+            "I26",
+            "I27",
+            "I28",
+            "HB-P-MARY-AHEARN"
+          ],
+          "sourceIds": [
+            "PM2-P-S-TOWN-CHARLES1902",
+            "AFS-S-AHEARN-DIRECTORY1930"
+          ],
+          "mediaId": "pm2-pm2-p-s-town-charles1902",
+          "textTemplate": "Charles was born at 109 Tobey Street in Providence in 1902. The birth register calls him the first child of Joseph Ahearn and Edith Swenson. Joseph was a city policeman. By 1930 Charles was listed as a manager and shared a Broad Street address with his parents and his aunt Mary. The directory gives his job title without naming his employer.\n\n{{family: I26}}"
+        },
+        {
+          "id": "rita-fay-before-needham",
+          "title": "Margaret in the register, Rita at home",
+          "text": "Rita was born in Centredale, in North Providence, in 1903. The birth register calls her Margaret Fay. Her father, John, was born in Ireland and worked in the mills. Her mother was Johanna Costello. The 1930 census calls her Rita and lists her with both parents and her sisters Gladys and Ethel.",
+          "personIds": [
+            "I35",
+            "I36",
+            "I37",
+            "CS-AF-P-GLADYS-FAY",
+            "CS-AF-P-ETHEL-FAY"
+          ],
+          "sourceIds": [
+            "S28",
+            "CS-AF-S-FAY1930",
+            "FB-S-RITA-FAY-PORTRAIT"
+          ],
+          "mediaId": "photo-rita-fay-family-portrait",
+          "image": {
+            "src": "assets/rita-fay-family-portrait.jpg",
+            "alt": "Rita Fay in an oval studio portrait",
+            "caption": "The family identifies this portrait as Rita Fay. Its date and studio are unknown."
+          }
+        },
+        {
+          "id": "charles-rita-new-york",
+          "title": "A studio proof and a New York birth",
+          "text": "Charles’s studio portrait still has the proof marking across his jacket. It names a New York studio. New York appears again in the family records in 1938, when Charles and Rita’s only child, Carol, was born in Brooklyn. The year and occasion of Charles’s portrait are unknown.",
+          "personIds": [
+            "I26",
+            "I35",
+            "I4"
+          ],
+          "sourceIds": [
+            "FB-S-CHARLES-AHEARN-STUDIO-PORTRAIT",
+            "S5",
+            "S3"
+          ],
+          "mediaId": "photo-charles-ahearn-studio-portrait",
+          "image": {
+            "src": "assets/charles-ahearn-studio-portrait.jpg",
+            "alt": "Charles Ahearn in a striped suit in a studio proof",
+            "caption": "The perforated studio mark across Charles’s jacket includes “New York.”"
+          }
+        },
+        {
+          "id": "charles-rita-needham",
+          "title": "Needham and Waldoboro",
+          "text": "Carol grew up in Needham, Massachusetts. By the time Charles died in 1982, her home was in Waldoboro, Maine. Rita died in Waldoboro in April 1985. Her obituary names Carol and lists her burial in Needham.",
+          "personIds": [
+            "I26",
+            "I35",
+            "I4"
+          ],
+          "sourceIds": [
+            "S3",
+            "DP-S-CHARLES-AHEARN1982",
+            "DP-S-RITA-AHEARN1985",
+            "S28",
+            "FB-S-CHARLES-RITA-PHOTO"
+          ],
+          "mediaId": "photo-charles-rita-ahearn"
+        }
+      ]
+    },
+    {
+      "id": "johanna-costello-and-daughters",
+      "title": "Johanna Costello Fay and her daughters",
+      "subtitle": "Woonsocket and Providence, Rhode Island",
+      "excerpt": "A Woonsocket census lists Johanna as a small child. Later records follow her into homes she shared with her husband, John Fay, and her grown daughters.",
+      "body": "Johanna Costello grew up in Woonsocket and Providence. She married John Fay in 1900. Their daughter Rita shared the Providence household with sisters Gladys and Ethel in 1930. In 1950, Johanna lived with Gladys’s family.",
+      "personIds": [
+        "I37",
+        "I36",
+        "I35",
+        "I42",
+        "I45",
+        "CS-AF-P-GLADYS-FAY",
+        "CS-AF-P-ETHEL-FAY"
+      ],
+      "sourceIds": [
+        "H10-P-S-JOHANNA1872",
+        "S29",
+        "CS-AF-S-FAY1930",
+        "CS-AF-S-NILON1950",
+        "H10-P-S-COSTELLO-HOUSEHOLDS",
+        "S33",
+        "S28",
+        "DP-S-JOHN-FAY1950"
+      ],
+      "relatedStoryIds": [
+        "ahearn-charles-rita",
+        "DELTA-FAY-SIBLINGS"
+      ],
+      "scenes": [
+        {
+          "id": "johanna-woonsocket",
+          "title": "The Costellos on Cato Street",
+          "text": "Johanna’s birth register places her in Woonsocket on the last day of 1872. Her parents, Mathias and Margaret Costello, were born in Ireland. Three years later the census taker found Johanna and her older sister Mary with their parents on Cato Street. By 1880 the family was living in Providence with two younger children, Nellie and John.",
+          "personIds": [
+            "I37",
+            "I42",
+            "I45"
+          ],
+          "sourceIds": [
+            "H10-P-S-JOHANNA1872",
+            "H10-P-S-COSTELLO-HOUSEHOLDS"
+          ],
+          "mediaId": "h10-h10-p-s-costello-households"
+        },
+        {
+          "id": "johanna-john-centredale",
+          "title": "A marriage and a daughter in Centredale",
+          "text": "Johanna married John Fay in 1900. A few years earlier he had signed a Providence bank register as John Foy and told the clerk he sorted wool at Centredale Mills. In 1903 the birth return for their daughter Margaret, later known as Rita, placed the family in Centredale and still listed John as a mill worker.",
+          "personIds": [
+            "I37",
+            "I36",
+            "I35"
+          ],
+          "sourceIds": [
+            "S29",
+            "S33",
+            "S28"
+          ],
+          "mediaId": "h10-s28"
+        },
+        {
+          "id": "johanna-fay-daughters",
+          "title": "From Wendell Street to Gladys’s household",
+          "text": "In 1930, John and Johanna were living in Providence with three daughters at home, Rita, Gladys and Ethel. Twenty years later, the census listed the widowed Johanna in the home of Gladys and her husband, John Nilon. Gladys worked as an office manager in jewelry manufacturing, and her mother lived with her, John and their daughter.",
+          "personIds": [
+            "I37",
+            "I36",
+            "I35",
+            "CS-AF-P-GLADYS-FAY",
+            "CS-AF-P-ETHEL-FAY"
+          ],
+          "sourceIds": [
+            "CS-AF-S-FAY1930",
+            "CS-AF-S-NILON1950",
+            "DP-S-JOHN-FAY1950"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bill-blodgett-classroom-and-public-service",
+      "title": "Bill Blodgett from the classroom to public office",
+      "subtitle": "Waldoboro, Augusta and Lincoln County",
+      "excerpt": "Bill taught government in Waldoboro, represented the area in Augusta, and went on to chair the Lincoln County commission.",
+      "body": "Bill Blodgett taught high school government and served three terms in the Maine House. In 1977 he presented a tribute to Medomak Valley’s state basketball champions. He later chaired the Lincoln County commission.",
+      "personIds": [
+        "I3",
+        "I4"
+      ],
+      "sourceIds": [
+        "STORY-S-CAROL-WALDOBORO2017",
+        "STORY-S-BILL-HOUSE1975",
+        "STORY-S-BILL-MEDOMAK1977",
+        "STORY-S-BILL-CHAIR2013",
+        "STORY-S-BILL-HONOR2025",
+        "STORY-S-BILL-HOUSE1979"
+      ],
+      "relatedStoryIds": [
+        "carol-bill-family",
+        "farmer-and-teacher"
+      ],
+      "scenes": [
+        {
+          "id": "bill-waldoboro-classroom",
+          "title": "Teaching government in Waldoboro",
+          "text": "Bill and Carol came to Waldoboro after they married in 1963, as he began teaching at the high school. He later taught social studies at Medomak Valley High School, where their four children graduated. A community-service tribute credits Bill with thirty-five years teaching high school government.",
+          "personIds": [
+            "I3",
+            "I4"
+          ],
+          "sourceIds": [
+            "STORY-S-CAROL-WALDOBORO2017",
+            "STORY-S-BILL-HONOR2025"
+          ]
+        },
+        {
+          "id": "bill-maine-house",
+          "title": "The school’s basketball champions reach the House record",
+          "text": "The 1975 Maine House directory lists Bill as an educator representing Waldoboro, Bremen, Bristol, Damariscotta and Monhegan Plantation. Two years later he presented a tribute to Medomak Valley’s boys’ basketball team after it won Maine’s Class B championship. On the same day, he introduced a bill about how the state drew land-use district boundaries. By 1979 the House directory listed him as chair of Energy and Natural Resources.",
+          "personIds": [
+            "I3"
+          ],
+          "sourceIds": [
+            "STORY-S-BILL-HOUSE1975",
+            "STORY-S-BILL-MEDOMAK1977",
+            "STORY-S-BILL-HOUSE1979"
+          ]
+        },
+        {
+          "id": "bill-lincoln-county",
+          "title": "Three decades on the county commission",
+          "text": "Bill later served on the Lincoln County commission. At the first meeting of 2013, the board chose him as chair. In 2025, when Maine’s Spirit of America chapter recognized him, the Boothbay Register reported thirty years on the commission and recalled work closer to home, including years with the Waldoboro Food Pantry.",
+          "personIds": [
+            "I3"
+          ],
+          "sourceIds": [
+            "STORY-S-BILL-CHAIR2013",
+            "STORY-S-BILL-HONOR2025"
+          ]
+        }
+      ]
     }
   ],
   "researchLinks": [],
@@ -43266,7 +43607,7 @@
   ],
   "stats": {
     "people": 419,
-    "sources": 570,
+    "sources": 575,
     "mortality": {
       "deceased": 363,
       "dated": 228,
