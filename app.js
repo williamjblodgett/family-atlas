@@ -108,7 +108,10 @@ function remember(push = false) {
   query.set('person', state.viewerId);
   if (state.focusId !== state.viewerId) query.set('focus', state.focusId);
   if (state.view !== 'tree') query.set('view', state.view);
-  if (state.treeMode === 'chart') query.set('mode', 'chart');
+  if (state.treeMode === 'chart') {
+    query.set('mode', 'chart');
+    if (fullChartOnPhone) query.set('chart', 'full');
+  }
   if (state.generations !== 10) query.set('depth', state.generations);
   if (state.includeResearch) query.set('research', '1');
   if (state.view === 'stories' && storyState.id) {
@@ -122,23 +125,32 @@ function remember(push = false) {
   if (next !== `${location.pathname}${location.search}`) history[push ? 'pushState' : 'replaceState']({}, '', next);
 }
 function toast(message) { clearTimeout(toastTimer); $('toast').textContent = message; $('toast').classList.add('is-visible'); toastTimer = setTimeout(() => $('toast').classList.remove('is-visible'), 3200); }
+const phoneTree = matchMedia('(max-width: 760px)');
+let chartPath = [];
+let fullChartOnPhone = params.get('chart') === 'full';
+
 function bringTreeToView(target = document.querySelector('.tree-controls')) {
   if (!target || state.view !== 'tree') return;
   const header = document.querySelector('.topbar').getBoundingClientRect().height;
   const controls = document.querySelector('.tree-controls');
   const isTreeStart = target === controls;
   const anchor = isTreeStart ? $('tree-start') : target;
-  const offset = header + (isTreeStart || target.id === 'family-generations' ? 8 : controls.getBoundingClientRect().height + 20);
+  const stickyControls = getComputedStyle(controls).position === 'sticky' ? controls.getBoundingClientRect().height : 0;
+  const offset = header + (isTreeStart ? 8 : stickyControls + 12);
   window.scrollTo({top: Math.max(0, window.scrollY + anchor.getBoundingClientRect().top - offset), behavior:'instant'});
+}
+
+function syncIdentityPlacement() {
+  const identity = $('identity-picker');
+  const id = state.view === 'people' ? 'people-identity' : state.view === 'tree' && phoneTree.matches ? 'tree-identity' : 'atlas-tools';
+  if (identity.parentElement !== $(id)) $(id).append(identity);
 }
 
 function setView(view, { push = true } = {}) {
   const previousView = state.view;
   state.view = views.includes(view) ? view : 'tree';
   document.body.dataset.view = state.view;
-  const identity = $('identity-picker');
-  const identitySlot = $(state.view === 'people' ? 'people-identity' : 'atlas-tools');
-  if (identity.parentElement !== identitySlot) identitySlot.append(identity);
+  syncIdentityPlacement();
   setMastheadSearch(false);
   if (!$('person-panel').hidden) closePerson();
   for (const section of views) $('view-' + section).hidden = section !== state.view;
@@ -153,25 +165,59 @@ function setView(view, { push = true } = {}) {
   void checkLatestFamily();
 }
 
-function focusPerson(id, openDetail = false, view = 'tree') {
+function focusPerson(id, openDetail = false, view = 'tree', { returnToFamily = false, back = false } = {}) {
   if (!people.has(id)) return;
-  if (id !== state.focusId && state.focusId) state.trail = [...state.trail, state.focusId].slice(-5);
+  if (!back && id !== state.focusId && state.focusId) state.trail = [...state.trail, state.focusId].slice(-5);
   if (id === state.viewerId) state.trail = [];
   state.focusId = id;
   state.expanded = initialExpansion(people, id);
   state.zoom = 1;
   state.branch = 'both';
   state.familyGeneration = 2;
+  chartPath = [];
   updateBranchControls();
   setView(view);
   if (openDetail) showPerson(id);
   else closePerson();
-  bringTreeToView();
+  if (returnToFamily && phoneTree.matches && state.treeMode === 'family') {
+    bringTreeToView($('family-focus'));
+    $('family-focus').querySelector('h3')?.focus({preventScroll:true});
+  } else bringTreeToView();
   remember();
 }
 
 function updateBranchControls() {
   document.querySelectorAll('[data-branch]').forEach(button => { const active = button.dataset.branch === state.branch; button.classList.toggle('is-active', active); button.setAttribute('aria-pressed', String(active)); });
+}
+
+function chartParents() {
+  const current = people.get(chartPath.at(-1));
+  if (!current || chartPath.length - 1 >= state.generations) return [];
+  const side = state.branch === 'paternal' ? current.fatherId : current.motherId;
+  return parentIds(current, people).filter(id =>
+    !chartPath.includes(id) && (chartPath.length > 1 || state.branch === 'both' || id === side));
+}
+
+function renderBranchChart({ focus = false } = {}) {
+  if (chartPath[0] !== state.focusId) chartPath = [state.focusId];
+  chartPath = chartPath.slice(0, state.generations + 1);
+  const missing = chartPath.findIndex(id => !people.has(id));
+  if (missing > 0) chartPath = chartPath.slice(0, missing);
+  const depth = chartPath.length - 1;
+  const person = people.get(chartPath[depth]);
+  const parents = chartParents();
+  const previous = people.get(chartPath[depth - 1]);
+  const options = parents.map(id => {
+    const parent = people.get(id);
+    const role = id === person.motherId ? 'Mother' : 'Father';
+    return `<button type="button" class="branch-parent" data-chart-parent="${h(id)}"><span>${role}</span><strong>${h(nameOf(parent))}</strong><small>${h(lifeLabel(parent))}</small>${researchBadge(parent)}</button>`;
+  }).join('');
+  $('chart-branch').innerHTML = `
+    ${previous ? `<div class="branch-history"><button type="button" data-chart-step="back">Back to ${h(nameOf(previous))}</button><button type="button" data-chart-step="start">Start over</button></div>` : ''}
+    <div class="branch-current"><p>${depth === 0 ? 'Starting person' : h(relationship(person.id))}</p><h3 id="branch-current-name" tabindex="-1">${h(nameOf(person))}</h3><p>${h(lifeLabel(person))}</p><button class="button button-secondary" type="button" data-person="${h(person.id)}">View profile</button></div>
+    <h4>Follow a parent</h4>
+    ${options ? `<div class="branch-parents">${options}</div>` : `<p class="branch-end">${depth >= state.generations ? 'You reached the selected generation limit. Choose more generations above to continue.' : 'No parents are recorded on this branch.'}</p>`}`;
+  if (focus) $('branch-current-name').focus({preventScroll:true});
 }
 
 function renderTree({ center = false } = {}) {
@@ -189,9 +235,18 @@ function renderTree({ center = false } = {}) {
   document.querySelectorAll('[data-tree-mode]').forEach(button => { const active = button.dataset.treeMode === state.treeMode; button.classList.toggle('is-active', active); button.setAttribute('aria-pressed', String(active)); });
   $('family-generations').hidden = state.treeMode !== 'family';
   $('family-browser').hidden = state.treeMode !== 'family';
-  $('chart-area').hidden = state.treeMode !== 'chart';
+  $('family-shortcuts').hidden = state.treeMode !== 'family' || !phoneTree.matches;
+  const phoneChart = state.treeMode === 'chart' && phoneTree.matches;
+  const branchChart = phoneChart && !fullChartOnPhone;
+  $('chart-presentation').hidden = !phoneChart;
+  $('chart-branch').hidden = !branchChart;
+  $('chart-area').hidden = state.treeMode !== 'chart' || branchChart;
+  document.querySelectorAll('[data-chart-display]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.chartDisplay === (fullChartOnPhone ? 'full' : 'branch')));
+  });
   if ($('browse-generations')) $('browse-generations').hidden = state.treeMode !== 'family';
   renderFamily(known);
+  if (branchChart) renderBranchChart();
   $('tree-empty').hidden = total > 0;
   if (!total) $('tree-empty').textContent = 'This is where this branch begins for now. Explore the profile or choose another person to keep going.';
   $('tree-nodes').innerHTML = layout.nodes.map(node => {
@@ -212,11 +267,7 @@ function renderTree({ center = false } = {}) {
     return `<path class="tree-connection branch-${to.side}${to.person.researchOnly ? ' is-possible' : ''}" d="M${x1},${y1} H${middle - 8} Q${middle},${y1} ${middle},${y1 + Math.sign(y2-y1)*8} V${y2 - Math.sign(y2-y1)*8} Q${middle},${y2} ${middle + 8},${y2} H${x2}"/>`;
   }).join('');
   applyZoom();
-  if (center) {
-    const root = layout.nodes[0], viewport = $('tree-viewport');
-    viewport.scrollLeft = 0;
-    viewport.scrollTop = Math.max(0, (root.y + CARD.height / 2) * state.zoom - viewport.clientHeight / 2);
-  }
+  if (center && !$('chart-area').hidden) centerChart(phoneChart ? chartPath.at(-1) : state.focusId);
   const expandButton = $('expand-all');
   if (expandButton) {
     const allShown = layout.nodes.every(node => !node.expandable || state.expanded.has(node.id));
@@ -238,19 +289,20 @@ function siblingContext(personId, siblingId) {
 }
 
 function familyTile(person, context = '') {
-  return `<div class="family-relative">${personButton(person, 'family-person', context)}<button type="button" class="family-center" data-family-focus="${h(person.id)}" aria-label="Center the family on ${h(nameOf(person))}">Center here</button></div>`;
+  return `<div class="family-relative">${personButton(person, 'family-person', context)}<button type="button" class="family-center" data-family-focus="${h(person.id)}" aria-label="Explore the family of ${h(nameOf(person))}">Their family</button></div>`;
 }
 function renderFamily(known) {
   const focus = people.get(state.focusId);
   const tiles = ids => ids.map(id => people.get(id)).filter(Boolean).map(person => familyTile(person)).join('');
   const parents = parentIds(focus, people).filter(id => state.branch === 'both' || (state.branch === 'maternal' ? id === focus.motherId : id === focus.fatherId));
   const siblings = siblingIds(people, focus.id), bloodAunts = [...new Set(parents.flatMap(id => siblingIds(people, id)))], aunts = [...new Set([...bloodAunts, ...bloodAunts.flatMap(id => people.get(id).spouses || [])])];
-  $('family-focus').innerHTML = `<div class="family-focus-card">${avatar(focus, 'profile-avatar')}<div><p class="eyebrow">${h(relationship(focus.id))}</p><h3 class="name-with-markers"><span>${h(nameOf(focus))}</span>${markerBadges(personMarkers(focus))}</h3><p>${h(lifeLabel(focus))}</p>${cardPlaces(focus)}</div><button type="button" class="secondary-button" data-person="${h(focus.id)}">View profile</button></div>`;
+  const previous = people.get(state.trail.at(-1));
+  $('family-focus').innerHTML = `${previous ? `<button type="button" class="button button-secondary family-previous" data-family-back>Back to ${h(nameOf(previous))}</button>` : ''}<div class="family-focus-card">${avatar(focus, 'profile-avatar')}<div><p class="eyebrow">${h(relationship(focus.id))}</p><h3 class="name-with-markers" tabindex="-1"><span>${h(nameOf(focus))}</span>${markerBadges(personMarkers(focus))}</h3><p>${h(lifeLabel(focus))}</p>${cardPlaces(focus)}</div><button type="button" class="secondary-button" data-person="${h(focus.id)}">View profile</button></div>`;
   $('family-parents').innerHTML = `<h3>Parents</h3><div class="family-grid">${parents.length ? tiles(parents) : '<p class="muted">No earlier parents are connected yet. The profile shows the sources we have.</p>'}</div>`;
   const siblingTiles = siblings.map(id => familyTile(people.get(id), siblingContext(focus.id, id))).join('');
-  $('family-siblings').innerHTML = `<h3>Siblings</h3><div class="family-grid">${siblingTiles || `<p class="muted">${h(focus.siblingResearch?.note || 'No siblings recorded.')}</p>`}</div><h3>Aunts &amp; uncles</h3><div class="family-grid">${aunts.length ? tiles(aunts) : '<p class="muted">No aunts or uncles are recorded here yet. Center on a parent or grandparent to explore their wider family.</p>'}</div>`;
+  $('family-siblings').innerHTML = `<h3>Siblings</h3><div class="family-grid">${siblingTiles || `<p class="muted">${h(focus.siblingResearch?.note || 'No siblings recorded.')}</p>`}</div><h3>Aunts &amp; uncles</h3><div class="family-grid">${aunts.length ? tiles(aunts) : '<p class="muted">No aunts or uncles are recorded here yet. Open a parent or grandparent’s family to explore further.</p>'}</div>`;
   $('family-children').innerHTML = `<h3>Children in this tree</h3><div class="family-grid">${focus.children?.length ? tiles(focus.children) : '<p class="muted">No children recorded.</p>'}</div>${focus.spouses?.length ? `<h3>Spouse${focus.spouses.length > 1 ? 's' : ''}</h3><div class="family-grid">${tiles(focus.spouses)}</div>` : ''}`;
-  $('family-trail').innerHTML = state.trail.length ? `<span>Recently explored</span>${[...new Set(state.trail)].map(id => `<button type="button" data-family-focus="${h(id)}">${h(nameOf(people.get(id)))}</button>`).join('')}` : '<span>Tip: “Center here” follows a branch while keeping your perspective.</span>';
+  $('family-trail').innerHTML = state.trail.length ? `<span>Recently explored</span>${[...new Set(state.trail)].map(id => `<button type="button" data-family-focus="${h(id)}">${h(nameOf(people.get(id)))}</button>`).join('')}` : '';
   state.familyGeneration = Math.min(state.generations, Math.max(2, state.familyGeneration));
   const rows = [...known.values()].filter(node => node.depth === state.familyGeneration);
   const ancestorTiles = rows.map(({id}) => {
@@ -264,7 +316,7 @@ function renderFamily(known) {
   const earlier = $('earlier-generations');
   earlier.hidden = generationButtons.length <= 4;
   if (state.familyGeneration >= 6) earlier.open = true;
-  $('family-older').innerHTML = `<h3 id="family-level-title">${h(generationLabel(state.familyGeneration))}</h3><div class="family-grid">${rows.length ? ancestorTiles : '<p class="muted">No connected ancestors have been established at this level yet. Earlier names mentioned in surname research are kept separate until the family connection can be supported.</p>'}</div>`;
+  $('family-older').innerHTML = `<h3 id="family-level-title" tabindex="-1">${h(generationLabel(state.familyGeneration))}</h3><div class="family-grid">${rows.length ? ancestorTiles : '<p class="muted">No connected ancestors have been established at this level yet. Earlier names mentioned in surname research are kept separate until the family connection can be supported.</p>'}</div>`;
   const oldest = [...known.values()].filter(row => row.depth > 0).map(row => people.get(row.id)).filter(p => p.birth?.year).sort((a,b) => a.birth.year - b.birth.year)[0];
   const possible = [...known.values()].filter(row => row.depth > 0 && people.get(row.id).researchOnly).length;
   $('family-upcoming').innerHTML = `<p><strong>${known.size - 1} connected ancestors${possible ? `, including ${possible} through a possible connection` : ''}</strong> within ${state.generations} generations of ${h(nameOf(focus))}.${oldest ? ` Earliest recorded birth in this view: ${h(nameOf(oldest))}, ${h(birthLabel(oldest))}.` : ''} Empty levels show where the connected records end.</p>`;
@@ -282,24 +334,29 @@ function applyZoom() {
     $(id).style.width = `${layout.width}px`; $(id).style.height = `${layout.height}px`;
     $(id).style.transform = `scale(${state.zoom})`; $(id).style.transformOrigin = '0 0';
   }
-  $('zoom-out').disabled = state.zoom <= 0.2;
+  $('zoom-out').disabled = state.zoom <= 0.18;
   $('zoom-in').disabled = state.zoom >= 1.6;
   $('fit-tree').title = `Fit whole tree · current zoom ${Math.round(state.zoom * 100)}%`;
+}
+function centerChart(id = state.focusId) {
+  const node = layout?.nodes.find(candidate => candidate.id === id) || layout?.nodes[0];
+  if (!node) return;
+  const viewport = $('tree-viewport');
+  viewport.scrollLeft = Math.max(0, (node.x + CARD.width / 2) * state.zoom - viewport.clientWidth / 2);
+  viewport.scrollTop = Math.max(0, (node.y + CARD.height / 2) * state.zoom - viewport.clientHeight / 2);
 }
 function zoomBy(multiplier) {
   const viewport = $('tree-viewport'), previous = state.zoom;
   const cx = (viewport.scrollLeft + viewport.clientWidth / 2) / previous;
   const cy = (viewport.scrollTop + viewport.clientHeight / 2) / previous;
-  state.zoom = Math.max(0.18, Math.min(1.6, previous * multiplier));
+  state.zoom = Math.max(Math.min(previous, 0.18), Math.min(1.6, previous * multiplier));
   applyZoom(); viewport.scrollLeft = cx * state.zoom - viewport.clientWidth / 2; viewport.scrollTop = cy * state.zoom - viewport.clientHeight / 2;
-  bringTreeToView();
 }
 function fitTree() {
   if (!layout) return;
   const viewport = $('tree-viewport');
   state.zoom = Math.max(0.001, Math.min(1, (viewport.clientWidth - 36) / layout.width, (viewport.clientHeight - 30) / layout.height));
   applyZoom(); viewport.scrollTop = 0; viewport.scrollLeft = 0;
-  bringTreeToView();
 }
 
 function personButton(person, className = 'directory-card', context = '') {
@@ -605,16 +662,40 @@ function bindEvents() {
     }
     if (button.dataset.view) { if (button.dataset.view === 'stories') { storyState.id='';storyState.page=0;storyState.all=false; } return setView(button.dataset.view); }
     if (button.dataset.treeMode) { state.treeMode = button.dataset.treeMode; renderTree({ center: true }); bringTreeToView(); remember(true); return; }
-    if (button.dataset.familyFocus) return focusPerson(button.dataset.familyFocus);
+    if (button.dataset.familyFocus) return focusPerson(button.dataset.familyFocus, false, 'tree', {returnToFamily:true});
+    if (button.hasAttribute('data-family-back')) return focusPerson(state.trail.pop(), false, 'tree', {returnToFamily:true,back:true});
+    if (button.dataset.familyJump) {
+      const section = $(button.dataset.familyJump);
+      bringTreeToView(section);
+      const heading = section.querySelector('h3');
+      heading.tabIndex = -1;
+      heading.focus({preventScroll:true});
+      return;
+    }
+    if (button.dataset.chartDisplay) {
+      fullChartOnPhone = button.dataset.chartDisplay === 'full';
+      if (fullChartOnPhone) chartPath.slice(0,-1).forEach(id => state.expanded.add(id));
+      renderTree({center:true});
+      bringTreeToView($('chart-presentation'));
+      remember(true);
+      return;
+    }
+    if (button.dataset.chartStep || button.dataset.chartParent) {
+      if (button.dataset.chartStep === 'start') chartPath = [state.focusId];
+      else if (button.dataset.chartStep === 'back') chartPath.pop();
+      else if (chartParents().includes(button.dataset.chartParent)) chartPath.push(button.dataset.chartParent);
+      renderBranchChart({focus:true});
+      bringTreeToView($('chart-presentation'));
+      return;
+    }
     if (button.dataset.generationLevel) {
       state.familyGeneration = Number(button.dataset.generationLevel);
       renderTree();
-      document.querySelector(`[data-generation-level="${state.familyGeneration}"]`)?.focus({preventScroll:true});
       const results = $('family-older');
-      if (event.detail > 0 && matchMedia('(max-width: 760px)').matches) {
-        const dockTop = document.querySelector('.sidebar').getBoundingClientRect().top;
-        if (results.getBoundingClientRect().top > dockTop - 100) bringTreeToView(results);
-      }
+      if (phoneTree.matches) {
+        bringTreeToView(results);
+        $('family-level-title').focus({preventScroll:true});
+      } else document.querySelector(`[data-generation-level="${state.familyGeneration}"]`)?.focus({preventScroll:true});
       return;
     }
     if (button.dataset.peopleScope) { state.peopleScope = button.dataset.peopleScope; renderPeople(); return; }
@@ -644,8 +725,31 @@ function bindEvents() {
     if (button.dataset.storyMode) { const story=availableStories().find(story=>story.id===storyState.id);if(!story)return;storyState.all=button.dataset.storyMode==='all';renderStoryReader(story);remember();document.querySelector(`[data-story-mode="${storyState.all?'all':'pages'}"]`)?.focus({preventScroll:true});return; }
     if (button.dataset.person) return showPerson(button.dataset.person, button);
     if (button.dataset.focus) return focusPerson(button.dataset.focus);
-    if (button.dataset.expand) { const id = button.dataset.expand; state.expanded.has(id) ? state.expanded.delete(id) : state.expanded.add(id); return renderTree(); }
-    if (button.dataset.branch) { const shouldFit = $('expand-all').dataset.expanded === 'true'; state.branch = button.dataset.branch; state.zoom = 1; updateBranchControls(); renderTree({ center: true }); if (shouldFit && state.treeMode === 'chart') fitTree(); bringTreeToView(); return; }
+    if (button.dataset.expand) {
+      const id = button.dataset.expand;
+      const key = button.closest('.tree-node').dataset.nodeKey;
+      const before = layout.nodes.find(node => node.key === key);
+      const viewport = $('tree-viewport');
+      const {scrollLeft,scrollTop} = viewport;
+      state.expanded.has(id) ? state.expanded.delete(id) : state.expanded.add(id);
+      renderTree();
+      const after = layout.nodes.find(node => node.key === key);
+      if (before && after) {
+        viewport.scrollLeft = scrollLeft + (after.x - before.x) * state.zoom;
+        viewport.scrollTop = scrollTop + (after.y - before.y) * state.zoom;
+        $('tree-nodes').querySelector(`[data-node-key="${CSS.escape(key)}"] .node-expand`)?.focus({preventScroll:true});
+      }
+      return;
+    }
+    if (button.dataset.branch) {
+      if (state.branch === button.dataset.branch) return;
+      const shouldFit = !phoneTree.matches && $('expand-all').dataset.expanded === 'true';
+      state.branch = button.dataset.branch; state.zoom = 1; chartPath = [];
+      updateBranchControls(); renderTree({center:true});
+      if (shouldFit && state.treeMode === 'chart') fitTree();
+      bringTreeToView();
+      return;
+    }
     if (button.hasAttribute('data-home-view')) return focusPerson(state.viewerId);
     if (button.dataset.media) return showMedia(button.dataset.media);
     if (button.dataset.source) return reader.openSource(button.dataset.source, button.dataset.sourceImage);
@@ -706,10 +810,13 @@ function bindEvents() {
   $('generation-select').addEventListener('change', event => { state.generations = Math.max(2, Math.min(12, Number(event.target.value))); state.zoom = 1; renderTree({ center: true }); bringTreeToView(); remember(); });
   $('tree-reset').addEventListener('click', () => focusPerson(state.viewerId));
   $('zoom-in').addEventListener('click', () => zoomBy(1.2)); $('zoom-out').addEventListener('click', () => zoomBy(1 / 1.2)); $('fit-tree').addEventListener('click', fitTree);
+  $('center-chart').addEventListener('click', () => { state.zoom = 1; applyZoom(); centerChart(); });
   $('expand-all')?.addEventListener('click', () => {
-    if ($('expand-all').dataset.expanded === 'true') { state.expanded = initialExpansion(people, state.focusId); state.zoom = 1; renderTree({ center: true }); }
-    else { state.expanded = new Set(ancestors(people, state.focusId, state.generations, state.branch).keys()); renderTree(); fitTree(); }
-    bringTreeToView();
+    const allShown = $('expand-all').dataset.expanded === 'true';
+    state.expanded = allShown ? initialExpansion(people, state.focusId) : new Set(ancestors(people, state.focusId, state.generations, state.branch).keys());
+    if (allShown || phoneTree.matches) state.zoom = 1;
+    renderTree({center:allShown || phoneTree.matches});
+    if (!allShown && !phoneTree.matches) fitTree();
   });
   $('global-search').setAttribute('role', 'combobox'); $('global-search').setAttribute('aria-autocomplete', 'list'); $('global-search').setAttribute('aria-expanded', 'false');
   $('search-results').setAttribute('role', 'listbox'); $('search-results').setAttribute('aria-label', 'Family search results');
@@ -746,6 +853,8 @@ function bindEvents() {
   $('tree-viewport').addEventListener('pointermove', event => { if (!drag) return; $('tree-viewport').scrollLeft = drag.left - event.clientX + drag.x; $('tree-viewport').scrollTop = drag.top - event.clientY + drag.y; });
   const stopDrag = () => { drag = null; $('tree-viewport').classList.remove('is-dragging'); };
   $('tree-viewport').addEventListener('pointerup', stopDrag); $('tree-viewport').addEventListener('pointercancel', stopDrag);
+  $('tree-viewport').addEventListener('lostpointercapture', stopDrag);
+  phoneTree.addEventListener('change', () => { syncIdentityPlacement(); renderTree({center:true}); });
   window.addEventListener('resize', () => { if (state.view === 'tree') applyZoom(); });
   window.addEventListener('focus', () => { void checkLatestFamily(); });
   document.addEventListener('visibilitychange', () => { void checkLatestFamily(); });
@@ -761,6 +870,8 @@ function bindEvents() {
     state.viewerId = people.has(previous.get('person')) ? previous.get('person') : family.rootId;
     state.focusId = people.has(previous.get('focus')) ? previous.get('focus') : state.viewerId;
     state.treeMode = previous.get('mode') === 'chart' ? 'chart' : 'family';
+    fullChartOnPhone = previous.get('chart') === 'full';
+    chartPath = [];
     state.generations = Math.max(2, Math.min(12, Number(previous.get('depth')) || 10));
     state.expanded = initialExpansion(people, state.focusId); state.zoom = 1; state.trail = [];
     $('identity-input').value = nameOf(people.get(state.viewerId)); $('generation-select').value = String(state.generations); $('stat-people').textContent = people.size;

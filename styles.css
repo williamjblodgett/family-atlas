@@ -1781,3 +1781,101 @@ body:is([data-view="people"], [data-view="places"], [data-view="stories"]) .view
 @media (max-width: 480px) {
   .archive-grid { grid-template-columns: 1fr; }
 }
+
+/* Family navigation and the full graph use the same underlying relationships. */
+#tree-identity:empty { display: none; }
+.family-previous {
+  margin-bottom: 10px;
+  min-height: 44px;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.tree-stage { overflow: hidden; }
+.canvas-tools { justify-content: flex-start; flex-wrap: wrap; border-top: 0; border-bottom: 1px solid var(--line); }
+.canvas-tools #center-chart { width: auto; padding-inline: 9px; }
+.canvas-caption { position: static; min-height: 31px; padding: 6px 12px; background: #f4f7fa; }
+
+@media (max-width: 760px) {
+  body[data-view="tree"] .welcome,
+  body[data-view="tree"] #atlas-tools:not(.search-open) { display: none; }
+  #tree-identity { position: relative; z-index: 30; margin-bottom: 13px; }
+  .tree-controls { top: calc(56px + env(safe-area-inset-top, 0px)); background: white; }
+  .tree-mode-control button, .tree-mode-control #browse-generations { min-height: 44px; }
+
+  #family-shortcuts, .chart-presentation {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #family-shortcuts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .chart-presentation { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #family-shortcuts button, .chart-presentation button {
+    min-height: 44px;
+    padding: 7px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    color: var(--forest);
+    background: white;
+    font-size: .9rem;
+    font-weight: 600;
+  }
+  .chart-presentation button[aria-pressed="true"] { background: var(--forest); border-color: var(--forest); color: white; }
+  #chart-branch {
+    padding: 13px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #f4f7fa;
+  }
+  .branch-history { display: flex; gap: 8px; justify-content: space-between; margin-bottom: 10px; }
+  .branch-history button {
+    min-height: 44px;
+    padding: 6px 8px;
+    color: var(--forest);
+    text-align: left;
+    font-size: .875rem;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+  }
+  .branch-history button:last-child { flex: none; }
+  .branch-current { padding: 13px; background: white; border: 1px solid var(--line); border-radius: 8px; }
+  .branch-current p { margin: 0; color: var(--muted); font-size: .875rem; }
+  .branch-current h3 {
+    margin: 3px 0;
+    color: var(--forest);
+    font-family: var(--serif);
+    font-size: 1.55rem;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+  .branch-current button { min-height: 44px; margin-top: 8px; }
+  #chart-branch h4 { margin: 12px 0 6px; color: var(--forest); font-size: 1rem; }
+  .branch-parents { display: grid; gap: 7px; }
+  .branch-parent {
+    display: grid;
+    gap: 2px;
+    min-height: 54px;
+    padding: 8px 12px;
+    border: 1px solid #b8c9da;
+    border-radius: 8px;
+    background: white;
+    color: var(--forest);
+    text-align: left;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .branch-parent strong { font-size: 1rem; }
+  .branch-parent span, .branch-parent small { font-size: .875rem; color: var(--muted); }
+  .branch-end { margin: 0; color: var(--muted); }
+
+  .tree-viewport { height: clamp(235px, calc(100dvh - 295px), 520px); min-height: 235px; }
+  .canvas-tools .tool-divider { display: none; }
+  .canvas-tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) repeat(2, 44px); }
+  .canvas-tools .expand-all, .canvas-tools .fit-tree, .canvas-tools #center-chart { width: 100%; padding: 0 3px; white-space: normal; line-height: 1.1; }
+  .canvas-tools .fit-tree svg { display: none; }
+  .canvas-caption { font-size: .8rem; }
+}
+
+@media (max-width: 760px) and (max-height: 500px) {
+  .tree-controls { position: static; }
+}
