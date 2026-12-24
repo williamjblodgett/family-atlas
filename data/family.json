@@ -281,7 +281,8 @@
         "FB-S-SETH-CHILDHOOD",
         "B22-R-S-OWNER-RECENT",
         "CD-S-SETH-MAINE1977",
-        "GR-S-BROOKSVILLE-WWI1936"
+        "GR-S-BROOKSVILLE-WWI1936",
+        "GF-SETH-NAVY"
       ],
       "notes": [
         "His 1894 birth registration names Alden B. Blodgett and Marion P. Tapley as his parents.",
@@ -333,6 +334,33 @@
           "sourceIds": [
             "S26",
             "GR-S-BROOKSVILLE-WWI1936"
+          ]
+        },
+        {
+          "type": "Military",
+          "date": "13 December 1917",
+          "place": "Boston, Massachusetts, USA",
+          "description": "Enrolled in the U.S. Naval Reserve Force.",
+          "sourceIds": [
+            "GF-SETH-NAVY"
+          ]
+        },
+        {
+          "type": "Military",
+          "date": "May–November 1918",
+          "place": "",
+          "description": "Trained in Charleston, South Carolina, and served at the Pensacola receiving ship. Reached machinist’s mate second class.",
+          "sourceIds": [
+            "GF-SETH-NAVY"
+          ]
+        },
+        {
+          "type": "Military",
+          "date": "11 February 1919",
+          "place": "Miami, Florida, USA",
+          "description": "Recorded on inactive duty at the Naval Air Station.",
+          "sourceIds": [
+            "GF-SETH-NAVY"
           ]
         }
       ],
@@ -4492,13 +4520,16 @@
         "GR-S-LA-AERIE2022",
         "M-S-POLAND1950",
         "CD-S-BUDDY-OBIT2019",
-        "CD-S-FRANK-OBIT1969"
+        "CD-S-FRANK-OBIT1969",
+        "GF-CENSUS1910",
+        "GF-FRANCIS1902",
+        "GF-MARION1903"
       ],
       "notes": [
         "Also recorded as Marjorie Gorham; Marjorie G. Poland.",
         "The Maine death index reports 28 October 1994 in Waldoboro, Maine, and the owner Ancestry profile shows the same date and town. The cemetery entry gives 15 October 1994.",
         "Display name follows the state death index and later records. The original 1914 birth return is genuinely typed Marjourie Hahurs Gorham; that birth spelling is preserved as an alias without inventing a different middle name.",
-        "The birth return calls Marjorie the third child. The older children have not been identified from that return.",
+        "Marjorie’s birth return calls her the third child. The 1910 census and earlier birth returns identify her older siblings as Francis Wilbur and Marion.",
         "Buddy’s family obituary describes four sons and three daughters of Frank and Marjorie. Six children appear at home in 1950 and six are named as survivors in Frank’s obituary. The additional daughter has not been identified."
       ],
       "events": [
@@ -4562,6 +4593,15 @@
         "sourceIds": [
           "DM-S-MARJORIE1994",
           "PM2-M-S-MARJORIE-TREE-DEATH"
+        ]
+      },
+      "siblingResearch": {
+        "note": "Two older full siblings are identified by the 1910 household and Bristol birth returns.",
+        "sourceIds": [
+          "S56",
+          "GF-CENSUS1910",
+          "GF-FRANCIS1902",
+          "GF-MARION1903"
         ]
       }
     },
@@ -4956,7 +4996,7 @@
       "lifeStatus": "deceased",
       "birth": {
         "date": "25 May 1874 (Ancestry tree reported)",
-        "place": "",
+        "place": "Bristol, Lincoln, Maine, USA",
         "year": 1874
       },
       "death": {
@@ -4974,14 +5014,18 @@
         "I63"
       ],
       "children": [
-        "I57"
+        "I57",
+        "GF-FRANCIS-WILBUR-GORHAM",
+        "GF-MARION-GORHAM"
       ],
       "sourceIds": [
         "S56",
         "S60",
         "S67",
         "DM-S-FRANKGORHAM1942",
-        "AS-DATE-I62"
+        "AS-DATE-I62",
+        "GF-FRANCIS1902",
+        "GF-CENSUS1910"
       ],
       "notes": [
         "Matching spouse, parents and daughter connect the 1942 cemetery death year to this Frank E. Gorham. Exact 2 December claim has not been established.",
@@ -5000,8 +5044,9 @@
         {
           "type": "Birth",
           "date": "25 May 1874 (Ancestry tree reported)",
-          "place": "",
+          "place": "Bristol, Lincoln, Maine, USA",
           "sourceIds": [
+            "GF-FRANCIS1902",
             "AS-DATE-I62"
           ]
         },
@@ -5013,11 +5058,29 @@
           "sourceIds": [
             "S56"
           ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1902",
+          "place": "Bristol, Lincoln, Maine, USA",
+          "description": "Schoolteacher",
+          "sourceIds": [
+            "GF-FRANCIS1902"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1910",
+          "place": "Bristol, Lincoln, Maine, USA",
+          "description": "Postmaster",
+          "sourceIds": [
+            "GF-CENSUS1910"
+          ]
         }
       ],
       "branch": "maternal",
       "generation": 4,
-      "summary": "Born 25 May 1874 (Ancestry tree reported)."
+      "summary": "Born 25 May 1874 (Ancestry tree reported) in Bristol, Lincoln, Maine."
     },
     {
       "id": "I63",
@@ -5029,7 +5092,7 @@
       "lifeStatus": "deceased",
       "birth": {
         "date": "About 1877 (Ancestry tree reported)",
-        "place": "",
+        "place": "Bristol, Lincoln, Maine, USA",
         "year": 1877
       },
       "death": {
@@ -5047,13 +5110,17 @@
         "I62"
       ],
       "children": [
-        "I57"
+        "I57",
+        "GF-FRANCIS-WILBUR-GORHAM",
+        "GF-MARION-GORHAM"
       ],
       "sourceIds": [
         "S60",
         "S56",
         "DM-S-ALICEFARRIN1964",
-        "AS-DATE-I63"
+        "AS-DATE-I63",
+        "GF-FRANCIS1902",
+        "GF-CENSUS1910"
       ],
       "notes": [
         "Also recorded as Alice Maud Tarr.",
@@ -5072,15 +5139,25 @@
         {
           "type": "Birth",
           "date": "About 1877 (Ancestry tree reported)",
-          "place": "",
+          "place": "Bristol, Lincoln, Maine, USA",
           "sourceIds": [
+            "GF-FRANCIS1902",
             "AS-DATE-I63"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1910",
+          "place": "Bristol, Lincoln, Maine, USA",
+          "description": "Assistant postmaster",
+          "sourceIds": [
+            "GF-CENSUS1910"
           ]
         }
       ],
       "branch": "maternal",
       "generation": 4,
-      "summary": "Born About 1877 (Ancestry tree reported)."
+      "summary": "Born About 1877 (Ancestry tree reported) in Bristol, Lincoln, Maine."
     },
     {
       "id": "I64",
@@ -29331,6 +29408,147 @@
       "children": [],
       "generation": null,
       "researchOnly": false
+    },
+    {
+      "id": "GF-FRANCIS-WILBUR-GORHAM",
+      "name": "Francis Wilbur Gorham",
+      "givenName": "Francis Wilbur",
+      "surname": "Gorham",
+      "aliases": [
+        "Francis W. Gorham",
+        "Frances W. Gorham"
+      ],
+      "sex": "M",
+      "branch": "maternal",
+      "lifeStatus": "deceased",
+      "fatherId": "I62",
+      "motherId": "I63",
+      "birth": {
+        "date": "29 March 1902",
+        "place": "Bristol, Lincoln, Maine, USA",
+        "year": 1902
+      },
+      "death": {
+        "date": "1985",
+        "place": "",
+        "year": 1985
+      },
+      "sourceIds": [
+        "GF-FRANCIS1902",
+        "GF-CENSUS1910",
+        "GF-FRANCIS1985"
+      ],
+      "summary": "Marion and Marjorie’s older brother, born in Bristol in 1902.",
+      "events": [
+        {
+          "type": "Birth",
+          "date": "29 March 1902",
+          "place": "Bristol, Lincoln, Maine, USA",
+          "sourceIds": [
+            "GF-FRANCIS1902"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "1985",
+          "place": "",
+          "sourceIds": [
+            "GF-FRANCIS1985"
+          ]
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Chamberlain Cemetery, Round Pond, Maine, USA",
+          "sourceIds": [
+            "GF-FRANCIS1985"
+          ]
+        }
+      ],
+      "living": false,
+      "parents": [
+        "I62",
+        "I63"
+      ],
+      "spouses": [],
+      "children": [],
+      "notes": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "GF-MARION-GORHAM",
+      "name": "Marion Gorham",
+      "givenName": "Marion",
+      "surname": "Gorham",
+      "sex": "F",
+      "branch": "maternal",
+      "lifeStatus": "deceased",
+      "fatherId": "I62",
+      "motherId": "I63",
+      "birth": {
+        "date": "26 November 1903",
+        "place": "Bristol, Lincoln, Maine, USA",
+        "year": 1903
+      },
+      "death": {
+        "date": "1985",
+        "place": "",
+        "year": 1985
+      },
+      "sourceIds": [
+        "GF-MARION1903",
+        "GF-CENSUS1910",
+        "GF-MARION1938",
+        "GF-MARION1985"
+      ],
+      "summary": "Marjorie’s older sister, a teacher in Concord, Massachusetts, by 1938.",
+      "events": [
+        {
+          "type": "Birth",
+          "date": "26 November 1903",
+          "place": "Bristol, Lincoln, Maine, USA",
+          "sourceIds": [
+            "GF-MARION1903",
+            "GF-CENSUS1910"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "February 1938",
+          "place": "Concord, Massachusetts, USA",
+          "description": "Schoolteacher",
+          "sourceIds": [
+            "GF-MARION1938"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "1985",
+          "place": "",
+          "sourceIds": [
+            "GF-MARION1985"
+          ]
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Chamberlain Cemetery, Round Pond, Maine, USA",
+          "sourceIds": [
+            "GF-MARION1985"
+          ]
+        }
+      ],
+      "living": false,
+      "parents": [
+        "I62",
+        "I63"
+      ],
+      "spouses": [],
+      "children": [],
+      "notes": [],
+      "generation": null,
+      "researchOnly": false
     }
   ],
   "sources": [
@@ -39892,6 +40110,93 @@
         ],
         "images": []
       }
+    },
+    {
+      "id": "GF-CENSUS1910",
+      "title": "Frank and Alice Gorham’s 1910 Bristol household",
+      "url": "https://www.ancestry.com/imageviewer/collections/7884/images/31111_4330012-00196?pid=10041781",
+      "type": "Census",
+      "detail": "Original 1910 U.S. census, Bristol, Lincoln County, Maine, ED 166, sheet 12B, lines 54–57. Enumerated 11 May 1910.",
+      "reading": {
+        "summary": "Frank E. was postmaster and Alice M. was assistant postmaster. Their household included a son indexed as Frances W., 8, and a daughter Marion, 6. Alice reported two children born and both living.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GF-FRANCIS1902",
+      "title": "Francis Wilbur Gorham’s Bristol birth return",
+      "url": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204281-01090?pid=1479304",
+      "type": "Birth record",
+      "detail": "Maine State Archives, 1892–1907 Vital Records, roll 23, Lincoln County births for 1902, image 27 of 38.",
+      "reading": {
+        "summary": "Francis Wilbur was born on 29 March 1902 at Bristol, the first child. The return names Frank Gorham and Alice Farrin, gives Bristol as both parents’ birthplace and lists Frank as a schoolteacher.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GF-MARION1903",
+      "title": "Bristol birth return indexed as Marion Gorham",
+      "url": "https://www.ancestry.com/imageviewer/collections/1960/images/31515_204281-01102?pid=1479314",
+      "type": "Birth record",
+      "detail": "Maine State Archives, 1892–1907 Vital Records, roll 23, Lincoln County births for 1903, image 31 of 50.",
+      "reading": {
+        "summary": "The original records an unnamed girl born in Bristol on 26 November 1903 to Frank Gorham and Alice Farrin. The 1910 census identifies the couple’s daughter as Marion.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GF-FRANCIS1985",
+      "title": "Francis W. Gorham at Chamberlain Cemetery",
+      "url": "https://www.findagrave.com/memorial/131409801/francis-w.-gorham",
+      "type": "Cemetery memorial",
+      "detail": "Memorial 131409801 and Ancestry Find a Grave index entry 107378677.",
+      "reading": {
+        "summary": "The memorial index gives 1902–1985, burial at Chamberlain Cemetery in Round Pond, and parents Frank E. and Alice M. Gorham.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GF-MARION1985",
+      "title": "Marion Gorham at Chamberlain Cemetery",
+      "url": "https://www.findagrave.com/memorial/131409870/marion-gorham",
+      "type": "Cemetery memorial",
+      "detail": "Memorial 131409870, read through Ancestry’s Find a Grave index.",
+      "reading": {
+        "summary": "The memorial index gives 1903–1985, burial at Chamberlain Cemetery in Round Pond, and parents Frank E. and Alice M. Gorham.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GF-MARION1938",
+      "title": "Marion Gorham teaching in Concord, 1938",
+      "url": "https://fileserver-az.core.ac.uk/download/pdf/270236623.pdf#page=5",
+      "type": "Newspaper",
+      "detail": "The Courier-Gazette (Rockland, Maine), 22 February 1938, p. 5.",
+      "reading": {
+        "summary": "The newspaper reports that Marion taught in Concord, Massachusetts, and was spending the school recess with her parents, Mr. and Mrs. Frank Gorham.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GF-SETH-NAVY",
+      "title": "Seth Blodgett in Maine’s World War I Navy roster",
+      "url": "https://www.ancestry.com/search/collections/4619/records/30753",
+      "type": "Military roster",
+      "detail": "Maine Adjutant General, Roster of Maine in the Military Service of the U.S. and Allies in World War, 1917–1919 (1929), Navy section, as indexed by Ancestry.",
+      "reading": {
+        "summary": "Seth Blodgett of West Brooksville, age 23, enrolled in the U.S. Naval Reserve Force at Boston on 13 December 1917. He reached machinist’s mate second class.",
+        "details": [
+          "Charleston Naval Training Camp, 16 May to 17 June 1918. Pensacola receiving ship, 17 June to 11 November 1918.",
+          "The roster records inactive duty at the Miami Naval Air Station on 11 February 1919."
+        ],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -40023,7 +40328,8 @@
         "H1-S-KATHERINE1908-ORIGINAL",
         "S26",
         "PM2-S-GRAM-AND-BAMPI",
-        "GR-S-BROOKSVILLE-WWI1936"
+        "GR-S-BROOKSVILLE-WWI1936",
+        "GF-SETH-NAVY"
       ],
       "excerpt": "At 41, Rosamond recorded her own Brooksville household on a census page she signed. It also records Seth’s World War I service.",
       "relatedStoryIds": [
@@ -40103,14 +40409,15 @@
         },
         {
           "id": "seth-world-war-one",
-          "title": "A check mark records Seth’s service",
-          "text": "The same census sheet asked Seth whether he had served in World War I. The answer marked beside his line is yes. A Brooksville history also lists him among the town’s men who served, with Miami beside his name. His unit and the dates of his service are still open.",
+          "title": "Seth’s Navy service, from Boston to Florida",
+          "text": "At 23, Seth enrolled in the U.S. Naval Reserve Force in Boston. He trained in Charleston in 1918, served at the Pensacola receiving ship and reached machinist’s mate second class. By February 1919 the Navy roster places him on inactive duty at the Miami Naval Air Station. Decades later, when Rosamond was taking the 1950 census, she recorded his World War I service on the page she signed.",
           "personIds": [
             "I5"
           ],
           "sourceIds": [
             "S26",
-            "GR-S-BROOKSVILLE-WWI1936"
+            "GR-S-BROOKSVILLE-WWI1936",
+            "GF-SETH-NAVY"
           ]
         }
       ]
@@ -44353,14 +44660,16 @@
     {
       "id": "marjorie-gorham-from-school-to-round-pond",
       "title": "Marjorie Gorham from Lincoln Academy to Round Pond",
-      "subtitle": "Round Pond, Newcastle and Wiscasset, Maine · 1914–1950",
-      "excerpt": "Marjorie grew up in a postmaster’s household, was listed in Lincoln Academy’s class of 1931, and married Frank Poland in Wiscasset the next spring.",
-      "body": "Marjorie’s birth return and school records follow her from Round Pond to Lincoln Academy. A newspaper announcement records her wedding in Wiscasset, and the 1950 census shows the household she and Frank raised back in Bristol.",
+      "subtitle": "Bristol, Maine and Concord, Massachusetts · 1902–1938",
+      "excerpt": "Frank and Alice worked at the post office. Their daughter Marion taught in Concord, while her younger sister Marjorie raised a family back in Bristol.",
+      "body": "Frank Gorham was a Bristol schoolteacher in 1902. By 1910 he was postmaster, working alongside Alice Farrin as assistant postmaster. Their daughters Marion and Marjorie took different paths from the family home.",
       "personIds": [
         "I57",
         "I62",
         "I63",
-        "I56"
+        "I56",
+        "GF-FRANCIS-WILBUR-GORHAM",
+        "GF-MARION-GORHAM"
       ],
       "sourceIds": [
         "S56",
@@ -44368,7 +44677,10 @@
         "GR-S-MARJORIE-LA1931",
         "GR-S-LA-AERIE2022",
         "GR-S-POLAND-WEDDING1932",
-        "M-S-POLAND1950"
+        "M-S-POLAND1950",
+        "GF-FRANCIS1902",
+        "GF-CENSUS1910",
+        "GF-MARION1938"
       ],
       "relatedStoryIds": [
         "frank-marjorie-and-buddy-round-pond",
@@ -44377,23 +44689,26 @@
       "scenes": [
         {
           "id": "marjorie-postmasters-daughter",
-          "title": "A postmaster’s daughter in Round Pond",
-          "text": "Marjorie was born in Round Pond in 1914. Her birth return records her father, Frank E. Gorham, as the postmaster and spells her given names Marjourie Hahurs. Her parents’ marriage return names her mother as Alice Farrin.",
+          "title": "The family at the post office",
+          "text": "When Francis Wilbur was born in 1902, his father Frank taught school. By the 1910 census, Frank was postmaster and Alice was assistant postmaster. Francis and his younger sister Marion were both at home. Marjorie arrived in 1914, and the Bristol birth return records her as their third child.",
           "personIds": [
             "I57",
             "I62",
-            "I63"
+            "I63",
+            "GF-FRANCIS-WILBUR-GORHAM",
+            "GF-MARION-GORHAM"
           ],
           "sourceIds": [
-            "S56",
-            "S60"
+            "GF-FRANCIS1902",
+            "GF-CENSUS1910",
+            "S56"
           ],
           "mediaId": "doc-marjourie-1914"
         },
         {
           "id": "marjorie-lincoln-academy",
           "title": "The Lincoln Academy class of 1931",
-          "text": "Lincoln Academy lists Marjorie Gorham in its class of 1931. Decades later, the school recorded a gift in memory of Marjorie Gorham Poland and printed the same class year beside her married name.",
+          "text": "Lincoln Academy lists Marjorie Gorham in its class of 1931. Decades later, the school recorded a gift in her memory and printed the same class year beside her married name, Marjorie Gorham Poland.",
           "personIds": [
             "I57"
           ],
@@ -44405,14 +44720,26 @@
         {
           "id": "marjorie-wiscasset-round-pond",
           "title": "A wedding in Wiscasset",
-          "text": "On 21 March 1932, Marjorie married Frank Poland in Wiscasset. The Rockland paper traced the couple back to their two villages, Marjorie to Round Pond and Frank to Friendship. By 1950 the couple’s household in Bristol included six children.",
+          "text": "Marjorie married Frank Poland on 21 March 1932 in Wiscasset. The Rockland paper described a marriage between two nearby villages, with Marjorie from Round Pond and Frank from Friendship.",
           "personIds": [
             "I57",
             "I56"
           ],
           "sourceIds": [
-            "GR-S-POLAND-WEDDING1932",
-            "M-S-POLAND1950"
+            "GR-S-POLAND-WEDDING1932"
+          ]
+        },
+        {
+          "id": "gorham-marion-teacher",
+          "title": "Marion comes home on school break",
+          "text": "By 1938, Marion was teaching in Concord, Massachusetts. During a school recess that February, she went home to visit Frank and Alice. The Courier-Gazette noted the visit in its local news.",
+          "personIds": [
+            "GF-MARION-GORHAM",
+            "I62",
+            "I63"
+          ],
+          "sourceIds": [
+            "GF-MARION1938"
           ]
         }
       ]
@@ -44440,11 +44767,11 @@
     }
   ],
   "stats": {
-    "people": 420,
-    "sources": 591,
+    "people": 422,
+    "sources": 598,
     "mortality": {
-      "deceased": 364,
-      "dated": 229,
+      "deceased": 366,
+      "dated": 231,
       "bounded": 53,
       "missing": 82,
       "living": 5,
@@ -44530,9 +44857,9 @@
         "possible": 4096
       }
     ],
-    "factualPeople": 420,
+    "factualPeople": 422,
     "researchPeople": 0,
-    "collateralPeople": 238,
+    "collateralPeople": 240,
     "knownPeopleWithinSix": 94,
     "paternalWithinSix": 51,
     "maternalWithinSix": 42,
