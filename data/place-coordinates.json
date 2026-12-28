@@ -1,5 +1,26 @@
 {
   "locations": {
+    "gn-4933743": {
+      "label": "Concord, Massachusetts, USA",
+      "lat": 42.46037,
+      "lon": -71.34895,
+      "precision": "locality",
+      "source": "GeoNames 4933743; https://www.geonames.org/4933743/ ; CC BY 4.0"
+    },
+    "gn-4839416": {
+      "label": "New London, Connecticut, USA",
+      "lat": 41.35565,
+      "lon": -72.09952,
+      "precision": "locality",
+      "source": "GeoNames 4839416; https://www.geonames.org/4839416/ ; CC BY 4.0"
+    },
+    "gn-4933028": {
+      "label": "Chicopee, Massachusetts, USA",
+      "lat": 42.17638,
+      "lon": -72.57186,
+      "precision": "locality",
+      "source": "GeoNames 4933028; https://www.geonames.org/4933028/ ; CC BY 4.0"
+    },
     "gn-2638360": {
       "label": "Scotland",
       "lat": 56,
@@ -611,6 +632,9 @@
     }
   },
   "matches": {
+    "Concord, Middlesex, Massachusetts, USA": "gn-4933743",
+    "New London, Connecticut, USA": "gn-4839416",
+    "Chicopee, Hampden, Massachusetts, USA": "gn-4933028",
     "525 Patterson Street, Peterborough, Ontario, Canada": "gn-6101645",
     "Appleton, Knox, Maine, USA": "gn-4956815",
     "Appleton, Knox, Maine, USA (Ancestry tree reported)": "gn-4956815",

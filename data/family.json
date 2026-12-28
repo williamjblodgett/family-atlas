@@ -29429,14 +29429,17 @@
         "year": 1902
       },
       "death": {
-        "date": "1985",
-        "place": "",
+        "date": "14 July 1985",
+        "place": "New London, Connecticut, USA",
         "year": 1985
       },
       "sourceIds": [
         "GF-FRANCIS1902",
         "GF-CENSUS1910",
-        "GF-FRANCIS1985"
+        "GF-FRANCIS1985",
+        "GA-FRANCIS1942",
+        "GA-LONGMEADOW1950",
+        "GA-FRANCIS-DEATH"
       ],
       "summary": "Marion and Marjorie’s older brother, born in Bristol in 1902.",
       "events": [
@@ -29450,10 +29453,10 @@
         },
         {
           "type": "Death",
-          "date": "1985",
-          "place": "",
+          "date": "14 July 1985",
+          "place": "New London, Connecticut, USA",
           "sourceIds": [
-            "GF-FRANCIS1985"
+            "GA-FRANCIS-DEATH"
           ]
         },
         {
@@ -29463,6 +29466,33 @@
           "sourceIds": [
             "GF-FRANCIS1985"
           ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1942",
+          "place": "Springfield, Hampden, Massachusetts, USA",
+          "description": "Worked for Liberty Mutual Insurance.",
+          "sourceIds": [
+            "GA-FRANCIS1942"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1950",
+          "place": "Longmeadow, Hampden, Massachusetts, USA",
+          "description": "Listed as a casualty-insurance claims manager, living with Cecelia and their son.",
+          "sourceIds": [
+            "GA-LONGMEADOW1950"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1985",
+          "place": "Old Lyme, Connecticut, USA",
+          "description": "",
+          "sourceIds": [
+            "GA-FRANCIS-DEATH"
+          ]
         }
       ],
       "living": false,
@@ -29470,8 +29500,12 @@
         "I62",
         "I63"
       ],
-      "spouses": [],
-      "children": [],
+      "spouses": [
+        "GA-CECELIA-BUCKLEY"
+      ],
+      "children": [
+        "GA-FRANCIS-GORHAM-JR"
+      ],
       "notes": [],
       "generation": null,
       "researchOnly": false
@@ -29492,15 +29526,17 @@
         "year": 1903
       },
       "death": {
-        "date": "1985",
-        "place": "",
+        "date": "1 September 1985",
+        "place": "Concord, Middlesex, Massachusetts, USA",
         "year": 1985
       },
       "sourceIds": [
         "GF-MARION1903",
         "GF-CENSUS1910",
         "GF-MARION1938",
-        "GF-MARION1985"
+        "GF-MARION1985",
+        "GA-MARION1930",
+        "GA-MARION-DEATH"
       ],
       "summary": "Marjorie’s older sister, a teacher in Concord, Massachusetts, by 1938.",
       "events": [
@@ -29524,10 +29560,10 @@
         },
         {
           "type": "Death",
-          "date": "1985",
-          "place": "",
+          "date": "1 September 1985",
+          "place": "Concord, Middlesex, Massachusetts, USA",
           "sourceIds": [
-            "GF-MARION1985"
+            "GA-MARION-DEATH"
           ]
         },
         {
@@ -29537,12 +29573,150 @@
           "sourceIds": [
             "GF-MARION1985"
           ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1930",
+          "place": "Concord, Middlesex, Massachusetts, USA",
+          "description": "Public-school teacher and boarder in Cora W. Magoon’s household.",
+          "sourceIds": [
+            "GA-MARION1930"
+          ]
         }
       ],
       "living": false,
       "parents": [
         "I62",
         "I63"
+      ],
+      "spouses": [],
+      "children": [],
+      "notes": [],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "GA-CECELIA-BUCKLEY",
+      "name": "Cecelia Buckley",
+      "givenName": "Cecelia",
+      "surname": "Buckley",
+      "aliases": [
+        "Cecelia B. Gorham"
+      ],
+      "sex": "F",
+      "branch": "maternal",
+      "lifeStatus": "deceased",
+      "spouses": [
+        "GF-FRANCIS-WILBUR-GORHAM"
+      ],
+      "birth": {
+        "date": "About 1909",
+        "place": "Massachusetts, USA",
+        "year": 1909
+      },
+      "death": {
+        "date": "By July 1985",
+        "place": "",
+        "year": 1985
+      },
+      "sourceIds": [
+        "GA-LONGMEADOW1950",
+        "GA-FRANCIS-DEATH",
+        "GA-FRANCIS-JR-OBIT"
+      ],
+      "summary": "Francis Wilbur Gorham’s wife and the mother of Francis Jr.",
+      "notes": [
+        "Birth year is estimated from age 41 in the 1950 census. Francis’s death entry records that he was widowed in July 1985."
+      ],
+      "events": [
+        {
+          "type": "Residence",
+          "date": "1950",
+          "place": "Longmeadow, Hampden, Massachusetts, USA",
+          "sourceIds": [
+            "GA-LONGMEADOW1950"
+          ]
+        }
+      ],
+      "living": false,
+      "parents": [],
+      "fatherId": null,
+      "motherId": null,
+      "children": [
+        "GA-FRANCIS-GORHAM-JR"
+      ],
+      "generation": null,
+      "researchOnly": false
+    },
+    {
+      "id": "GA-FRANCIS-GORHAM-JR",
+      "name": "Francis Wilbur Gorham Jr.",
+      "givenName": "Francis Wilbur",
+      "surname": "Gorham",
+      "aliases": [
+        "Skip Gorham"
+      ],
+      "sex": "M",
+      "branch": "maternal",
+      "lifeStatus": "deceased",
+      "fatherId": "GF-FRANCIS-WILBUR-GORHAM",
+      "motherId": "GA-CECELIA-BUCKLEY",
+      "birth": {
+        "date": "1 June 1931",
+        "place": "Chicopee, Hampden, Massachusetts, USA",
+        "year": 1931
+      },
+      "death": {
+        "date": "29 June 2011",
+        "place": "",
+        "year": 2011
+      },
+      "sourceIds": [
+        "GA-LONGMEADOW1946",
+        "GA-LONGMEADOW1950",
+        "GA-FRANCIS-JR-OBIT"
+      ],
+      "summary": "Known as Skip, he served as a Marine Corps officer and became an attorney.",
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1 June 1931",
+          "place": "Chicopee, Hampden, Massachusetts, USA",
+          "sourceIds": [
+            "GA-FRANCIS-JR-OBIT"
+          ]
+        },
+        {
+          "type": "Military service",
+          "date": "",
+          "place": "",
+          "description": "Second lieutenant in the U.S. Marine Corps, according to his obituary.",
+          "sourceIds": [
+            "GA-FRANCIS-JR-OBIT"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "1976",
+          "place": "New London, Connecticut, USA",
+          "description": "Opened the New London law office of Murphy & Beane.",
+          "sourceIds": [
+            "GA-FRANCIS-JR-OBIT"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "29 June 2011",
+          "place": "",
+          "sourceIds": [
+            "GA-FRANCIS-JR-OBIT"
+          ]
+        }
+      ],
+      "living": false,
+      "parents": [
+        "GF-FRANCIS-WILBUR-GORHAM",
+        "GA-CECELIA-BUCKLEY"
       ],
       "spouses": [],
       "children": [],
@@ -40197,6 +40371,90 @@
         ],
         "images": []
       }
+    },
+    {
+      "id": "GA-MARION1930",
+      "title": "Marion Gorham in the 1930 Concord census",
+      "url": "https://www.ancestry.com/imageviewer/collections/6224/images/4607014_01011?pid=15506561",
+      "type": "Census",
+      "detail": "Concord, Middlesex County, Massachusetts, ED 9-204, sheet 2B, line 84, enumerated 3 April 1930.",
+      "reading": {
+        "summary": "Marion, born in Maine, boarded in Cora W. Magoon’s household on Fielding Street and taught in a public school. The census says age 24. Her Bristol birth return makes her 26.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GA-MARION-DEATH",
+      "title": "Marion Gorham’s Massachusetts death entry",
+      "url": "https://www.ancestry.com/search/collections/7457/records/867679",
+      "type": "Death index",
+      "detail": "Massachusetts Death Index, 1970–2003, certificate 045750.",
+      "reading": {
+        "summary": "Marion Gorham died in Concord on 1 September 1985. The index records a Maine birth on 26 November 1903, matching the Bristol birth return.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GA-FRANCIS1942",
+      "title": "Francis Wilbur Gorham’s 1942 draft registration",
+      "url": "https://www.ancestry.com/imageviewer/collections/2238/images/44016_03_00036-00378?pid=195627709",
+      "type": "Draft registration",
+      "detail": "U.S. World War II Draft Cards Young Men, Massachusetts, image 44016_03_00036-00378, indexed registration 15 February 1942.",
+      "reading": {
+        "summary": "His signed card gives Bristol, Maine, and 29 March 1902 for his birth. He lived in Longmeadow, named Cecelia B. Gorham as his contact and worked at Liberty Mutual Insurance in Springfield.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GA-LONGMEADOW1950",
+      "title": "Francis, Cecelia and their son in the 1950 census",
+      "url": "https://www.ancestry.com/imageviewer/collections/62308/images/43290879-Massachusetts-129900-0017?pid=159994907",
+      "type": "Census",
+      "detail": "Longmeadow, Hampden County, Massachusetts, ED 7-97, sheet 72, lines 25–27. Sheet started 26 April 1950.",
+      "reading": {
+        "summary": "The household includes Francis W. Gorham, 48, wife Cecelia B., 41, and son Francis W. Jr., 18. The father managed claims for a casualty insurer. Their son worked as a drugstore clerk.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GA-FRANCIS-DEATH",
+      "title": "Francis W. Gorham’s Connecticut death entry",
+      "url": "https://www.ancestry.com/search/collections/4124/records/832295",
+      "type": "Death index",
+      "detail": "Connecticut Death Index, 1949–2012, state file 15683.",
+      "reading": {
+        "summary": "Francis died in New London on 14 July 1985 while residing in Old Lyme. The index matches his birth date and employer, calls him a widowed Liberty Mutual claims manager and records the spouse field as Cecil.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GA-FRANCIS-JR-OBIT",
+      "title": "Francis “Skip” Gorham Jr.’s obituary",
+      "url": "https://www.dignitymemorial.com/obituaries/niantic-ct/francis-gorham-4725710",
+      "type": "Obituary",
+      "detail": "Fulton-Theroux Funeral Service, 2011.",
+      "reading": {
+        "summary": "Francis Jr. was born in Chicopee, Massachusetts, to Francis Gorham of Round Pond and Cecelia Buckley Gorham of Boston. The obituary describes his Marine Corps service and legal career, including the New London office he opened in 1976.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "GA-LONGMEADOW1946",
+      "title": "Francis Wilbur Gorham Jr. in the 1946 school report",
+      "url": "https://www.longmeadowma.gov/ArchiveCenter/ViewFile/Item/819#page=168",
+      "type": "Town report",
+      "detail": "Town of Longmeadow, school department, 1946 report, p. 168.",
+      "reading": {
+        "summary": "The report prints his full name in the June 1946 junior-high graduating class.",
+        "details": [],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -44683,6 +44941,7 @@
         "GF-MARION1938"
       ],
       "relatedStoryIds": [
+        "gorham-siblings-in-new-england",
         "frank-marjorie-and-buddy-round-pond",
         "round-pond-and-waldoboro"
       ],
@@ -44743,6 +45002,77 @@
           ]
         }
       ]
+    },
+    {
+      "id": "gorham-siblings-in-new-england",
+      "title": "The Gorham siblings’ lives beyond Bristol",
+      "subtitle": "Concord and Longmeadow, Massachusetts · New London, Connecticut",
+      "excerpt": "Marion taught in Concord. Francis made a career in insurance, and his son Skip went from a drugstore counter to a law office.",
+      "body": "Marion and Francis Gorham grew up in Bristol, Maine, with their younger sister Marjorie. Two census pages follow the older siblings into their working lives in Massachusetts.",
+      "personIds": [
+        "GF-MARION-GORHAM",
+        "GF-FRANCIS-WILBUR-GORHAM",
+        "I57",
+        "GA-CECELIA-BUCKLEY",
+        "GA-FRANCIS-GORHAM-JR"
+      ],
+      "sourceIds": [
+        "GF-CENSUS1910",
+        "GA-MARION1930",
+        "GF-MARION1938",
+        "GA-FRANCIS1942",
+        "GA-LONGMEADOW1950",
+        "GA-FRANCIS-JR-OBIT",
+        "GA-MARION-DEATH",
+        "GA-FRANCIS-DEATH"
+      ],
+      "relatedStoryIds": [
+        "marjorie-gorham-from-school-to-round-pond"
+      ],
+      "scenes": [
+        {
+          "id": "marion-concord-1930",
+          "title": "Marion teaches in Concord",
+          "text": "In 1930 Marion boarded in Cora Magoon’s home on Fielding Street and taught in a Concord public school. Eight years later, a Maine newspaper recorded her coming home to see her parents during school recess.",
+          "personIds": [
+            "GF-MARION-GORHAM"
+          ],
+          "sourceIds": [
+            "GA-MARION1930",
+            "GF-MARION1938"
+          ]
+        },
+        {
+          "id": "francis-longmeadow-1950",
+          "title": "An insurance office and a drugstore counter",
+          "text": "Francis’s 1942 draft card places him at Liberty Mutual in Springfield. The 1950 census finds him managing insurance claims and living in Longmeadow with Cecelia and their 18-year-old son, Skip, who worked as a drugstore clerk. Skip went on to serve in the Marines and opened his firm’s New London law office in 1976.",
+          "personIds": [
+            "GF-FRANCIS-WILBUR-GORHAM",
+            "GA-CECELIA-BUCKLEY",
+            "GA-FRANCIS-GORHAM-JR"
+          ],
+          "sourceIds": [
+            "GA-FRANCIS1942",
+            "GA-LONGMEADOW1950",
+            "GA-FRANCIS-JR-OBIT"
+          ]
+        },
+        {
+          "id": "round-pond-burials-1985",
+          "title": "Back to Round Pond",
+          "text": "Francis died in New London in July 1985. Marion died in Concord that September. Both are buried in Chamberlain Cemetery in Round Pond, near the Bristol home where they grew up.",
+          "personIds": [
+            "GF-FRANCIS-WILBUR-GORHAM",
+            "GF-MARION-GORHAM"
+          ],
+          "sourceIds": [
+            "GA-FRANCIS-DEATH",
+            "GA-MARION-DEATH",
+            "GF-FRANCIS1985",
+            "GF-MARION1985"
+          ]
+        }
+      ]
     }
   ],
   "researchLinks": [],
@@ -44767,12 +45097,12 @@
     }
   ],
   "stats": {
-    "people": 422,
-    "sources": 598,
+    "people": 424,
+    "sources": 605,
     "mortality": {
-      "deceased": 366,
-      "dated": 231,
-      "bounded": 53,
+      "deceased": 368,
+      "dated": 232,
+      "bounded": 54,
       "missing": 82,
       "living": 5,
       "unknown": 51
@@ -44857,9 +45187,9 @@
         "possible": 4096
       }
     ],
-    "factualPeople": 422,
+    "factualPeople": 424,
     "researchPeople": 0,
-    "collateralPeople": 240,
+    "collateralPeople": 242,
     "knownPeopleWithinSix": 94,
     "paternalWithinSix": 51,
     "maternalWithinSix": 42,
