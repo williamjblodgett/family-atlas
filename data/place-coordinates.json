@@ -42,6 +42,13 @@
       "precision": "country",
       "source": "GeoNames 2921044, DE country extract, retrieved 22 December 2026; https://www.geonames.org/2921044/ ; CC BY 4.0"
     },
+    "gn-2661886": {
+      "label": "Sweden",
+      "lat": 62,
+      "lon": 15,
+      "precision": "country",
+      "source": "GeoNames 2661886; https://www.geonames.org/2661886/ ; CC BY 4.0"
+    },
     "gn-2962567": {
       "label": "County Monaghan, Ulster, Ireland",
       "lat": 54.25,
@@ -455,13 +462,6 @@
       "precision": "locality",
       "source": "GeoNames 5110302, US country extract, retrieved 22 December 2026; https://www.geonames.org/5110302/ ; CC BY 4.0"
     },
-    "gn-5128581": {
-      "label": "New York City, New York, USA",
-      "lat": 40.71427,
-      "lon": -74.00597,
-      "precision": "locality",
-      "source": "GeoNames 5128581, US country extract, retrieved 22 December 2026; https://www.geonames.org/5128581/ ; CC BY 4.0"
-    },
     "gn-5139559": {
       "label": "Richmond County (Staten Island), New York City, New York, USA",
       "lat": 40.58344,
@@ -672,6 +672,7 @@
     "Fort Gordon, Georgia, USA": "gn-4195817",
     "Friendship, Knox, Maine, USA": "gn-4964943",
     "Friendship, Maine, USA": "gn-4964943",
+    "Germany": "gn-2921044",
     "Germany (Ancestry tree reported)": "gn-2921044",
     "Greenland, New Hampshire, USA": "gn-5086915",
     "Hampton, New Hampshire, USA": "gn-5087110",
@@ -689,7 +690,6 @@
     "Montville, Maine, USA": "gn-4972413",
     "Montville, Waldo, Maine, USA": "gn-4972413",
     "Needham, Massachusetts, USA": "gn-4945055",
-    "New York City, New York, USA": "gn-5128581",
     "Newburgh, Penobscot, Maine, USA": "gn-4973308",
     "North Haven, Maine, USA": "gn-4973580",
     "North Providence, Rhode Island, USA": "gn-5223681",
@@ -716,6 +716,8 @@
     "Sherborn, Massachusetts, USA": "gn-4950790",
     "Smith Township, Ontario, Canada": "gn-6149904",
     "South Waldoboro, Maine, USA": "gn-4979290",
+    "Staten Island, New York, USA": "gn-5139559",
+    "Sweden": "gn-2661886",
     "St Joseph's Hospital, Peterborough, Ontario, Canada": "gn-6101645",
     "St Joseph’s Hospital, Peterborough, Ontario, Canada": "gn-6101645",
     "Tampa, Hillsborough, Florida, USA": "gn-4174757",

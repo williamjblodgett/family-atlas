@@ -2339,9 +2339,10 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "About 1881 (marriage age)",
-        "place": "New York City, New York, USA",
-        "year": 1881
+        "date": "5 March 1882 (1935 census report)",
+        "place": "Staten Island, New York, USA",
+        "year": 1882,
+        "placeEvidence": "Reported in Charles’s 1902 birth registration"
       },
       "death": {
         "date": "22 November 1957 (Georgia death index)",
@@ -2371,12 +2372,17 @@
         "CD-S-EDITH-CENSUS1950",
         "P-S-AHEARN1910",
         "P-S-AHEARN1920",
-        "SW-S-EDITH1930"
+        "SW-S-EDITH1930",
+        "SWH-S-EDITH1915",
+        "SWH-S-EDITH1935",
+        "PM2-P-S-TOWN-CHARLES1902",
+        "AP-S-JOSEPH-CENSUS1925",
+        "SWH-S-HOUSEHOLD1880"
       ],
       "notes": [
         "The 1948 directory lists Edith and Joseph together in Providence. The Georgia death index supplies Edith’s later death date and place.",
-        "The original 25 October 1900 marriage gives Edith’s age as 19 and birthplace New York N.Y. About 1881 is an age-based estimate; the exact birthday remains unknown.",
-        "Three U.S. censuses give Sweden as her father Frank’s birthplace. Her mother Bertha’s birthplace is reported as Germany in 1910 and 1920 and Connecticut in 1930."
+        "Her 1900 marriage reports New York City and age 19. Charles’s 1902 birth entry gives Staten Island and age 21. Both ages point to about 1881. Her 1935 census card reports 5 March 1882 and New York. The 1925 state census gives Connecticut.",
+        "Four censuses give Sweden for her father. Edith’s 1910, 1915 and 1920 entries give Germany for her mother. Edith’s 1930 entry gives Connecticut, where Bertha is documented living in 1880 and 1883."
       ],
       "events": [
         {
@@ -2391,9 +2397,11 @@
         },
         {
           "type": "Birth",
-          "date": "About 1881 (marriage age)",
-          "place": "New York City, New York, USA",
+          "date": "5 March 1882 (1935 census report)",
+          "place": "Staten Island, New York, USA",
           "sourceIds": [
+            "SWH-S-EDITH1935",
+            "PM2-P-S-TOWN-CHARLES1902",
             "S48"
           ]
         },
@@ -2409,7 +2417,7 @@
       ],
       "branch": "paternal",
       "generation": 4,
-      "summary": "Born About 1881 (marriage age) in New York City, New York.",
+      "summary": "Born 5 March 1882 (1935 census report) in Staten Island, New York.",
       "deathResearch": {
         "status": "documented",
         "note": "The Georgia death index gives 22 November 1957 at Fort Gordon. Her full married name and her son Walter’s service at Fort Gordon support the match. The original certificate is still to be read.",
@@ -4144,22 +4152,22 @@
     },
     {
       "id": "I51",
-      "name": "Frank",
+      "name": "Frank Swanson",
       "givenName": "Frank",
-      "surname": "",
+      "surname": "Swanson",
       "sex": "M",
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "",
+        "date": "About 1852",
         "place": "Sweden",
-        "year": null,
-        "placeEvidence": "Reported in three U.S. censuses"
+        "year": 1852,
+        "placeEvidence": "Recorded in the 1880 census"
       },
       "death": {
-        "date": "",
+        "date": "Between June 1880 and 1883",
         "place": "",
-        "year": null
+        "year": 1880
       },
       "parents": [],
       "fatherId": null,
@@ -4168,53 +4176,94 @@
         "I52"
       ],
       "children": [
-        "I28"
+        "I28",
+        "SWH-P-FLORENCE",
+        "SWH-P-CLARA"
       ],
       "sourceIds": [
         "S48",
         "P-S-AHEARN1910",
         "P-S-AHEARN1920",
-        "SW-S-EDITH1930"
+        "SW-S-EDITH1930",
+        "SWH-S-HOUSEHOLD1880",
+        "SWH-S-BERTHA1883",
+        "SWH-S-EDITH1915"
       ],
       "notes": [
-        "Edith’s 1900 marriage names her father Frank. Her entries in the 1910, 1920 and 1930 censuses give his birthplace as Sweden. His birth parish and full name remain open.",
+        "Edith’s marriage and later censuses supply her parents’ given names and origins. Both names and countries match the 1880 Connecticut household, where Frank reported that his parents were also born in Sweden. His Swedish parish remains open.",
         "Edith’s 1900 marriage register abbreviates her parentage as Sw&G, consistent with the census reports for her father."
       ],
       "events": [
         {
           "type": "Birth",
-          "date": "",
+          "date": "About 1852",
           "place": "Sweden",
           "sourceIds": [
+            "SWH-S-HOUSEHOLD1880",
+            "SWH-S-EDITH1915",
             "P-S-AHEARN1910",
             "P-S-AHEARN1920",
             "SW-S-EDITH1930"
+          ]
+        },
+        {
+          "type": "Immigration",
+          "date": "By June 1880",
+          "place": "West Haven Borough, Orange, Connecticut, USA",
+          "description": "Recorded living in Connecticut after being born in Sweden.",
+          "sourceIds": [
+            "SWH-S-HOUSEHOLD1880"
+          ]
+        },
+        {
+          "type": "Occupation",
+          "date": "25 June 1880",
+          "place": "West Haven Borough, Orange, Connecticut, USA",
+          "description": "Worked in a piano shop when the census recorded him with his wife and two daughters.",
+          "sourceIds": [
+            "SWH-S-HOUSEHOLD1880"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "Between June 1880 and 1883",
+          "place": "",
+          "sourceIds": [
+            "SWH-S-HOUSEHOLD1880",
+            "SWH-S-BERTHA1883"
           ]
         }
       ],
       "branch": "paternal",
       "generation": 5,
-      "summary": "Born in Sweden.",
+      "summary": "Born About 1852 in Sweden.",
       "deathResearch": {
-        "status": "not-found",
-        "note": "Edith’s 1900 marriage names Frank as father, without an independently established full identity or own death record.",
+        "status": "bounded",
+        "note": "Frank was recorded in West Haven in June 1880. The 1883 New Haven directory calls Bertha his widow. The exact date and place are open.",
         "sourceIds": [
-          "S48"
+          "SWH-S-HOUSEHOLD1880",
+          "SWH-S-BERTHA1883"
         ]
-      }
+      },
+      "aliases": [
+        "Frank",
+        "Frank Swenson",
+        "Frank Swensen"
+      ]
     },
     {
       "id": "I52",
-      "name": "Bertha",
+      "name": "Bertha Swanson",
       "givenName": "Bertha",
-      "surname": "",
+      "surname": "Swanson",
       "sex": "F",
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "",
-        "place": "",
-        "year": null
+        "date": "About 1858",
+        "place": "Germany",
+        "year": 1858,
+        "placeEvidence": "Recorded in Bertha’s 1880 household"
       },
       "death": {
         "date": "",
@@ -4228,28 +4277,68 @@
         "I51"
       ],
       "children": [
-        "I28"
+        "I28",
+        "SWH-P-FLORENCE",
+        "SWH-P-CLARA"
       ],
       "sourceIds": [
         "S48",
         "P-S-AHEARN1910",
         "P-S-AHEARN1920",
-        "SW-S-EDITH1930"
+        "SW-S-EDITH1930",
+        "SWH-S-HOUSEHOLD1880",
+        "SWH-S-BERTHA1883",
+        "SWH-S-EDITH1915"
       ],
       "notes": [
-        "Edith’s 1900 marriage names her mother Bertha. Edith’s 1910 and 1920 entries give Germany for her mother’s birthplace. The 1930 entry gives Connecticut."
+        "Edith’s 1900 marriage names her mother Bertha. Edith’s 1910 and 1920 entries give Germany for her mother’s birthplace. The 1930 entry gives Connecticut.",
+        "The 1880 household names her with Frank and gives Germany as the birthplace of both her parents. Swanson and Swensen are recorded married spellings. Her maiden name is unknown."
       ],
-      "events": [],
+      "events": [
+        {
+          "type": "Immigration",
+          "date": "By June 1880",
+          "place": "West Haven Borough, Orange, Connecticut, USA",
+          "description": "Recorded living in Connecticut after being born in Germany.",
+          "sourceIds": [
+            "SWH-S-HOUSEHOLD1880"
+          ]
+        },
+        {
+          "type": "Residence",
+          "date": "1883",
+          "place": "New Haven, Connecticut, USA",
+          "description": "Boarded on Gregory Street after Frank’s death, according to the city directory.",
+          "sourceIds": [
+            "SWH-S-BERTHA1883"
+          ]
+        },
+        {
+          "type": "Birth",
+          "date": "About 1858",
+          "place": "Germany",
+          "sourceIds": [
+            "SWH-S-HOUSEHOLD1880",
+            "SWH-S-EDITH1915",
+            "P-S-AHEARN1910",
+            "P-S-AHEARN1920"
+          ]
+        }
+      ],
       "branch": "paternal",
       "generation": 5,
-      "summary": "Part of the paternal family, connected through marriage record.",
+      "summary": "Born About 1858 in Germany.",
       "deathResearch": {
         "status": "not-found",
         "note": "Edith’s 1900 marriage names Bertha as mother, without a maiden surname or independently established own death record.",
         "sourceIds": [
           "S48"
         ]
-      }
+      },
+      "aliases": [
+        "Bertha",
+        "Bertha Swensen"
+      ]
     },
     {
       "id": "I53",
@@ -29883,6 +29972,113 @@
         "note": "No death date has been added from a cited source yet.",
         "sourceIds": []
       }
+    },
+    {
+      "id": "SWH-P-FLORENCE",
+      "name": "M. Florence Swanson",
+      "givenName": "M. Florence",
+      "surname": "Swanson",
+      "aliases": [
+        "Florence M. Swanson"
+      ],
+      "sex": "F",
+      "branch": "paternal",
+      "lifeStatus": "deceased",
+      "birth": {
+        "date": "About 1878",
+        "place": "Connecticut, USA",
+        "year": 1878
+      },
+      "fatherId": "I51",
+      "motherId": "I52",
+      "sourceIds": [
+        "SWH-S-HOUSEHOLD1880"
+      ],
+      "notes": [
+        "She was age two in the 1880 West Haven census. Her original given names appear as M. Florence, while the index gives Florence M."
+      ],
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I51",
+        "I52"
+      ],
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1878",
+          "place": "Connecticut, USA",
+          "sourceIds": [
+            "SWH-S-HOUSEHOLD1880"
+          ]
+        }
+      ],
+      "generation": null,
+      "summary": "Born About 1878 in Connecticut.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "SWH-P-CLARA",
+      "name": "Clara Swanson",
+      "givenName": "Clara",
+      "surname": "Swanson",
+      "sex": "F",
+      "branch": "paternal",
+      "lifeStatus": "deceased",
+      "birth": {
+        "date": "About 1879",
+        "place": "Connecticut, USA",
+        "year": 1879
+      },
+      "fatherId": "I51",
+      "motherId": "I52",
+      "sourceIds": [
+        "SWH-S-HOUSEHOLD1880"
+      ],
+      "notes": [
+        "She was age one in Frank and Bertha’s 1880 West Haven household."
+      ],
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I51",
+        "I52"
+      ],
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1879",
+          "place": "Connecticut, USA",
+          "sourceIds": [
+            "SWH-S-HOUSEHOLD1880"
+          ]
+        }
+      ],
+      "generation": null,
+      "summary": "Born About 1879 in Connecticut.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
     }
   ],
   "sources": [
@@ -31052,9 +31248,9 @@
       "reading": {
         "summary": "The 1920 census lists Joseph Ahearn as a city policeman and names Charles, Walter and Virginia as children in the household.",
         "details": [
-          "Rows 76–81 give Joseph as age 53, born in Rhode Island. On his line the occupation column reads Policeman and the industry column reads City.",
+          "Rows 76–81 give Joseph as age 53, born in Rhode Island. The occupation column reads Policeman and the industry column reads City.",
           "Edith’s line gives Sweden and Swedish for her father, and Germany and German for her mother.",
-          "The census lists Edith as Joseph’s wife, Charles age 17 and Walter age 15 as sons, Virginia age 7 as daughter, and Mary as Joseph’s sister. The Providence birth index identifies Walter’s exact birthday separately."
+          "Virginia’s age is written as a year and a fraction. The Providence birth index names her parents and gives 11 May 1918."
         ],
         "images": [
           {
@@ -40643,6 +40839,56 @@
         ],
         "images": []
       }
+    },
+    {
+      "id": "SWH-S-HOUSEHOLD1880",
+      "title": "Frank and Bertha Swanson’s West Haven household, 1880",
+      "url": "https://www.ancestry.com/imageviewer/collections/6742/images/4240017-00026?pid=17056924",
+      "type": "Original U.S. census",
+      "detail": "New Haven County, Connecticut, Orange, West Haven Borough, ED 69, page 42, lines 42–45, 25 June 1880.",
+      "reading": {
+        "summary": "Frank Swanson, 28, worked in a piano shop. He and both his parents were born in Sweden. Bertha, 22, and both her parents were born in Germany.",
+        "details": [
+          "Their daughters M. Florence, 2, and Clara, 1, were born in Connecticut. The index reverses M. Florence to Florence M. The census predates Edith’s reported birth."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "SWH-S-BERTHA1883",
+      "title": "Bertha Swensen in the 1883 New Haven directory",
+      "url": "https://archive.org/details/1883newhavendirectoryocrfull/page/n197/mode/1up",
+      "type": "Contemporary city directory",
+      "detail": "Price, Lee & Co., New Haven directory for 1883, printed page 354, right column.",
+      "reading": {
+        "summary": "The directory identifies Bertha Swensen as Frank’s widow and lists her boarding at 90 Gregory in New Haven.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "SWH-S-EDITH1915",
+      "title": "Edith Ahearn and her parents’ birthplaces in 1915",
+      "url": "https://www.ancestry.com/imageviewer/collections/4721/images/41271_307561-00366?pid=1309731",
+      "type": "Original Rhode Island census",
+      "detail": "Providence, Ward 8, ED 351, line 48, 1915 state census.",
+      "reading": {
+        "summary": "Edith M., wife of Joseph M. Ahearn, was born in the United States. Her father’s birthplace is Sweden and her mother’s is Germany.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "SWH-S-EDITH1935",
+      "title": "Edith’s reported birthday in the 1935 Rhode Island census",
+      "url": "https://www.ancestry.com/imageviewer/collections/4721/images/41271_316119-02220?pid=2444264",
+      "type": "Original Rhode Island census",
+      "detail": "Providence census tract 207, original Edith M. Ahern card 239041. Companion Joseph M. card 239040.",
+      "reading": {
+        "summary": "Edith’s card gives 5 March 1882 and N.Y. for her birthplace. She and Joseph are both listed at 18 Bernard Street in Providence.",
+        "details": [],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -45285,13 +45531,13 @@
     }
   ],
   "stats": {
-    "people": 426,
-    "sources": 607,
+    "people": 428,
+    "sources": 611,
     "mortality": {
-      "deceased": 370,
+      "deceased": 372,
       "dated": 232,
-      "bounded": 54,
-      "missing": 84,
+      "bounded": 55,
+      "missing": 85,
       "living": 5,
       "unknown": 51
     },
@@ -45375,9 +45621,9 @@
         "possible": 4096
       }
     ],
-    "factualPeople": 426,
+    "factualPeople": 428,
     "researchPeople": 0,
-    "collateralPeople": 242,
+    "collateralPeople": 244,
     "knownPeopleWithinSix": 96,
     "paternalWithinSix": 53,
     "maternalWithinSix": 42,
