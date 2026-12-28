@@ -2368,11 +2368,15 @@
         "DI-S-AHEARN1948",
         "HB-P-S-EDITH-GEORGIA1957",
         "AP-WP-MEMORIAL1976",
-        "CD-S-EDITH-CENSUS1950"
+        "CD-S-EDITH-CENSUS1950",
+        "P-S-AHEARN1910",
+        "P-S-AHEARN1920",
+        "SW-S-EDITH1930"
       ],
       "notes": [
         "The 1948 directory lists Edith and Joseph together in Providence. The Georgia death index supplies Edith’s later death date and place.",
-        "The original 25 October 1900 marriage gives Edith’s age as 19 and birthplace New York N.Y. About 1881 is an age-based estimate; the exact birthday remains unknown."
+        "The original 25 October 1900 marriage gives Edith’s age as 19 and birthplace New York N.Y. About 1881 is an age-based estimate; the exact birthday remains unknown.",
+        "Three U.S. censuses give Sweden as her father Frank’s birthplace. Her mother Bertha’s birthplace is reported as Germany in 1910 and 1920 and Connecticut in 1930."
       ],
       "events": [
         {
@@ -4130,8 +4134,9 @@
       "lifeStatus": "deceased",
       "birth": {
         "date": "",
-        "place": "",
-        "year": null
+        "place": "Sweden",
+        "year": null,
+        "placeEvidence": "Reported in three U.S. censuses"
       },
       "death": {
         "date": "",
@@ -4148,13 +4153,29 @@
         "I28"
       ],
       "sourceIds": [
-        "S48"
+        "S48",
+        "P-S-AHEARN1910",
+        "P-S-AHEARN1920",
+        "SW-S-EDITH1930"
       ],
-      "notes": [],
-      "events": [],
+      "notes": [
+        "Edith’s 1900 marriage names her father Frank. Her entries in the 1910, 1920 and 1930 censuses give his birthplace as Sweden. His birth parish and full name remain open."
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "",
+          "place": "Sweden",
+          "sourceIds": [
+            "P-S-AHEARN1910",
+            "P-S-AHEARN1920",
+            "SW-S-EDITH1930"
+          ]
+        }
+      ],
       "branch": "paternal",
       "generation": 5,
-      "summary": "Part of the paternal family, connected through marriage record.",
+      "summary": "Born in Sweden.",
       "deathResearch": {
         "status": "not-found",
         "note": "Edith’s 1900 marriage names Frank as father, without an independently established full identity or own death record.",
@@ -4191,9 +4212,14 @@
         "I28"
       ],
       "sourceIds": [
-        "S48"
+        "S48",
+        "P-S-AHEARN1910",
+        "P-S-AHEARN1920",
+        "SW-S-EDITH1930"
       ],
-      "notes": [],
+      "notes": [
+        "Edith’s 1900 marriage names her mother Bertha. Edith’s 1910 and 1920 entries give Germany for her mother’s birthplace. The 1930 entry gives Connecticut."
+      ],
       "events": [],
       "branch": "paternal",
       "generation": 5,
@@ -30866,6 +30892,7 @@
         "summary": "The 1910 household names Charles J. and Walter E. Ahearn as sons of Joseph M. and Edith M. Ahearn.",
         "details": [
           "Rows 35–39 also identify Joseph’s sister Mary E. Walter is listed as six years old and born in Rhode Island.",
+          "On Edith’s line, the parent-birthplace columns report Sweden for her father and Germany for her mother.",
           "The 1920 census gives Walter’s age as fifteen. The Providence birth index supplies the exact birthday, 26 August 1904, and names both parents."
         ],
         "images": [
@@ -30892,6 +30919,7 @@
         "summary": "The 1920 census lists Joseph Ahearn as a city policeman and names Charles, Walter and Virginia as children in the household.",
         "details": [
           "Rows 76–81 give Joseph as age 53, born in Rhode Island. On his line the occupation column reads Policeman and the industry column reads City.",
+          "Edith’s line gives Sweden and Swedish for her father, and Germany and German for her mother.",
           "The census lists Edith as Joseph’s wife, Charles age 17 and Walter age 15 as sons, Virginia age 7 as daughter, and Mary as Joseph’s sister. The Providence birth index identifies Walter’s exact birthday separately."
         ],
         "images": [
@@ -40455,6 +40483,18 @@
         "details": [],
         "images": []
       }
+    },
+    {
+      "id": "SW-S-EDITH1930",
+      "title": "Edith May Swenson Ahearn’s parents’ birthplaces in 1930",
+      "url": "https://www.ancestry.com/imageviewer/collections/6224/images/4547308_00031?pid=4101361",
+      "type": "Census",
+      "detail": "U.S. census, Providence, Rhode Island, ED 4-59, sheet 13A, lines 7–10, 10 April 1930.",
+      "reading": {
+        "summary": "Edith’s line gives New York for her own birthplace, Sweden for her father and Connecticut for her mother. Her husband Joseph and children Charles and Virginia are in the same household.",
+        "details": [],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -45098,7 +45138,7 @@
   ],
   "stats": {
     "people": 424,
-    "sources": 605,
+    "sources": 606,
     "mortality": {
       "deceased": 368,
       "dated": 232,
