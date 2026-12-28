@@ -3838,25 +3838,29 @@
     },
     {
       "id": "I47",
-      "name": "Louise Amelia Taillion",
+      "name": "Louise Amelia Taillon",
       "givenName": "Louise Amelia",
-      "surname": "Taillion",
+      "surname": "Taillon",
       "sex": "F",
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "About 1847 (Ancestry tree reported)",
-        "place": "",
-        "year": 1847
+        "date": "1850",
+        "place": "Belleville, Ontario, Canada",
+        "year": 1850,
+        "placeEvidence": "Reported in the death registration"
       },
       "death": {
         "date": "25 December 1925",
         "place": "Peterborough, Ontario, Canada",
         "year": 1925
       },
-      "parents": [],
-      "fatherId": null,
-      "motherId": null,
+      "parents": [
+        "TB-P-LOUIS-TAILLON",
+        "TB-P-AURELIA-BELLEROSE"
+      ],
+      "fatherId": "TB-P-LOUIS-TAILLON",
+      "motherId": "TB-P-AURELIA-BELLEROSE",
       "spouses": [
         "I46"
       ],
@@ -3874,11 +3878,12 @@
       "sourceIds": [
         "S38",
         "DI-S-LOUISE1925",
-        "AS-DATE-I47"
+        "AS-DATE-I47",
+        "TB-S-LOUISE1850"
       ],
       "notes": [
         "The original Ontario registration gives 25 December 1925. Burial 26 December is not substituted as the death date; surname variants are preserved.",
-        "The birth date About 1847 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record."
+        "The Ancestry tree reported about 1847. The baptism and death registration support 1850. The records imply different months, so only the birth year is shown."
       ],
       "events": [
         {
@@ -3891,23 +3896,36 @@
         },
         {
           "type": "Birth",
-          "date": "About 1847 (Ancestry tree reported)",
-          "place": "",
+          "date": "1850",
+          "place": "Belleville, Ontario, Canada",
           "sourceIds": [
-            "AS-DATE-I47"
+            "TB-S-LOUISE1850",
+            "DI-S-LOUISE1925"
+          ]
+        },
+        {
+          "type": "Baptism",
+          "date": "5 November 1850",
+          "place": "Trenton, Ontario, Canada",
+          "description": "Baptized at St. Peter in Chains at two weeks old.",
+          "sourceIds": [
+            "TB-S-LOUISE1850"
           ]
         }
       ],
       "branch": "paternal",
       "generation": 5,
-      "summary": "Born About 1847 (Ancestry tree reported).",
+      "summary": "Born 1850 in Belleville, Ontario, Canada.",
       "deathResearch": {
         "status": "documented",
         "note": "The original Ontario registration gives 25 December 1925. Burial 26 December is not substituted as the death date; surname variants are preserved.",
         "sourceIds": [
           "DI-S-LOUISE1925"
         ]
-      }
+      },
+      "aliases": [
+        "Louise Amelia Taillion"
+      ]
     },
     {
       "id": "I48",
@@ -4159,7 +4177,8 @@
         "SW-S-EDITH1930"
       ],
       "notes": [
-        "Edith’s 1900 marriage names her father Frank. Her entries in the 1910, 1920 and 1930 censuses give his birthplace as Sweden. His birth parish and full name remain open."
+        "Edith’s 1900 marriage names her father Frank. Her entries in the 1910, 1920 and 1930 censuses give his birthplace as Sweden. His birth parish and full name remain open.",
+        "Edith’s 1900 marriage register abbreviates her parentage as Sw&G, consistent with the census reports for her father."
       ],
       "events": [
         {
@@ -29749,6 +29768,121 @@
       "notes": [],
       "generation": null,
       "researchOnly": false
+    },
+    {
+      "id": "TB-P-LOUIS-TAILLON",
+      "name": "Louis Taillon",
+      "givenName": "Louis",
+      "surname": "Taillon",
+      "aliases": [
+        "Louis Faillon"
+      ],
+      "sex": "M",
+      "branch": "paternal",
+      "lifeStatus": "deceased",
+      "birth": {
+        "date": "",
+        "place": "Quebec, Canada",
+        "year": null,
+        "placeEvidence": "Reported in Louise’s 1925 death registration"
+      },
+      "spouses": [
+        "TB-P-AURELIA-BELLEROSE"
+      ],
+      "sourceIds": [
+        "TB-S-LOUISE1850",
+        "DI-S-LOUISE1925"
+      ],
+      "notes": [
+        "Louise’s 1850 baptism names him as her father. Her son’s report on the death registration gives his birthplace as Quebec."
+      ],
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [],
+      "fatherId": null,
+      "motherId": null,
+      "children": [
+        "I47"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "",
+          "place": "Quebec, Canada",
+          "sourceIds": [
+            "TB-S-LOUISE1850",
+            "DI-S-LOUISE1925"
+          ]
+        }
+      ],
+      "generation": 6,
+      "summary": "Born in Quebec, Canada.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "TB-P-AURELIA-BELLEROSE",
+      "name": "Aurelia Bellerose",
+      "givenName": "Aurelia",
+      "surname": "Bellerose",
+      "sex": "F",
+      "branch": "paternal",
+      "lifeStatus": "deceased",
+      "birth": {
+        "date": "",
+        "place": "Quebec, Canada",
+        "year": null,
+        "placeEvidence": "Reported in Louise’s 1925 death registration"
+      },
+      "spouses": [
+        "TB-P-LOUIS-TAILLON"
+      ],
+      "sourceIds": [
+        "TB-S-LOUISE1850",
+        "DI-S-LOUISE1925"
+      ],
+      "notes": [
+        "Louise’s 1850 baptism gives Aurelia Bellerose. Louise’s 1925 death registration gives Mary Belrose and reports Quebec as her mother’s birthplace."
+      ],
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [],
+      "fatherId": null,
+      "motherId": null,
+      "children": [
+        "I47"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "",
+          "place": "Quebec, Canada",
+          "sourceIds": [
+            "TB-S-LOUISE1850",
+            "DI-S-LOUISE1925"
+          ]
+        }
+      ],
+      "generation": 6,
+      "summary": "Born in Quebec, Canada.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
     }
   ],
   "sources": [
@@ -32311,16 +32445,16 @@
       "type": "Original death registration",
       "detail": "Ontario MS935 reel 328, image 0335; Peterborough, printed 725, right column no 322, registration 026886.",
       "reading": {
-        "summary": "Louise Amelia Shannon died in Peterborough on 25 December 1925. The certificate names her son as informant and records burial in Marmora the following day.",
+        "summary": "Louise Amelia Shannon died in Peterborough on 25 December 1925. Her son C. S. Shannon reported that she was born in Belleville in 1850 and that both her parents were born in Quebec.",
         "details": [
-          "Burial 26 December is separate from death25 December.",
-          "The father’s literal surname Faillon and mother Mary Belrose are not used to invent additional parents in this tree; the retained Taillion/Toilleau variants remain."
+          "The registration gives her father as Louis Faillon and her mother as Mary Belrose. The 1850 baptism names Louis Taillon and Aurelia Bellerose.",
+          "She was buried in Marmora on 26 December. The death registration’s stated age and the baptismal age imply different months of birth."
         ],
         "images": [
           {
             "src": "assets/di-louise-shannon-death-1925.jpg",
             "title": "Louise Amelia Shannon’s death registration",
-            "page": "Printed 725; right-hand column"
+            "page": "Printed 725, right-hand column"
           }
         ]
       }
@@ -40495,6 +40629,20 @@
         "details": [],
         "images": []
       }
+    },
+    {
+      "id": "TB-S-LOUISE1850",
+      "title": "Louise Amelia Taillon’s baptism in Trenton, 1850",
+      "url": "https://www.ancestry.com/imageviewer/collections/61505/images/FS_005077535_00023?pid=396077",
+      "type": "Original parish register",
+      "detail": "St. Peter in Chains, Trenton, 5 November 1850. Image FS_005077535_00023, first entry on the right.",
+      "reading": {
+        "summary": "Louise Amelia was two weeks old when she was baptized. The priest names her parents as Louis Taillon and Aurelia Bellerose.",
+        "details": [
+          "The baptism gives no exact birth date or birthplace. Louise’s death registration gives Belleville and the same birth year."
+        ],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -45137,13 +45285,13 @@
     }
   ],
   "stats": {
-    "people": 424,
-    "sources": 606,
+    "people": 426,
+    "sources": 607,
     "mortality": {
-      "deceased": 368,
+      "deceased": 370,
       "dated": 232,
       "bounded": 54,
-      "missing": 82,
+      "missing": 84,
       "living": 5,
       "unknown": 51
     },
@@ -45186,8 +45334,8 @@
       },
       {
         "generation": 6,
-        "people": 32,
-        "knownSlots": 32,
+        "people": 34,
+        "knownSlots": 34,
         "possible": 64
       },
       {
@@ -45227,25 +45375,25 @@
         "possible": 4096
       }
     ],
-    "factualPeople": 424,
+    "factualPeople": 426,
     "researchPeople": 0,
     "collateralPeople": 242,
-    "knownPeopleWithinSix": 94,
-    "paternalWithinSix": 51,
+    "knownPeopleWithinSix": 96,
+    "paternalWithinSix": 53,
     "maternalWithinSix": 42,
-    "researchAncestorSlotsWithinTen": 161,
-    "ancestorsWithinSix": 93,
-    "knownAncestorSlotsWithinSix": 93,
+    "researchAncestorSlotsWithinTen": 163,
+    "ancestorsWithinSix": 95,
+    "knownAncestorSlotsWithinSix": 95,
     "possibleAncestorSlotsWithinSix": 126,
-    "missingAncestorSlotsWithinSix": 33,
-    "ancestorsWithinTen": 159,
-    "knownAncestorSlotsWithinTen": 161,
+    "missingAncestorSlotsWithinSix": 31,
+    "ancestorsWithinTen": 161,
+    "knownAncestorSlotsWithinTen": 163,
     "possibleAncestorSlotsWithinTen": 2046,
-    "missingAncestorSlotsWithinTen": 1885,
-    "ancestorsWithinTwelve": 181,
-    "knownAncestorSlotsWithinTwelve": 197,
+    "missingAncestorSlotsWithinTen": 1883,
+    "ancestorsWithinTwelve": 183,
+    "knownAncestorSlotsWithinTwelve": 199,
     "possibleAncestorSlotsWithinTwelve": 8190,
-    "missingAncestorSlotsWithinTwelve": 7993
+    "missingAncestorSlotsWithinTwelve": 7991
   },
   "provenance": {
     "title": "Will Blodgett — Documented Ancestry",
