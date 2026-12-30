@@ -35,6 +35,13 @@
       "precision": "locality",
       "source": "GeoNames 2654313, GB country extract, retrieved 22 December 2026; https://www.geonames.org/2654313/ ; CC BY 4.0"
     },
+    "gn-3017382": {
+      "label": "France",
+      "lat": 46,
+      "lon": 2,
+      "precision": "country",
+      "source": "GeoNames 3017382, retrieved 30 December 2026; https://www.geonames.org/3017382/republic-of-france.html ; CC BY 4.0"
+    },
     "gn-2921044": {
       "label": "Germany",
       "lat": 51.5,
@@ -672,8 +679,8 @@
     "Fort Gordon, Georgia, USA": "gn-4195817",
     "Friendship, Knox, Maine, USA": "gn-4964943",
     "Friendship, Maine, USA": "gn-4964943",
+    "France": "gn-3017382",
     "Germany": "gn-2921044",
-    "Germany (Ancestry tree reported)": "gn-2921044",
     "Greenland, New Hampshire, USA": "gn-5086915",
     "Hampton, New Hampshire, USA": "gn-5087110",
     "Havelock, Peterborough, Ontario, Canada": "gn-5972152",

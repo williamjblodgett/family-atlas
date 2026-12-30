@@ -12968,7 +12968,7 @@
       },
       "death": {
         "date": "8 September 1944",
-        "place": "",
+        "place": "France",
         "year": 1944
       },
       "parents": [
@@ -12981,11 +12981,14 @@
       "children": [],
       "sourceIds": [
         "M-S-ALONZO1922",
-        "AS-S-ALONZO-INTERMENT1948"
+        "AS-S-ALONZO-INTERMENT1948",
+        "WWII-S-DYER-HONOR-LIST",
+        "WWII-S-DYER-BANGOR",
+        "WWII-S-48TH-WARTIME"
       ],
       "notes": [
         "His original National Cemetery interment form now establishes death on 8 September 1944 and repeats his exact 13 July 1922 birthday. The original birth return can be displayed in full. The 1948 interment date is separate from the 1944 death.",
-        "The form identifies him as Pfc., U.S. Army, with Co. B., 48th Armd Inf B., 5th Armd Div., and marks death on active duty during World War II. His remains were returned from a French cemetery for interment at Long Island National Cemetery on 21 October 1948. No cause or exact death locality is inferred from that return."
+        "Alonzo served as a private first class in Company B, 48th Armored Infantry Battalion, 7th Armored Division. The War Department lists his death as died of wounds. Bangor’s memorial places the fighting near Metz, France, on 7 September 1944. His exact place of death remains open."
       ],
       "events": [
         {
@@ -13009,18 +13012,23 @@
         {
           "type": "Death",
           "date": "8 September 1944",
-          "place": "",
+          "place": "France",
           "sourceIds": [
-            "AS-S-ALONZO-INTERMENT1948"
+            "AS-S-ALONZO-INTERMENT1948",
+            "WWII-S-DYER-HONOR-LIST",
+            "WWII-S-DYER-BANGOR"
           ]
         },
         {
           "type": "Military service",
           "date": "8 September 1944",
           "place": "",
-          "description": "The original National Cemetery interment form identifies him as Pfc., U.S. Army, Company B, 48th Armored Infantry Battalion, 5th Armored Division, and marks that he died on active duty during World War II. This is his recorded death date, not enlistment; no exact death locality or cause is established.",
+          "description": "Private first class, Company B, 48th Armored Infantry Battalion, 7th Armored Division. Wounded on 7 September in the Metz area according to Bangor’s memorial. The War Department recorded that he died of wounds.",
           "sourceIds": [
-            "AS-S-ALONZO-INTERMENT1948"
+            "AS-S-ALONZO-INTERMENT1948",
+            "WWII-S-DYER-HONOR-LIST",
+            "WWII-S-DYER-BANGOR",
+            "WWII-S-48TH-WARTIME"
           ]
         }
       ],
@@ -16876,20 +16884,25 @@
         "year": 1926
       },
       "death": {
-        "date": "27 February 1945 (military interment record)",
-        "place": "Germany (Ancestry tree reported)",
-        "year": 1945
+        "date": "27 February 1945",
+        "place": "Germany",
+        "year": 1945,
+        "placeEvidence": "Army casualty roll and Company B’s station that day"
       },
       "sourceIds": [
         "H11-A-S-TREE-IRVING",
         "H11-A-S-IRVING1948",
         "H11-A-S-PHILBROOK1940",
         "H12-A-S-IRVING-ENLISTMENT",
-        "H12-A-S-IRVING-ROSTER"
+        "H12-A-S-IRVING-ROSTER",
+        "WWII-S-PHILBROOK-HONOR-LIST",
+        "WWII-S-IRVING-COMPANY",
+        "WWII-S-COMPANY-FEB27",
+        "WWII-S-ARMY-CHRONOLOGY"
       ],
       "notes": [
         "Irving is Arthur L. Philbrook and Bernice E. Morey’s son and Gladys Philbrook Dyer’s brother. The controlled original-tree F125 family is independently corroborated by the 1940 original household, which names Irvin, 14, as their son.",
-        "His military cemetery card records birth 28 January 1926, death 27 February 1945 and interment 27 August 1948 at Long Island Cemetery, grave H 9690. It records World War II dead returned from Hamm, Luxembourg. Germany as death place remains Ancestry tree reported.",
+        "The War Department lists Irving as killed in action. Company B, 304th Infantry, 76th Infantry Division, reported its station near Ferschweiler, Germany, that day. His exact death site remains open. His remains were later returned from Hamm, Luxembourg, for reinterment on Long Island.",
         "The attached Army enlistment electronic record gives 10 April 1944 at Portland, Maine, service number 31462692, matching the original cemetery card. The owner-tree Military event instead says 27 March 1946. The selected enlistment date follows the attached government-derived index; the source does not explain why the tree event differs."
       ],
       "events": [
@@ -16906,10 +16919,12 @@
         {
           "type": "Death",
           "date": "27 February 1945",
-          "place": "Germany (Ancestry tree reported)",
+          "place": "Germany",
           "sourceIds": [
-            "H11-A-S-TREE-IRVING",
-            "H11-A-S-IRVING1948"
+            "H11-A-S-IRVING1948",
+            "WWII-S-PHILBROOK-HONOR-LIST",
+            "WWII-S-IRVING-COMPANY",
+            "WWII-S-COMPANY-FEB27"
           ]
         },
         {
@@ -35980,8 +35995,8 @@
         "details": [
           "The form names DYER, Alonzo D., rank Pfc., U.S.A., state Maine. Its birth columns read 7/13/22 and death columns 9/8/44. The exact birthday agrees with the retained Thorndike birth return; the distinctive name, state and saved family-linked Ancestry source connect it to LeRoy Dyer's brother.",
           "The interment date is 21 October 1948, section H, grave 9045, Long Island National Cemetery, Farmingdale, New York. The 1944 death and 1948 interment are different events; the later stamp is not his death date.",
-          "The service annotation reads Co. B., 48th Armd Inf B., 5th Armd Div.; the form marks WWII and died on active duty. Its remarks say World War II dead returned from Champigneul-Chalons-Sur-Marne. This former burial/return location does not establish the exact place where he died.",
-          "The user's Ancestry profile names the same parents Alonzo Henry Hale Dyer and Inez Estelle Gould and reports the same exact birthday/death day. Its Saint-Privat-la-Montagne death locality has not been verified by this form, so the selected death-place field remains empty.",
+          "The form identifies Company B, 48th Armored Infantry Battalion, and marks death on active duty in World War II. Its handwritten 5th Armored Division conflicts with the battalion’s own wartime report and Bangor’s 1947 memorial, which identify the 7th. The form records the return of his remains from Champigneul-Châlons-sur-Marne.",
+          "The owner’s Ancestry tree places the death at Saint-Privat-la-Montagne. The Bangor memorial places the action in the Metz area. His exact place of death remains open.",
           "This original resolves the earlier unknown life-status hold. His original 1922 birth can now be displayed in full. Neither online Ancestry tree was changed."
         ],
         "images": [
@@ -36504,7 +36519,7 @@
         "summary": "Pfc. Irving A. Philbrook: born 28 January 1926, died 27 February 1945; interred 27 August 1948 at Long Island Cemetery, grave H 9690.",
         "details": [
           "The complete original card names PHILBROOK, Irving A.; state Maine; Pfc.; serial 31462692; service notation 304 Inf and USAGF. Green annotations give birth 1/28/26 and death 2/27/45. Typed interment is Aug. 27, 1948, grave H 9690.",
-          "Remarks read “WW II Dead returned from Hamm - Lexembourg.” This is evidence of return from the prior burial location, not independent evidence of the exact place of death.",
+          "The remarks record the return of Irving’s remains from Hamm, Luxembourg. Company B’s 27 February report places the unit in Germany. The cemetery form supplies the date of death and burial history.",
           "The card has no parent names. Identity is controlled cumulatively by exact tree birth/death dates, Maine context and the original 1940 Arthur/Bernice household. The newly read attached enlistment record gives 10 April 1944 with the same clear service 31462692. The owner-tree 1946 event remains a disclosed source/profile disagreement."
         ],
         "images": [
@@ -40889,6 +40904,102 @@
         "details": [],
         "images": []
       }
+    },
+    {
+      "id": "WWII-S-DYER-HONOR-LIST",
+      "title": "Alonzo Dyer in the War Department casualty list",
+      "url": "https://nara-media-001.s3.amazonaws.com/arcmedia/media/images/28/30/28-2999a.gif",
+      "type": "1946 War Department casualty list",
+      "detail": "National Archives identifier 305296, Maine honor list, Penobscot County, page 8.",
+      "reading": {
+        "summary": "Alonzo D. Dyer, serial 11042876, is listed as a private first class who died of wounds.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/wwii-maine-penobscot.png",
+            "title": "Maine casualty roll, Penobscot County",
+            "page": "Page 8, first column"
+          }
+        ]
+      }
+    },
+    {
+      "id": "WWII-S-DYER-BANGOR",
+      "title": "Bangor’s Book of Honor remembers Alonzo Dyer",
+      "url": "https://bangorhistory.org/s/bpl/item/2017",
+      "type": "1947 memorial biography",
+      "detail": "Bangor Public Library Special Collections, Book of Honor. The entry includes an identified portrait.",
+      "reading": {
+        "summary": "The memorial says he worked in the bottling business in Bangor, became a tank radioman, landed in Normandy on 10 August 1944, and died in the Metz area on 8 September from wounds received the previous day. It records the Purple Heart and service with the 48th Armored Infantry Battalion, 7th Armored Division.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-48TH-WARTIME",
+      "title": "Wartime report of the 48th Armored Infantry Battalion",
+      "url": "https://www.7tharmddiv.org/docrep/images/7AD/48%20AIB/After%20Action%20Reports/48%20AIB-AAR-1944-08-Aug%2044.pdf#page=1",
+      "type": "Army battalion report",
+      "detail": "August 1944 report of the 48th Armored Infantry Battalion, hosted by the 7th Armored Division archive.",
+      "reading": {
+        "summary": "The battalion’s report identifies its division as the 7th Armored Division. It describes unloading in Normandy on 10 August.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-PHILBROOK-HONOR-LIST",
+      "title": "Irving Philbrook in the War Department casualty list",
+      "url": "https://nara-media-001.s3.amazonaws.com/arcmedia/media/images/28/30/28-2995a.gif",
+      "type": "1946 War Department casualty list",
+      "detail": "National Archives identifier 305296, Maine honor list, Cumberland County, page 4.",
+      "reading": {
+        "summary": "Irving A. Philbrook, serial 31462692, is listed as a private first class killed in action.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/wwii-maine-cumberland.png",
+            "title": "Maine casualty roll, Cumberland County",
+            "page": "Page 4, middle column"
+          }
+        ]
+      }
+    },
+    {
+      "id": "WWII-S-IRVING-COMPANY",
+      "title": "Irving Philbrook named in Company B’s morning reports",
+      "url": "https://www.ancestry.com/search/collections/62932/records/171223977",
+      "type": "Index to original Army morning report",
+      "detail": "1945 Army morning reports, Ancestry collection 62932. The linked scan requires Fold3 access. The index entry and its fields were inspected.",
+      "reading": {
+        "summary": "The 6 March report index names Irving A. Philbrook, serial 31462692, in Company B of the 304th Infantry. The March date is the report date. His death date comes from his interment record.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-COMPANY-FEB27",
+      "title": "Company B’s station on 27 February 1945",
+      "url": "https://www.ancestry.com/search/collections/62932/records/152866064",
+      "type": "Index to original Army morning report",
+      "detail": "1945 Army morning reports, Ancestry collection 62932, Company B, 304th Infantry. A second indexed entry for the same report repeats the location.",
+      "reading": {
+        "summary": "Company B’s report places the unit one mile west of Ferschweiler, Germany. This is the company’s reported station. Irving’s exact place of death remains open.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-ARMY-CHRONOLOGY",
+      "title": "Army chronology of the advance toward Trier",
+      "url": "https://history.army.mil/portals/143/Images/Publications/catalog/11-1.pdf#page=429",
+      "type": "U.S. Army official history",
+      "detail": "United States Army in World War II, Chronology 1941–1945, covering 27 February 1945.",
+      "reading": {
+        "summary": "The 304th Infantry advanced toward Trier and took Meckel and Gilzem. That describes the regiment’s operations on the day Irving died.",
+        "details": [],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -43391,8 +43502,8 @@
     {
       "id": "alonzo-dyer-two-records",
       "title": "Alonzo Dyer’s service and burial",
-      "subtitle": "Thorndike, Maine · Long Island, New York",
-      "body": "Alonzo D. Dyer was LeRoy Dyer’s younger brother. His original birth return names Alonzo Dyer and Inez E. Gould as his parents. A later Army cemetery form records his death on active duty in 1944 and his interment in New York in 1948. Read the two documents together to follow the events and keep the dates distinct.",
+      "subtitle": "Thorndike, Maine · Metz area, France · Long Island",
+      "body": "Alonzo D. Dyer was LeRoy Dyer’s younger brother and an uncle of Maxine Dyer Poland. He served in the 7th Armored Division and died of wounds in France on 8 September 1944. Four years later he was reinterred on Long Island.",
       "personIds": [
         "M-ALONZO-D-DYER",
         "I58",
@@ -43402,7 +43513,10 @@
       "sourceIds": [
         "M-S-ALONZO1922",
         "AS-S-ALONZO-INTERMENT1948",
-        "S58"
+        "S58",
+        "WWII-S-DYER-HONOR-LIST",
+        "WWII-S-DYER-BANGOR",
+        "WWII-S-48TH-WARTIME"
       ],
       "scenes": [
         {
@@ -43427,18 +43541,20 @@
         },
         {
           "id": "alonzo-army-death",
-          "title": "Death on active duty",
-          "text": "Alonzo served in the Army as a private first class. The military cemetery form records that he died on active duty on 8 September 1944, aged twenty-two. The circumstances and place of his death remain unknown.",
+          "title": "From Normandy to the fighting near Metz",
+          "text": "Alonzo was a private first class in Company B of the 48th Armored Infantry Battalion, 7th Armored Division. Bangor’s 1947 Book of Honor remembers him as a tank radioman and records his landing in Normandy in August 1944.\n\nHe was wounded on 7 September during the fighting near Metz and died the following day, aged 22. The War Department records his death as died of wounds.",
           "personIds": [
             "M-ALONZO-D-DYER"
           ],
           "sourceIds": [
-            "AS-S-ALONZO-INTERMENT1948"
+            "WWII-S-DYER-HONOR-LIST",
+            "WWII-S-DYER-BANGOR",
+            "WWII-S-48TH-WARTIME"
           ],
           "image": {
-            "src": "assets/as-alonzo-dyer-interment1948.jpg",
-            "alt": "Army cemetery form with Alonzo Dyer’s birth, death, service and interment details",
-            "caption": "The birth, death and interment dates have separate columns. The death is recorded in 1944; interment followed in 1948."
+            "src": "assets/wwii-maine-penobscot.png",
+            "alt": "Penobscot County casualty roll listing Alonzo Dyer",
+            "caption": "The War Department lists Alonzo D. Dyer in the first column. DOW means died of wounds."
           }
         },
         {
@@ -43464,8 +43580,8 @@
     {
       "id": "irving-philbrook-records",
       "title": "Irving Philbrook, from Appleton to the Army",
-      "subtitle": "Appleton, Maine · 1940–1948",
-      "body": "Irving A. Philbrook was Gladys Philbrook Dyer’s younger brother. The family census places him at home in Appleton at fourteen. Military records then supply a 1944 enlistment, his 1945 death and a separate 1948 interment. These three pages follow the records and preserve the differing date attached to the family tree.",
+      "subtitle": "Appleton, Maine · Germany · Long Island",
+      "body": "Irving A. Philbrook was the younger brother of Gladys Philbrook Dyer and an uncle of Maxine Dyer Poland. He enlisted from Maine in 1944 and was killed in action in Germany on 27 February 1945 while serving in the 304th Infantry Regiment.",
       "personIds": [
         "M-IRVING-A-PHILBROOK",
         "I59",
@@ -43478,7 +43594,11 @@
         "H12-A-S-IRVING-ROSTER",
         "H11-A-S-IRVING1948",
         "S58",
-        "H11-A-S-TREE-IRVING"
+        "H11-A-S-TREE-IRVING",
+        "WWII-S-PHILBROOK-HONOR-LIST",
+        "WWII-S-IRVING-COMPANY",
+        "WWII-S-COMPANY-FEB27",
+        "WWII-S-ARMY-CHRONOLOGY"
       ],
       "scenes": [
         {
@@ -43520,9 +43640,28 @@
           }
         },
         {
+          "id": "irving-germany1945",
+          "title": "Company B in Germany",
+          "text": "Irving served in Company B of the 304th Infantry Regiment, 76th Infantry Division. On 27 February 1945, Company B reported its station one mile west of Ferschweiler. The regiment was advancing toward Trier.\n\nIrving was killed in action that day. He was nineteen. The company station places his unit in Germany, and his exact death site remains open.",
+          "personIds": [
+            "M-IRVING-A-PHILBROOK"
+          ],
+          "sourceIds": [
+            "WWII-S-PHILBROOK-HONOR-LIST",
+            "WWII-S-IRVING-COMPANY",
+            "WWII-S-COMPANY-FEB27",
+            "WWII-S-ARMY-CHRONOLOGY"
+          ],
+          "image": {
+            "src": "assets/wwii-maine-cumberland.png",
+            "alt": "Cumberland County casualty roll listing Irving Philbrook",
+            "caption": "Irving A. Philbrook appears in the middle column. KIA means killed in action."
+          }
+        },
+        {
           "id": "irving-later-interment",
           "title": "From Luxembourg to Long Island",
-          "text": "Irving died on 27 February 1945 at nineteen. His cemetery form records that his remains were returned from Hamm, Luxembourg. He was buried at Long Island National Cemetery in August 1948, in section H, grave 9690. The family tree records Germany as his place of death.",
+          "text": "Irving’s cemetery form records his death on 27 February 1945 and his reinterment at Long Island National Cemetery on 27 August 1948, section H, grave 9690. His remains came from Hamm, Luxembourg.",
           "personIds": [
             "M-IRVING-A-PHILBROOK"
           ],
@@ -45532,7 +45671,7 @@
   ],
   "stats": {
     "people": 428,
-    "sources": 611,
+    "sources": 618,
     "mortality": {
       "deceased": 372,
       "dated": 232,
