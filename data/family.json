@@ -13030,6 +13030,16 @@
             "WWII-S-DYER-BANGOR",
             "WWII-S-48TH-WARTIME"
           ]
+        },
+        {
+          "type": "Military service",
+          "date": "10 August 1944",
+          "place": "Utah Beach, Normandy, France",
+          "description": "Bangor’s Book of Honor dates Alonzo’s landing in Normandy to 10 August. His battalion began unloading at Utah Beach that day, during the later Normandy campaign.",
+          "sourceIds": [
+            "WWII-S-DYER-BANGOR",
+            "WWII-S-48TH-WARTIME"
+          ]
         }
       ],
       "branch": "maternal",
@@ -16887,7 +16897,7 @@
         "date": "27 February 1945",
         "place": "Germany",
         "year": 1945,
-        "placeEvidence": "Army casualty roll and Company B’s station that day"
+        "placeEvidence": "Contemporary newspaper death notice corroborated by Army records"
       },
       "sourceIds": [
         "H11-A-S-TREE-IRVING",
@@ -16898,7 +16908,11 @@
         "WWII-S-PHILBROOK-HONOR-LIST",
         "WWII-S-IRVING-COMPANY",
         "WWII-S-COMPANY-FEB27",
-        "WWII-S-ARMY-CHRONOLOGY"
+        "WWII-S-ARMY-CHRONOLOGY",
+        "WWII-S-IRVING-CAMDEN-FURLOUGH",
+        "WWII-S-IRVING-CAMDEN-DEATH",
+        "WWII-S-IRVING-CAMDEN-MEMORIAL",
+        "WWII-S-APPLETON-GUSHEE-CORNER"
       ],
       "notes": [
         "Irving is Arthur L. Philbrook and Bernice E. Morey’s son and Gladys Philbrook Dyer’s brother. The controlled original-tree F125 family is independently corroborated by the 1940 original household, which names Irvin, 14, as their son.",
@@ -16924,7 +16938,8 @@
             "H11-A-S-IRVING1948",
             "WWII-S-PHILBROOK-HONOR-LIST",
             "WWII-S-IRVING-COMPANY",
-            "WWII-S-COMPANY-FEB27"
+            "WWII-S-COMPANY-FEB27",
+            "WWII-S-IRVING-CAMDEN-DEATH"
           ]
         },
         {
@@ -16952,6 +16967,26 @@
           "description": "Government-derived Army enlistment electronic index: service number 31462692, rank Private. The attached source gives 1944; the owner-tree event’s 1946 date is separately disclosed.",
           "sourceIds": [
             "H12-A-S-IRVING-ENLISTMENT"
+          ]
+        },
+        {
+          "type": "Military furlough",
+          "date": "August 1944",
+          "place": "Appleton, Knox, Maine, USA",
+          "description": "The 31 August Camden Herald reported Irving home on leave from Camp Croft, South Carolina.",
+          "sourceIds": [
+            "WWII-S-IRVING-CAMDEN-FURLOUGH"
+          ]
+        },
+        {
+          "type": "Memorial dedication",
+          "date": "17 September 1949",
+          "place": "Appleton, Knox, Maine, USA",
+          "description": "Appleton unveiled a bronze plaque at Gushee Corner honoring Irving Philbrook, Raymond Pease and Steven B. Conant. Irving’s brother Eugene took part in the ceremonial salute.",
+          "sourceIds": [
+            "WWII-S-IRVING-CAMDEN-MEMORIAL",
+            "WWII-S-APPLETON-GUSHEE-CORNER",
+            "H11-A-S-PHILBROOK1940"
           ]
         }
       ],
@@ -40917,7 +40952,7 @@
         "images": [
           {
             "src": "assets/wwii-maine-penobscot.png",
-            "title": "Maine casualty roll, Penobscot County",
+            "title": "Maine casualty roll excerpt, Penobscot County",
             "page": "Page 8, first column"
           }
         ]
@@ -40942,8 +40977,10 @@
       "type": "Army battalion report",
       "detail": "August 1944 report of the 48th Armored Infantry Battalion, hosted by the 7th Armored Division archive.",
       "reading": {
-        "summary": "The battalion’s report identifies its division as the 7th Armored Division. It describes unloading in Normandy on 10 August.",
-        "details": [],
+        "summary": "The 48th Armored Infantry Battalion of the 7th Armored Division began unloading at Utah Beach on 10 August 1944. Its report identifies the Josiah L. Parker as the ship carrying Companies B and C from Southampton.",
+        "details": [
+          "Unloading continued into 11 August. Most of Companies B and C reached the inland assembly area on 12 August. The report gives the battalion’s movements. Alonzo’s recorded landing date comes from Bangor’s Book of Honor."
+        ],
         "images": []
       }
     },
@@ -40959,7 +40996,7 @@
         "images": [
           {
             "src": "assets/wwii-maine-cumberland.png",
-            "title": "Maine casualty roll, Cumberland County",
+            "title": "Maine casualty roll excerpt, Cumberland County",
             "page": "Page 4, middle column"
           }
         ]
@@ -40997,6 +41034,58 @@
       "detail": "United States Army in World War II, Chronology 1941–1945, covering 27 February 1945.",
       "reading": {
         "summary": "The 304th Infantry advanced toward Trier and took Meckel and Gilzem. That describes the regiment’s operations on the day Irving died.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-IRVING-CAMDEN-FURLOUGH",
+      "title": "The Camden Herald reports Irving home on leave",
+      "url": "https://camden.advantage-preservation.com/viewer/?k=irving%20philbrook&i=f&d=01011870-12312026&m=between&ord=k1&fn=the_camden_herald_usa_maine_camden_19440831_english_7&df=1&dt=10&cid=2851",
+      "type": "Contemporary newspaper",
+      "detail": "The Camden Herald, 31 August 1944, page 7, South Appleton column. Original page from the Camden Public Library digital archive.",
+      "reading": {
+        "summary": "The South Appleton column reports Irving Philbrook home on furlough from Camp Croft, South Carolina. Nearby items name Arthur and Bernice Philbrook.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-IRVING-CAMDEN-DEATH",
+      "title": "Irving’s death reported in South Appleton",
+      "url": "https://camden.advantage-preservation.com/viewer/?k=irving%20philbrook&i=f&d=01011944-12311949&m=between&ord=k1&fn=the_camden_herald_usa_maine_camden_19450322_english_7&df=1&dt=10&cid=2851",
+      "type": "Contemporary newspaper",
+      "detail": "The Camden Herald, 22 March 1945, page 7, South Appleton column. Original page from the Camden Public Library digital archive.",
+      "reading": {
+        "summary": "The notice names Irving as the son of Mr. and Mrs. Arthur L. Philbrook. It reports that he entered service on 10 April 1944, trained in South Carolina and Wisconsin, and went to England and France before he was killed in action in Germany on 27 February 1945.",
+        "details": [
+          "The paper names Camp Croft in South Carolina. It gives only the state for his second camp."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-IRVING-CAMDEN-MEMORIAL",
+      "title": "Appleton honors Irving and two other men in 1949",
+      "url": "https://camden.advantage-preservation.com/viewer/?k=irving%20philbrook&i=f&d=01011944-12311949&m=between&ord=k1&fn=the_camden_herald_usa_maine_camden_19490922_english_10&df=1&dt=10&cid=2851",
+      "type": "Contemporary newspaper",
+      "detail": "The Camden Herald, 22 September 1949, page 10, Appleton column. Original page from the Camden Public Library digital archive.",
+      "reading": {
+        "summary": "Appleton’s 120th anniversary included the unveiling of a bronze plaque at Gushee Corner for Raymond Pease, Steven B. Conant and Irving A. Philbrook. Eugene Philbrook was among the veterans who fired the ceremonial salute.",
+        "details": [
+          "The ceremony took place on the Saturday before the Thursday issue, which was 17 September 1949. The new plaque was placed beside the World War I plaque."
+        ],
+        "images": []
+      }
+    },
+    {
+      "id": "WWII-S-APPLETON-GUSHEE-CORNER",
+      "title": "Appleton’s map shows the Gushee Corner veterans’ memorial",
+      "url": "https://appleton.maine.gov/vertical/sites/%7B5CBE9B20-93F0-4ECA-B07C-188D88398A31%7D/uploads/Nov_2023_State_Public_notice_Comp_Drat.pdf#page=70",
+      "type": "Town historic places map",
+      "detail": "Town of Appleton draft comprehensive plan, November 2023, Map A-4, historic sites marker 17.",
+      "reading": {
+        "summary": "The map marks the veterans’ memorial and flagpole at Gushee Corner. The plan describes the location as the junction of Sennebec, Sleepy Hollow and Peabody roads.",
         "details": [],
         "images": []
       }
@@ -43502,7 +43591,7 @@
     {
       "id": "alonzo-dyer-two-records",
       "title": "Alonzo Dyer’s service and burial",
-      "subtitle": "Thorndike, Maine · Metz area, France · Long Island",
+      "subtitle": "Thorndike, Maine · Utah Beach · Metz area · Long Island",
       "body": "Alonzo D. Dyer was LeRoy Dyer’s younger brother and an uncle of Maxine Dyer Poland. He served in the 7th Armored Division and died of wounds in France on 8 September 1944. Four years later he was reinterred on Long Island.",
       "personIds": [
         "M-ALONZO-D-DYER",
@@ -43514,9 +43603,9 @@
         "M-S-ALONZO1922",
         "AS-S-ALONZO-INTERMENT1948",
         "S58",
-        "WWII-S-DYER-HONOR-LIST",
         "WWII-S-DYER-BANGOR",
-        "WWII-S-48TH-WARTIME"
+        "WWII-S-48TH-WARTIME",
+        "WWII-S-DYER-HONOR-LIST"
       ],
       "scenes": [
         {
@@ -43540,9 +43629,21 @@
           }
         },
         {
+          "id": "alonzo-utah-beach",
+          "title": "Utah Beach in August",
+          "text": "Bangor’s Book of Honor says Alonzo landed in Normandy on 10 August 1944, about two months after D-Day. His battalion’s report says Companies B and C sailed from England aboard the Liberty Ship Josiah L. Parker. The battalion began unloading at Utah Beach on 10 August, while the Normandy campaign was still underway.",
+          "personIds": [
+            "M-ALONZO-D-DYER"
+          ],
+          "sourceIds": [
+            "WWII-S-DYER-BANGOR",
+            "WWII-S-48TH-WARTIME"
+          ]
+        },
+        {
           "id": "alonzo-army-death",
           "title": "From Normandy to the fighting near Metz",
-          "text": "Alonzo was a private first class in Company B of the 48th Armored Infantry Battalion, 7th Armored Division. Bangor’s 1947 Book of Honor remembers him as a tank radioman and records his landing in Normandy in August 1944.\n\nHe was wounded on 7 September during the fighting near Metz and died the following day, aged 22. The War Department records his death as died of wounds.",
+          "text": "Alonzo was a tank radioman and private first class in Company B of the 48th Armored Infantry Battalion, 7th Armored Division. The fighting had moved east by September.\n\nHe was wounded on 7 September during the fighting near Metz and died the following day, aged 22. The War Department records his death as died of wounds.",
           "personIds": [
             "M-ALONZO-D-DYER"
           ],
@@ -43579,14 +43680,15 @@
     },
     {
       "id": "irving-philbrook-records",
-      "title": "Irving Philbrook, from Appleton to the Army",
-      "subtitle": "Appleton, Maine · Germany · Long Island",
-      "body": "Irving A. Philbrook was the younger brother of Gladys Philbrook Dyer and an uncle of Maxine Dyer Poland. He enlisted from Maine in 1944 and was killed in action in Germany on 27 February 1945 while serving in the 304th Infantry Regiment.",
+      "title": "Irving Philbrook, from Appleton to the 76th Infantry",
+      "subtitle": "Appleton, Maine · Camp Croft · Germany · Gushee Corner",
+      "body": "Irving A. Philbrook was Gladys Philbrook Dyer’s younger brother and an uncle of Maxine Dyer Poland. He worked as a farmhand before joining the Army at eighteen. Five years after he came home on leave from Camp Croft, Appleton put his name on a memorial at Gushee Corner.",
       "personIds": [
         "M-IRVING-A-PHILBROOK",
         "I59",
         "I66",
-        "I67"
+        "I67",
+        "M-EUGENE-PHILBROOK"
       ],
       "sourceIds": [
         "H11-A-S-PHILBROOK1940",
@@ -43595,10 +43697,14 @@
         "H11-A-S-IRVING1948",
         "S58",
         "H11-A-S-TREE-IRVING",
+        "WWII-S-IRVING-CAMDEN-FURLOUGH",
+        "WWII-S-IRVING-CAMDEN-DEATH",
         "WWII-S-PHILBROOK-HONOR-LIST",
         "WWII-S-IRVING-COMPANY",
         "WWII-S-COMPANY-FEB27",
-        "WWII-S-ARMY-CHRONOLOGY"
+        "WWII-S-ARMY-CHRONOLOGY",
+        "WWII-S-IRVING-CAMDEN-MEMORIAL",
+        "WWII-S-APPLETON-GUSHEE-CORNER"
       ],
       "scenes": [
         {
@@ -43623,15 +43729,17 @@
         },
         {
           "id": "irving-enlistment1944",
-          "title": "Into the Army in 1944",
-          "text": "Irving enlisted in Portland on 10 April 1944, according to the Army enlistment index. His service number matches the later cemetery form. The family tree has a separate 1946 entry, while the attached enlistment record gives 1944.",
+          "title": "Eighteen and home on leave",
+          "text": "Irving enlisted in Portland on 10 April 1944. His enlistment record lists one year of high school and work as a farmhand. The Camden Herald reported in August that he was back home in South Appleton on leave from Camp Croft, South Carolina.\n\nThe paper later reported that he also trained in Wisconsin before going overseas to England and France.",
           "personIds": [
             "M-IRVING-A-PHILBROOK"
           ],
           "sourceIds": [
             "H12-A-S-IRVING-ENLISTMENT",
             "H12-A-S-IRVING-ROSTER",
-            "H11-A-S-IRVING1948"
+            "H11-A-S-IRVING1948",
+            "WWII-S-IRVING-CAMDEN-FURLOUGH",
+            "WWII-S-IRVING-CAMDEN-DEATH"
           ],
           "image": {
             "src": "assets/h12-a-irving-roster-row.jpg",
@@ -43650,7 +43758,8 @@
             "WWII-S-PHILBROOK-HONOR-LIST",
             "WWII-S-IRVING-COMPANY",
             "WWII-S-COMPANY-FEB27",
-            "WWII-S-ARMY-CHRONOLOGY"
+            "WWII-S-ARMY-CHRONOLOGY",
+            "WWII-S-IRVING-CAMDEN-DEATH"
           ],
           "image": {
             "src": "assets/wwii-maine-cumberland.png",
@@ -43674,6 +43783,20 @@
             "alt": "Irving Philbrook’s original cemetery form with separate birth, death and interment dates",
             "caption": "The form distinguishes the 1945 death from the 1948 interment. Office stamps are separate from those event dates."
           }
+        },
+        {
+          "id": "irving-gushee-corner-1949",
+          "title": "Appleton puts his name on a plaque",
+          "text": "In September 1949, Appleton celebrated its 120th anniversary with a parade and unveiled a bronze plaque at Gushee Corner for three local men who died in World War II: Irving Philbrook, Raymond Pease and Steven B. Conant. Irving’s younger brother Eugene was among the veterans who fired the ceremonial salute.\n\nThe town map places the memorial where Sennebec, Sleepy Hollow and Peabody roads meet.",
+          "personIds": [
+            "M-IRVING-A-PHILBROOK",
+            "M-EUGENE-PHILBROOK"
+          ],
+          "sourceIds": [
+            "WWII-S-IRVING-CAMDEN-MEMORIAL",
+            "WWII-S-APPLETON-GUSHEE-CORNER",
+            "H11-A-S-PHILBROOK1940"
+          ]
         }
       ],
       "excerpt": "At fourteen, Irving lived with his family in Appleton. He entered the Army in 1944 and died the following year.",
@@ -45671,7 +45794,7 @@
   ],
   "stats": {
     "people": 428,
-    "sources": 618,
+    "sources": 622,
     "mortality": {
       "deceased": 372,
       "dated": 232,
