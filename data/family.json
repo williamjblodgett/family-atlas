@@ -5232,13 +5232,13 @@
       "living": false,
       "lifeStatus": "deceased",
       "birth": {
-        "date": "About 1877 (Ancestry tree reported)",
-        "place": "Bristol, Lincoln, Maine, USA",
-        "year": 1877
+        "date": "4 August 1876 (local obituary)",
+        "place": "Pemaquid Harbor, Bristol, Lincoln, Maine, USA",
+        "year": 1876
       },
       "death": {
-        "date": "1964",
-        "place": "",
+        "date": "9 October 1964 (obituary and historical society)",
+        "place": "Round Pond, Bristol, Lincoln, Maine, USA",
         "year": 1964
       },
       "parents": [
@@ -5261,29 +5261,33 @@
         "DM-S-ALICEFARRIN1964",
         "AS-DATE-I63",
         "GF-FRANCIS1902",
-        "GF-CENSUS1910"
+        "GF-CENSUS1910",
+        "PA-S-FARRIN-ALICE-OBITUARY",
+        "PA-S-FARRIN-ALICE-BRISTOL"
       ],
       "notes": [
         "Also recorded as Alice Maud Tarr.",
         "Matching maiden surname, spouse and daughter identify the cemetery death year 1964.",
-        "The birth date About 1877 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record."
+        "The birth date About 1877 is carried over from this person’s existing Ancestry tree and is labelled Ancestry tree reported; it is not a newly inspected original record.",
+        "Her Ancestry tree reported a birth about 1877. The obituary and Old Bristol Historical Society account give August 4, 1876."
       ],
       "events": [
         {
           "type": "Death",
-          "date": "1964",
-          "place": "",
+          "date": "9 October 1964 (obituary and historical society)",
+          "place": "Round Pond, Bristol, Lincoln, Maine, USA",
           "sourceIds": [
-            "DM-S-ALICEFARRIN1964"
+            "PA-S-FARRIN-ALICE-OBITUARY",
+            "PA-S-FARRIN-ALICE-BRISTOL"
           ]
         },
         {
           "type": "Birth",
-          "date": "About 1877 (Ancestry tree reported)",
-          "place": "Bristol, Lincoln, Maine, USA",
+          "date": "4 August 1876 (local obituary)",
+          "place": "Pemaquid Harbor, Bristol, Lincoln, Maine, USA",
           "sourceIds": [
-            "GF-FRANCIS1902",
-            "AS-DATE-I63"
+            "PA-S-FARRIN-ALICE-OBITUARY",
+            "PA-S-FARRIN-ALICE-BRISTOL"
           ]
         },
         {
@@ -5298,7 +5302,7 @@
       ],
       "branch": "maternal",
       "generation": 4,
-      "summary": "Born About 1877 (Ancestry tree reported) in Bristol, Lincoln, Maine."
+      "summary": "Born 4 August 1876 (local obituary) in Pemaquid Harbor, Bristol, Lincoln, Maine."
     },
     {
       "id": "I64",
@@ -11988,7 +11992,8 @@
         "M-S-POLAND1940",
         "DM-S-EDWARD2019",
         "CD-S-BUDDY-OBIT2019",
-        "PA-S-EDWARD-BUDDY-POLAND"
+        "PA-S-EDWARD-BUDDY-POLAND",
+        "PA-S-EDWARD-BUDDY-POLAND-FIRE-COMPANY"
       ],
       "notes": [
         "His family obituary gives 30 October 1932 in Round Pond and names his parents as Frank and Marjorie.",
@@ -29654,7 +29659,8 @@
         "GA-FRANCIS1942",
         "GA-LONGMEADOW1950",
         "GA-FRANCIS-DEATH",
-        "PA-S-FRANCIS-GORHAM-BOWDOIN"
+        "PA-S-FRANCIS-GORHAM-BOWDOIN",
+        "PA-S-FRANCIS-GORHAM-SCHOOL"
       ],
       "summary": "Marion and Marjorie’s older brother, born in Bristol in 1902.",
       "events": [
@@ -29752,7 +29758,8 @@
         "GF-MARION1985",
         "GA-MARION1930",
         "GA-MARION-DEATH",
-        "PA-S-MARION-GORHAM-1922"
+        "PA-S-MARION-GORHAM-1922",
+        "PA-S-MARION-GORHAM-SCHOOL"
       ],
       "summary": "Marjorie’s older sister, a teacher in Concord, Massachusetts, by 1938.",
       "events": [
@@ -30331,23 +30338,25 @@
       "lifeStatus": "deceased",
       "fatherId": "PA-THOMAS-TAPLEY",
       "birth": {
-        "date": "1866 (biographical sources)",
-        "place": "",
+        "date": "10 June 1866 (Masonic membership card)",
+        "place": "Brooksville, Hancock, Maine, USA",
         "year": 1866
+      },
+      "death": {
+        "date": "17 November 1956 (Masonic membership card)",
+        "place": "Ellsworth, Hancock, Maine, USA",
+        "year": 1956
       },
       "sourceIds": [
         "PA-S-OMAR-WELLINGTON-TAPLEY",
-        "PA-S-TAPLEY-BROOKSVILLE"
+        "PA-S-TAPLEY-BROOKSVILLE",
+        "PA-S-TAPLEY-OMAR-MASONIC"
       ],
       "notes": [
-        "Son of Captain Thomas Tapley and Lucy Wasson. In Ellsworth, Omar opened an insurance agency and served as Hancock County treasurer."
+        "Son of Captain Thomas Tapley and Lucy Wasson. In Ellsworth, Omar opened an insurance agency and served as Hancock County treasurer.",
+        "The Masonic membership card gives Brooksville as his birthplace. Davis’s 1927 history gives nearby Brooklin."
       ],
       "living": false,
-      "death": {
-        "date": "",
-        "place": "",
-        "year": null
-      },
       "parents": [
         "PA-THOMAS-TAPLEY"
       ],
@@ -30357,23 +30366,29 @@
       "events": [
         {
           "type": "Birth",
-          "date": "1866 (biographical sources)",
-          "place": "",
+          "date": "10 June 1866 (Masonic membership card)",
+          "place": "Brooksville, Hancock, Maine, USA",
           "sourceIds": [
             "PA-S-OMAR-WELLINGTON-TAPLEY",
-            "PA-S-TAPLEY-BROOKSVILLE"
+            "PA-S-TAPLEY-BROOKSVILLE",
+            "PA-S-TAPLEY-OMAR-MASONIC"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "17 November 1956 (Masonic membership card)",
+          "place": "Ellsworth, Hancock, Maine, USA",
+          "sourceIds": [
+            "PA-S-OMAR-WELLINGTON-TAPLEY",
+            "PA-S-TAPLEY-BROOKSVILLE",
+            "PA-S-TAPLEY-OMAR-MASONIC"
           ]
         }
       ],
       "branch": "other",
       "generation": null,
-      "summary": "Born 1866 (biographical sources).",
-      "researchOnly": false,
-      "deathResearch": {
-        "status": "not-found",
-        "note": "No death date has been added from a cited source yet.",
-        "sourceIds": []
-      }
+      "summary": "Born 10 June 1866 (Masonic membership card) in Brooksville, Hancock, Maine.",
+      "researchOnly": false
     }
   ],
   "sources": [
@@ -41336,6 +41351,42 @@
       }
     },
     {
+      "id": "PA-S-TAPLEY-OMAR-MASONIC",
+      "title": "Omar Wellington Tapley’s Masonic membership card",
+      "url": "https://www.mainemason.org/uploads/Tallman-Harry-to-Tarr-Carl.pdf#page=79",
+      "type": "Membership register",
+      "detail": "Grand Lodge of Maine, digitized membership card file, PDF p. 79.",
+      "reading": {
+        "summary": "The card gives Omar’s birth as June 10, 1866, at Brooksville and his death as November 17, 1956, at Ellsworth. Davis’s 1927 history instead gives Brooklin for his birthplace.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-FARRIN-ALICE-OBITUARY",
+      "title": "Alice Farrin Gorham’s 1964 obituary",
+      "url": "https://lcn.advantage-preservation.com/viewer/GetPdfFile?83681340",
+      "type": "Newspaper obituary",
+      "detail": "The Lincoln County News, 15 October 1964, p. 8.",
+      "reading": {
+        "summary": "The obituary says Alice was born August 4, 1876, at Pemaquid Harbor to Charles and Elizabeth Holmes Farrin. It says Frank’s widow died the previous Friday at her Round Pond home, and names her children Francis, Marion and Marjorie Poland.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-FARRIN-ALICE-BRISTOL",
+      "title": "Alice Maude Farrin Gorham’s Old Bristol Historical Society entry",
+      "url": "https://obhs.catalogaccess.com/people/1360",
+      "type": "Historical society catalog",
+      "detail": "Old Bristol Historical Society, biography and associated catalog photographs.",
+      "reading": {
+        "summary": "The historical society gives August 4, 1876, to October 9, 1964, and names her husband as Frank Gorham. Its catalog lists Little Brown Church photographs from October 1942 and about 1950.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
       "id": "PA-S-PATRICK-P-YOUNG-CENSUS",
       "title": "Patrick P. Young in Smith Township, 1891",
       "url": "https://www.mesaieux.com/genealogy/patrick_young",
@@ -41755,6 +41806,60 @@
             "src": "assets/portrait-edward-buddy-poland.jpg",
             "title": "Edward Frank “Buddy” Poland Sr.",
             "page": "The Lincoln County News obituary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-EDWARD-BUDDY-POLAND-FIRE-COMPANY",
+      "title": "Edward “Buddy” Poland with the fire company",
+      "url": "https://obhs.catalogaccess.com/photos/8480",
+      "type": "Historical photograph",
+      "detail": "Robert W. Fitz, Old Bristol Historical Society, Craig Elliott Collection, L2024.006.403. Identification credited to Scott Leeman.",
+      "reading": {
+        "summary": "Buddy is the young man at the far left of the original group photograph, beside a 1933 Ford tanker. The Old Bristol Historical Society dates the picture to about 1950. He grew up and later worked as a fisherman and boatbuilder in Round Pond.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-edward-buddy-poland-fire-company.jpg",
+            "title": "Edward “Buddy” Poland with the fire company",
+            "page": "Robert W. Fitz, Old Bristol Historical Society, Craig Elliott Collection, L2024.006.403. Identification credited to Scott Leeman."
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-FRANCIS-GORHAM-SCHOOL",
+      "title": "Francis Wilbur Gorham as a schoolboy",
+      "url": "https://obhs.catalogaccess.com/photos/2250",
+      "type": "Historical photograph",
+      "detail": "Old Bristol Historical Society, Kendall & Carla Fossett Collection, L2020.002.1063.",
+      "reading": {
+        "summary": "The archive identifies Francis as the first student from the left in the second row of the Washington Grammar School group in Round Pond, Maine, about 1910. He was about eight. His sister Marion is in the same photograph.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-francis-gorham-school.jpg",
+            "title": "Francis Wilbur Gorham as a schoolboy",
+            "page": "Old Bristol Historical Society, Kendall & Carla Fossett Collection, L2020.002.1063."
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-MARION-GORHAM-SCHOOL",
+      "title": "Marion Gorham as a schoolgirl",
+      "url": "https://obhs.catalogaccess.com/photos/2250",
+      "type": "Historical photograph",
+      "detail": "Old Bristol Historical Society, Kendall & Carla Fossett Collection, L2020.002.1063.",
+      "reading": {
+        "summary": "The archive identifies Marion as the fourth student from the left in the front row of the Washington Grammar School group in Round Pond, Maine, about 1910. She was about seven and later became a teacher.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-marion-gorham-school.jpg",
+            "title": "Marion Gorham as a schoolgirl",
+            "page": "Old Bristol Historical Society, Kendall & Carla Fossett Collection, L2020.002.1063."
           }
         ]
       }
@@ -46499,12 +46604,12 @@
   ],
   "stats": {
     "people": 432,
-    "sources": 649,
+    "sources": 655,
     "mortality": {
       "deceased": 376,
-      "dated": 233,
+      "dated": 234,
       "bounded": 55,
-      "missing": 88,
+      "missing": 87,
       "living": 5,
       "unknown": 51
     },

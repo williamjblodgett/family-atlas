@@ -3683,6 +3683,54 @@
       "branch": "maternal"
     },
     {
+      "id": "photo-archive-edward-buddy-poland-fire-company",
+      "title": "Edward “Buddy” Poland with the fire company",
+      "kind": "photo",
+      "personIds": [
+        "M-EDWARD-F-POLAND"
+      ],
+      "sourceId": "PA-S-EDWARD-BUDDY-POLAND-FIRE-COMPANY",
+      "src": "assets/portrait-edward-buddy-poland-fire-company.jpg",
+      "fullSrc": "assets/portrait-edward-buddy-poland-fire-company.jpg",
+      "dateLabel": "About 1950",
+      "caption": "Buddy is the young man at the far left of the original group photograph, beside a 1933 Ford tanker. The Old Bristol Historical Society dates the picture to about 1950. He grew up and later worked as a fisherman and boatbuilder in Round Pond.",
+      "description": "A young Edward Poland in a light shirt next to a fire tanker.",
+      "credit": "Robert W. Fitz, Old Bristol Historical Society, Craig Elliott Collection, L2024.006.403. Identification credited to Scott Leeman.",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-francis-gorham-school",
+      "title": "Francis Wilbur Gorham as a schoolboy",
+      "kind": "photo",
+      "personIds": [
+        "GF-FRANCIS-WILBUR-GORHAM"
+      ],
+      "sourceId": "PA-S-FRANCIS-GORHAM-SCHOOL",
+      "src": "assets/portrait-francis-gorham-school.jpg",
+      "fullSrc": "assets/portrait-francis-gorham-school.jpg",
+      "dateLabel": "About 1910",
+      "caption": "The archive identifies Francis as the first student from the left in the second row of the Washington Grammar School group in Round Pond, Maine, about 1910. He was about eight. His sister Marion is in the same photograph.",
+      "description": "A close-up of Francis Gorham kneeling in a white shirt for the class photograph.",
+      "credit": "Old Bristol Historical Society, Kendall & Carla Fossett Collection, L2020.002.1063.",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-marion-gorham-school",
+      "title": "Marion Gorham as a schoolgirl",
+      "kind": "photo",
+      "personIds": [
+        "GF-MARION-GORHAM"
+      ],
+      "sourceId": "PA-S-MARION-GORHAM-SCHOOL",
+      "src": "assets/portrait-marion-gorham-school.jpg",
+      "fullSrc": "assets/portrait-marion-gorham-school.jpg",
+      "dateLabel": "About 1910",
+      "caption": "The archive identifies Marion as the fourth student from the left in the front row of the Washington Grammar School group in Round Pond, Maine, about 1910. She was about seven and later became a teacher.",
+      "description": "A close-up of Marion Gorham in the front row of the class photograph.",
+      "credit": "Old Bristol Historical Society, Kendall & Carla Fossett Collection, L2020.002.1063.",
+      "branch": "maternal"
+    },
+    {
       "id": "photo-archive-richard-poland",
       "title": "Richard H. Poland Sr.",
       "kind": "photo",
