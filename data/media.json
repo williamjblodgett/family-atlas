@@ -3761,6 +3761,54 @@
       "description": "Walter Edwin Ahearn in cadet uniform",
       "credit": "U.S. Military Academy, The Howitzer, 1930, p. 84. New York Public Library copy digitized by Google.",
       "branch": "paternal"
+    },
+    {
+      "id": "photo-maritime-fred-m-young",
+      "title": "Fred M. Young",
+      "kind": "photo",
+      "personIds": [
+        "MAR-P-FRED-YOUNG"
+      ],
+      "sourceId": "MAR-S-PHOTO-FRED-M-YOUNG",
+      "src": "assets/portrait-maritime-fred-m-young.jpg",
+      "fullSrc": "assets/portrait-maritime-fred-m-young.jpg",
+      "dateLabel": "Date unknown",
+      "caption": "The 1901 census lists Fred with his parents, Patrick and Ellen, in Smith Township, Ontario. The Young’s Point exhibit says he qualified as an engineer before he turned 20. After the steamboat years he ran Red Cedar Lodge at his family home. The portrait’s date is unknown.",
+      "description": "Fred Young stands aboard a vessel in a suit and hat.",
+      "credit": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded.",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-maritime-patrick-j-young",
+      "title": "Patrick J. “Pat” Young",
+      "kind": "photo",
+      "personIds": [
+        "MAR-P-PAT-YOUNG"
+      ],
+      "sourceId": "MAR-S-PHOTO-PATRICK-J-YOUNG",
+      "src": "assets/portrait-maritime-patrick-j-young.jpg",
+      "fullSrc": "assets/portrait-maritime-patrick-j-young.jpg",
+      "dateLabel": "Date unknown",
+      "caption": "Pat worked several jobs aboard the family boats and later captained the Islinda and Islinda II. The exhibit identifies him separately from his father, P. P. Young, and his grandfather, Patrick Young Sr. The portrait’s date is unknown.",
+      "description": "Pat Young beside a boat railing, wearing a light shirt and tie.",
+      "credit": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded.",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-maritime-harold-j-young",
+      "title": "Harold J. Young",
+      "kind": "photo",
+      "personIds": [
+        "MAR-P-HAROLD-YOUNG"
+      ],
+      "sourceId": "MAR-S-PHOTO-HAROLD-J-YOUNG",
+      "src": "assets/portrait-maritime-harold-j-young.jpg",
+      "fullSrc": "assets/portrait-maritime-harold-j-young.jpg",
+      "dateLabel": "Date unknown",
+      "caption": "Harold captained the Empress and later the Manita. In 1965, George Cobb recorded him talking about the Stoney Lake boats and logging. The portrait’s date is unknown.",
+      "description": "Harold Young seated in a ship captain’s cap and dark uniform.",
+      "credit": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded.",
+      "branch": "paternal"
     }
   ]
 }

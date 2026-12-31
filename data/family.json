@@ -1423,7 +1423,8 @@
       "children": [
         "I16",
         "PA-GEORGE-H-TAPLEY",
-        "PA-THOMAS-TAPLEY"
+        "PA-THOMAS-TAPLEY",
+        "MAR-P-WILLIAM-TAPLEY"
       ],
       "sourceIds": [
         "S14",
@@ -30179,49 +30180,59 @@
       "lifeStatus": "deceased",
       "fatherId": "DELTA-P-YOUNG-PATRICK",
       "birth": {
-        "date": "About 1854 (1891 census index)",
-        "place": "",
-        "year": 1854
+        "date": "1852 or 1853",
+        "place": "Young’s Point, Ontario, Canada",
+        "year": 1852
       },
       "sourceIds": [
         "PA-S-PATRICK-P-YOUNG",
-        "PA-S-PATRICK-P-YOUNG-CENSUS"
+        "PA-S-PATRICK-P-YOUNG-CENSUS",
+        "MAR-S-PP-YOUNG-DEATH",
+        "MAR-S-YOUNG-1901"
       ],
       "notes": [
-        "His family’s bicentennial exhibit identifies P. P. Young as Patrick Young Sr.’s son, a lockmaster and a steamboat owner."
+        "His family’s bicentennial exhibit identifies P. P. Young as Patrick Young Sr.’s son, a lockmaster and a steamboat owner.",
+        "The death registration index gives June 1, 1853, for his birth. The 1901 census gives May 30, 1852, and the 1891 index implies about 1854."
       ],
       "living": false,
       "death": {
-        "date": "",
-        "place": "",
-        "year": null
+        "date": "9 September 1940 (Ontario registration index)",
+        "place": "Young’s Point, Ontario, Canada",
+        "year": 1940
       },
       "parents": [
         "DELTA-P-YOUNG-PATRICK"
       ],
       "motherId": null,
       "spouses": [],
-      "children": [],
+      "children": [
+        "MAR-P-FRED-YOUNG",
+        "MAR-P-PAT-YOUNG",
+        "MAR-P-HAROLD-YOUNG"
+      ],
       "events": [
         {
           "type": "Birth",
-          "date": "About 1854 (1891 census index)",
-          "place": "",
+          "date": "1852 or 1853",
+          "place": "Young’s Point, Ontario, Canada",
           "sourceIds": [
-            "PA-S-PATRICK-P-YOUNG",
-            "PA-S-PATRICK-P-YOUNG-CENSUS"
+            "MAR-S-PP-YOUNG-DEATH",
+            "MAR-S-YOUNG-1901"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "9 September 1940 (Ontario registration index)",
+          "place": "Young’s Point, Ontario, Canada",
+          "sourceIds": [
+            "MAR-S-PP-YOUNG-DEATH"
           ]
         }
       ],
       "branch": "other",
       "generation": null,
-      "summary": "Born About 1854 (1891 census index).",
-      "researchOnly": false,
-      "deathResearch": {
-        "status": "not-found",
-        "note": "No death date has been added from a cited source yet.",
-        "sourceIds": []
-      }
+      "summary": "Born 1852 or 1853 in Young’s Point, Ontario, Canada.",
+      "researchOnly": false
     },
     {
       "id": "PA-GEORGE-H-TAPLEY",
@@ -30389,6 +30400,417 @@
       "generation": null,
       "summary": "Born 10 June 1866 (Masonic membership card) in Brooksville, Hancock, Maine.",
       "researchOnly": false
+    },
+    {
+      "id": "MAR-P-WILLIAM-TAPLEY",
+      "name": "William Parker Tapley",
+      "surname": "Tapley",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "I18",
+      "sourceIds": [
+        "MAR-S-TAPLEY-BROOKSVILLE"
+      ],
+      "notes": [
+        "Brother of Jerome Perkins Tapley and father of Robert Morris Tapley. He commanded the schooner Mattie Holmes."
+      ],
+      "givenName": "William Parker Tapley",
+      "living": false,
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I18"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [
+        "MAR-P-ROBERT-MORRIS-TAPLEY"
+      ],
+      "events": [],
+      "branch": "other",
+      "generation": null,
+      "summary": "Part of the documented family, connected through local history.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "MAR-P-ROBERT-MORRIS-TAPLEY",
+      "name": "Robert Morris Tapley",
+      "surname": "Tapley",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "MAR-P-WILLIAM-TAPLEY",
+      "spouses": [
+        "MAR-P-AGNES-GOULD-TAPLEY"
+      ],
+      "birth": {
+        "date": "1863 (family records)",
+        "place": "",
+        "year": 1863
+      },
+      "death": {
+        "date": "1930 (family records)",
+        "place": "",
+        "year": 1930
+      },
+      "sourceIds": [
+        "MAR-S-TAPLEY-BROOKSVILLE",
+        "MAR-S-AGNES-TAPLEY-RECORDS",
+        "MAR-S-ADELAIDE-OBIT",
+        "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-LIFE-RING",
+        "MAR-S-PHOTO-ROBERT-AND-AGNES-DECK",
+        "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-SIGNAL-RACK"
+      ],
+      "notes": [
+        "Robert commanded the St. James and later captained for the American-Hawaiian Line."
+      ],
+      "givenName": "Robert Morris Tapley",
+      "living": false,
+      "parents": [
+        "MAR-P-WILLIAM-TAPLEY"
+      ],
+      "motherId": null,
+      "children": [
+        "MAR-P-ADELAIDE-TAPLEY"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1863 (family records)",
+          "place": "",
+          "sourceIds": [
+            "MAR-S-TAPLEY-BROOKSVILLE",
+            "MAR-S-AGNES-TAPLEY-RECORDS",
+            "MAR-S-ADELAIDE-OBIT",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-LIFE-RING",
+            "MAR-S-PHOTO-ROBERT-AND-AGNES-DECK",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-SIGNAL-RACK"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "1930 (family records)",
+          "place": "",
+          "sourceIds": [
+            "MAR-S-TAPLEY-BROOKSVILLE",
+            "MAR-S-AGNES-TAPLEY-RECORDS",
+            "MAR-S-ADELAIDE-OBIT",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-LIFE-RING",
+            "MAR-S-PHOTO-ROBERT-AND-AGNES-DECK",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-SIGNAL-RACK"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 1863 (family records).",
+      "researchOnly": false
+    },
+    {
+      "id": "MAR-P-AGNES-GOULD-TAPLEY",
+      "name": "Agnes Gould Tapley",
+      "surname": "Tapley",
+      "sex": "F",
+      "lifeStatus": "deceased",
+      "spouses": [
+        "MAR-P-ROBERT-MORRIS-TAPLEY"
+      ],
+      "birth": {
+        "date": "1880 (family records)",
+        "place": "",
+        "year": 1880
+      },
+      "death": {
+        "date": "1965 (family records)",
+        "place": "",
+        "year": 1965
+      },
+      "sourceIds": [
+        "MAR-S-AGNES-TAPLEY-RECORDS",
+        "MAR-S-ADELAIDE-OBIT",
+        "MAR-S-PHOTO-AGNES-TAPLEY-COMPASS",
+        "MAR-S-PHOTO-ROBERT-AND-AGNES-DECK"
+      ],
+      "notes": [
+        "Agnes married Robert in Boston in 1900 and sailed aboard the St. James with him."
+      ],
+      "givenName": "Agnes Gould Tapley",
+      "living": false,
+      "parents": [],
+      "fatherId": null,
+      "motherId": null,
+      "children": [
+        "MAR-P-ADELAIDE-TAPLEY"
+      ],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1880 (family records)",
+          "place": "",
+          "sourceIds": [
+            "MAR-S-AGNES-TAPLEY-RECORDS",
+            "MAR-S-ADELAIDE-OBIT",
+            "MAR-S-PHOTO-AGNES-TAPLEY-COMPASS",
+            "MAR-S-PHOTO-ROBERT-AND-AGNES-DECK"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "1965 (family records)",
+          "place": "",
+          "sourceIds": [
+            "MAR-S-AGNES-TAPLEY-RECORDS",
+            "MAR-S-ADELAIDE-OBIT",
+            "MAR-S-PHOTO-AGNES-TAPLEY-COMPASS",
+            "MAR-S-PHOTO-ROBERT-AND-AGNES-DECK"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 1880 (family records).",
+      "researchOnly": false
+    },
+    {
+      "id": "MAR-P-ADELAIDE-TAPLEY",
+      "name": "Adelaide Tapley Patterson",
+      "surname": "Patterson",
+      "sex": "F",
+      "aliases": [
+        "Adelaide Tapley",
+        "Della Tapley"
+      ],
+      "lifeStatus": "deceased",
+      "fatherId": "MAR-P-ROBERT-MORRIS-TAPLEY",
+      "motherId": "MAR-P-AGNES-GOULD-TAPLEY",
+      "birth": {
+        "date": "24 February 1901 (obituary)",
+        "place": "Oakland, Kennebec, Maine, USA",
+        "year": 1901
+      },
+      "death": {
+        "date": "23 April 1988 (obituary)",
+        "place": "Myerstown, Lebanon, Pennsylvania, USA",
+        "year": 1988
+      },
+      "sourceIds": [
+        "MAR-S-ADELAIDE-OBIT",
+        "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-LIFE-RING",
+        "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-SIGNAL-RACK"
+      ],
+      "notes": [
+        "Adelaide appears as a child in the family’s shipboard photographs. Captions give inconsistent dates, so her photographs are shown as early 1900s."
+      ],
+      "givenName": "Adelaide Tapley Patterson",
+      "living": false,
+      "parents": [
+        "MAR-P-ROBERT-MORRIS-TAPLEY",
+        "MAR-P-AGNES-GOULD-TAPLEY"
+      ],
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "24 February 1901 (obituary)",
+          "place": "Oakland, Kennebec, Maine, USA",
+          "sourceIds": [
+            "MAR-S-ADELAIDE-OBIT",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-LIFE-RING",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-SIGNAL-RACK"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "23 April 1988 (obituary)",
+          "place": "Myerstown, Lebanon, Pennsylvania, USA",
+          "sourceIds": [
+            "MAR-S-ADELAIDE-OBIT",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-LIFE-RING",
+            "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-SIGNAL-RACK"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 24 February 1901 (obituary) in Oakland, Kennebec, Maine.",
+      "researchOnly": false
+    },
+    {
+      "id": "MAR-P-FRED-YOUNG",
+      "name": "Fred M. Young",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "PA-PATRICK-P-YOUNG",
+      "birth": {
+        "date": "15 August 1878 (1901 census)",
+        "place": "Ontario, Canada",
+        "year": 1878
+      },
+      "sourceIds": [
+        "MAR-S-YOUNG-1901",
+        "MAR-S-PHOTO-FRED-M-YOUNG"
+      ],
+      "notes": [
+        "Son of Patrick P. Young and Ellen O’Connell. Fred was a steamboat engineer and later ran Red Cedar Lodge."
+      ],
+      "givenName": "Fred M. Young",
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "PA-PATRICK-P-YOUNG"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "15 August 1878 (1901 census)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "MAR-S-YOUNG-1901",
+            "MAR-S-PHOTO-FRED-M-YOUNG"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 15 August 1878 (1901 census) in Ontario, Canada.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "MAR-P-PAT-YOUNG",
+      "name": "Patrick J. Young",
+      "surname": "Young",
+      "sex": "M",
+      "aliases": [
+        "Pat Young"
+      ],
+      "lifeStatus": "deceased",
+      "fatherId": "PA-PATRICK-P-YOUNG",
+      "birth": {
+        "date": "12 July 1880 (1901 census)",
+        "place": "Ontario, Canada",
+        "year": 1880
+      },
+      "sourceIds": [
+        "MAR-S-YOUNG-1901",
+        "MAR-S-PHOTO-PATRICK-J-YOUNG"
+      ],
+      "notes": [
+        "Son of Patrick P. Young and Ellen O’Connell. Pat captained the Islinda and Islinda II."
+      ],
+      "givenName": "Patrick J. Young",
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "PA-PATRICK-P-YOUNG"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "12 July 1880 (1901 census)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "MAR-S-YOUNG-1901",
+            "MAR-S-PHOTO-PATRICK-J-YOUNG"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 12 July 1880 (1901 census) in Ontario, Canada.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "MAR-P-HAROLD-YOUNG",
+      "name": "Harold J. Young",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "PA-PATRICK-P-YOUNG",
+      "birth": {
+        "date": "17 January 1893 (1901 census)",
+        "place": "Ontario, Canada",
+        "year": 1893
+      },
+      "sourceIds": [
+        "MAR-S-YOUNG-1901",
+        "MAR-S-HAROLD-YOUNG-ORAL",
+        "MAR-S-PHOTO-HAROLD-J-YOUNG"
+      ],
+      "notes": [
+        "Son of Patrick P. Young and Ellen O’Connell. Harold captained the Empress and the Manita."
+      ],
+      "givenName": "Harold J. Young",
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "PA-PATRICK-P-YOUNG"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "17 January 1893 (1901 census)",
+          "place": "Ontario, Canada",
+          "sourceIds": [
+            "MAR-S-YOUNG-1901",
+            "MAR-S-HAROLD-YOUNG-ORAL",
+            "MAR-S-PHOTO-HAROLD-J-YOUNG"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 17 January 1893 (1901 census) in Ontario, Canada.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
     }
   ],
   "sources": [
@@ -41899,6 +42321,180 @@
           }
         ]
       }
+    },
+    {
+      "id": "MAR-S-YOUNG-1901",
+      "title": "Patrick and Ellen Young’s household in 1901",
+      "url": "https://data2.collectionscanada.ca/1901/z/z002/jpg/z000096930.jpg",
+      "type": "Census",
+      "detail": "Library and Archives Canada, 1901 census, Ontario, Peterborough West, Smith Township, p. 4, lines 31–39.",
+      "reading": {
+        "summary": "Patrick was born May 30, 1852, according to this census. His sons Fred M., Patrick J. and Harold J. appear on lines 34, 35 and 39, with birth years 1878, 1880 and 1893.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-PP-YOUNG-DEATH",
+      "title": "Ontario death registration for Patrick P. Young",
+      "url": "https://www.ancestry.com/search/collections/8946/records/24617587",
+      "type": "Death registration index",
+      "detail": "Ontario registration 029977, indexed by Ancestry.",
+      "reading": {
+        "summary": "The death registration index gives June 1, 1853, as his birth date and September 9, 1940, as his death date at Young’s Point. It names Patrick and Bridget Young as his parents and Ellen O’Connell as his spouse.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-HAROLD-YOUNG-ORAL",
+      "title": "Captain Harold Young’s 1965 interview",
+      "url": "https://bataarch.trentu.ca/index.php/82-006-030",
+      "type": "Oral history catalog",
+      "detail": "George Cobb tape collection, Trent University Archives, 82-006/030, May 9, 1965.",
+      "reading": {
+        "summary": "The archive catalogs a 45-minute interview with Harold Young about Stoney Lake boats and logging.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-TAPLEY-BROOKSVILLE",
+      "title": "William and Robert Morris Tapley in Brooksville’s maritime history",
+      "url": "https://genealogytrails.com/maine/hancock/history_brooksville.html",
+      "type": "Local history",
+      "detail": "Traditions and Records of Brooksville, collected by the Brooksville Historical Society in 1935–36.",
+      "reading": {
+        "summary": "William and Jerome were brothers, sons of Robert Tapley. William was captain of the Mattie Holmes and father of Robert Morris Tapley, who later sailed for the American-Hawaiian Line.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-AGNES-TAPLEY-RECORDS",
+      "title": "Agnes Gould Tapley’s family record",
+      "url": "https://ancestors.familysearch.org/en/LC68-36L/agnes-maud-gould-1880-1965",
+      "type": "Compiled family record",
+      "detail": "FamilySearch profile with Massachusetts marriage citation.",
+      "reading": {
+        "summary": "Agnes Gould and Robert Tapley married in Boston in April 1900. The compiled record gives her years as 1880–1965.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-ADELAIDE-OBIT",
+      "title": "Adelaide Tapley Patterson’s obituary",
+      "url": "https://collectornuts.com/patterson.pdf#page=54",
+      "type": "Published obituary transcription",
+      "detail": "Patterson family research reproducing The Morning Call notice, 27 April 1988.",
+      "reading": {
+        "summary": "Adelaide was born in Oakland, Maine, on February 24, 1901, to Robert and Agnes Gould Tapley. She died April 23, 1988, in Myerstown, Pennsylvania.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-PHOTO-FRED-M-YOUNG",
+      "title": "Fred M. Young",
+      "url": "https://nineships1825.com/wp-content/uploads/2025/12/YP2YOTW-42-LC.webp",
+      "type": "Historical photograph",
+      "detail": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded.",
+      "reading": {
+        "summary": "The 1901 census lists Fred with his parents, Patrick and Ellen, in Smith Township, Ontario. The Young’s Point exhibit says he qualified as an engineer before he turned 20. After the steamboat years he ran Red Cedar Lodge at his family home. The portrait’s date is unknown.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-maritime-fred-m-young.jpg",
+            "title": "Fred M. Young",
+            "page": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded."
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAR-S-PHOTO-PATRICK-J-YOUNG",
+      "title": "Patrick J. “Pat” Young",
+      "url": "https://nineships1825.com/wp-content/uploads/2025/12/YP2YOTW-42-LC.webp",
+      "type": "Historical photograph",
+      "detail": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded.",
+      "reading": {
+        "summary": "Pat worked several jobs aboard the family boats and later captained the Islinda and Islinda II. The exhibit identifies him separately from his father, P. P. Young, and his grandfather, Patrick Young Sr. The portrait’s date is unknown.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-maritime-patrick-j-young.jpg",
+            "title": "Patrick J. “Pat” Young",
+            "page": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded."
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAR-S-PHOTO-HAROLD-J-YOUNG",
+      "title": "Harold J. Young",
+      "url": "https://nineships1825.com/wp-content/uploads/2025/12/YP2YOTW-42-LC.webp",
+      "type": "Historical photograph",
+      "detail": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded.",
+      "reading": {
+        "summary": "Harold captained the Empress and later the Manita. In 1965, George Cobb recorded him talking about the Stoney Lake boats and logging. The portrait’s date is unknown.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-maritime-harold-j-young.jpg",
+            "title": "Harold J. Young",
+            "page": "2025 Young’s Point bicentennial exhibit, The Youngs at the Helm. Photographer unrecorded."
+          }
+        ]
+      }
+    },
+    {
+      "id": "MAR-S-PHOTO-AGNES-TAPLEY-COMPASS",
+      "title": "Agnes Gould Tapley",
+      "url": "https://npshistory.com/newsletters/the-american-west/v7n2.pdf#page=40",
+      "type": "Historical photograph",
+      "detail": "Robert A. Weinstein, The American West, March 1970. From Robert and Agnes Tapley’s glass negatives.",
+      "reading": {
+        "summary": "Agnes stands beside the compass aboard the St. James. The photographs from the Tapleys’ glass negatives record everyday life on the ship. The date of this sitting is unconfirmed.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-LIFE-RING",
+      "title": "Robert Tapley and Adelaide with a life ring",
+      "url": "https://npshistory.com/newsletters/the-american-west/v7n2.pdf#page=45",
+      "type": "Historical photograph",
+      "detail": "Robert A. Weinstein, The American West, March 1970. From Robert and Agnes Tapley’s glass negatives.",
+      "reading": {
+        "summary": "Adelaide, nicknamed Della, was born in Oakland, Maine. This early-1900s photograph shows Robert steadying her in the St. James life ring. The exact date is unconfirmed.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-PHOTO-ROBERT-AND-AGNES-DECK",
+      "title": "Robert Morris Tapley and Agnes Gould Tapley",
+      "url": "https://npshistory.com/newsletters/the-american-west/v7n2.pdf#page=41",
+      "type": "Historical photograph",
+      "detail": "Robert A. Weinstein, The American West, March 1970. From Robert and Agnes Tapley’s glass negatives.",
+      "reading": {
+        "summary": "Robert was a son of William Parker Tapley, the brother of Will’s third great-grandfather Jerome Perkins Tapley. Robert and Agnes kept photographs of their life aboard the St. James. This one shows the couple and their dog on deck around the turn of the century.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "MAR-S-PHOTO-ROBERT-AND-ADELAIDE-SIGNAL-RACK",
+      "title": "Robert Tapley and Adelaide by the signal-flag rack",
+      "url": "https://npshistory.com/newsletters/the-american-west/v7n2.pdf#page=44",
+      "type": "Historical photograph",
+      "detail": "Robert A. Weinstein, The American West, March 1970. From Robert and Agnes Tapley’s glass negatives.",
+      "reading": {
+        "summary": "Robert works on the lettered rack for the ship’s signal flags as Adelaide plays on deck. The photograph is from the early 1900s. The exact date is unconfirmed.",
+        "details": [],
+        "images": []
+      }
     }
   ],
   "stories": [
@@ -46603,13 +47199,13 @@
     }
   ],
   "stats": {
-    "people": 432,
-    "sources": 655,
+    "people": 439,
+    "sources": 668,
     "mortality": {
-      "deceased": 376,
-      "dated": 234,
+      "deceased": 383,
+      "dated": 238,
       "bounded": 55,
-      "missing": 87,
+      "missing": 90,
       "living": 5,
       "unknown": 51
     },
@@ -46693,9 +47289,9 @@
         "possible": 4096
       }
     ],
-    "factualPeople": 432,
+    "factualPeople": 439,
     "researchPeople": 0,
-    "collateralPeople": 248,
+    "collateralPeople": 255,
     "knownPeopleWithinSix": 96,
     "paternalWithinSix": 53,
     "maternalWithinSix": 42,
