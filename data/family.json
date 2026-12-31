@@ -1,7 +1,7 @@
 {
   "title": "Our Family Atlas",
   "rootId": "I1",
-  "updated": "2026-12-22",
+  "updated": "2026-12-31",
   "generationConvention": "The selected person is generation 0. Twelve generations back means twelve parent steps.",
   "people": [
     {
@@ -196,7 +196,8 @@
         "S2",
         "S3",
         "S27",
-        "S28"
+        "S28",
+        "PA-S-CAROL-ANN-AHEARN-1956"
       ],
       "notes": [
         "The cited obituary supplies family-reported life details."
@@ -1420,7 +1421,9 @@
         "I19"
       ],
       "children": [
-        "I16"
+        "I16",
+        "PA-GEORGE-H-TAPLEY",
+        "PA-THOMAS-TAPLEY"
       ],
       "sourceIds": [
         "S14",
@@ -1488,7 +1491,8 @@
         "I18"
       ],
       "children": [
-        "I16"
+        "I16",
+        "PA-GEORGE-H-TAPLEY"
       ],
       "sourceIds": [
         "S14",
@@ -4486,7 +4490,8 @@
         "S54",
         "S50",
         "S52",
-        "S53"
+        "S53",
+        "PA-S-GAIL-MAXINE-DYER-1953"
       ],
       "notes": [
         "Known as Maxine in the census records; later records use Gail Maxine Poland.",
@@ -4657,7 +4662,8 @@
         "CD-S-FRANK-OBIT1969",
         "GF-CENSUS1910",
         "GF-FRANCIS1902",
-        "GF-MARION1903"
+        "GF-MARION1903",
+        "PA-S-MARJORIE-GORHAM-1931"
       ],
       "notes": [
         "Also recorded as Marjorie Gorham; Marjorie G. Poland.",
@@ -4894,7 +4900,8 @@
         "M-S-CLAYTON-OBIT",
         "DM2-S-GLADYS-SSDI",
         "M-S-APPLETON1951",
-        "PM2-M-S-GLADYS-TREE-TOWN"
+        "PM2-M-S-GLADYS-TREE-TOWN",
+        "PA-S-GLADYS-PHILBROOK"
       ],
       "notes": [
         "Clayton’s 2020 obituary supplies an earlier upper boundary. Gladys’s selected death is 15 March 2014 from the Social Security death index, matched by her exact original birth date; the earlier boundary has been superseded.",
@@ -8385,7 +8392,8 @@
         "S6",
         "S7",
         "S26",
-        "H10-A-S-TREE-P-CHARLES-SHANNON"
+        "H10-A-S-TREE-P-CHARLES-SHANNON",
+        "PA-S-CHARLES-SHANNON-BLODGETT-1956"
       ],
       "branch": "paternal",
       "summary": "William B. Blodgett’s brother, recorded as C. Shannon in the family obituary and census.",
@@ -8568,7 +8576,8 @@
         "AP-WP-WPORG9018",
         "AP-WP-MEMORIAL1976",
         "AP-WP-CONGRESS-1930",
-        "AP-WP-CONGRESS-1940"
+        "AP-WP-CONGRESS-1940",
+        "PA-S-WALTER-AHEARN-WEST-POINT-1930"
       ],
       "branch": "paternal",
       "summary": "Charles Joseph Ahearn’s brother, in the 1910 and 1920 Providence households.",
@@ -11978,7 +11987,8 @@
         "M-S-POLAND1950",
         "M-S-POLAND1940",
         "DM-S-EDWARD2019",
-        "CD-S-BUDDY-OBIT2019"
+        "CD-S-BUDDY-OBIT2019",
+        "PA-S-EDWARD-BUDDY-POLAND"
       ],
       "notes": [
         "His family obituary gives 30 October 1932 in Round Pond and names his parents as Frank and Marjorie.",
@@ -12038,7 +12048,8 @@
       "sourceIds": [
         "M-S-POLAND1950",
         "M-S-POLAND1940",
-        "DM-S-RICHARD2020"
+        "DM-S-RICHARD2020",
+        "PA-S-RICHARD-POLAND"
       ],
       "notes": [
         "The cemetery entry establishes death as well as the reported birthday. The earlier note withholding birth because life status was unknown no longer applies; the displayed birth date remains cemetery reported.",
@@ -12251,7 +12262,8 @@
       "children": [],
       "sourceIds": [
         "M-S-DYER1950",
-        "M-S-CLAYTON-OBIT"
+        "M-S-CLAYTON-OBIT",
+        "PA-S-CLAYTON-DYER-1953"
       ],
       "notes": [],
       "events": [],
@@ -12291,7 +12303,8 @@
         "M-S-CLAYTON-OBIT",
         "DM2-S-DONALD-SSDI",
         "DM2-S-DONALD-FAMILY",
-        "AS-DATE-M-DONALD-DYER"
+        "AS-DATE-M-DONALD-DYER",
+        "PA-S-DONALD-DYER-1954"
       ],
       "notes": [
         "Named as already deceased in Clayton’s 2020 obituary; exact death date is not established.",
@@ -12850,7 +12863,8 @@
         "M-S-APPLETON1951",
         "H11-A-S-PHILBROOK1940",
         "H12-R-S-CHRISTINE2021",
-        "H12-R-S-WARREN2021"
+        "H12-R-S-WARREN2021",
+        "PA-S-GENEVA-PHILBROOK-KINNEY"
       ],
       "notes": [
         "The official town-clerk death list and her sister’s obituary establish the married-name identity and deceased status.",
@@ -12984,7 +12998,8 @@
         "AS-S-ALONZO-INTERMENT1948",
         "WWII-S-DYER-HONOR-LIST",
         "WWII-S-DYER-BANGOR",
-        "WWII-S-48TH-WARTIME"
+        "WWII-S-48TH-WARTIME",
+        "PA-S-ALONZO-DYER-HONOR"
       ],
       "notes": [
         "His original National Cemetery interment form now establishes death on 8 September 1944 and repeats his exact 13 July 1922 birthday. The original birth return can be displayed in full. The 1948 interment date is separate from the 1944 death.",
@@ -17727,7 +17742,8 @@
       },
       "sourceIds": [
         "PM2-P-S-TREE-340147975757",
-        "PM2-P-S-BLODGETT1933-20-21"
+        "PM2-P-S-BLODGETT1933-20-21",
+        "PA-S-WILLIAM-TAPLEY-AND-EDITH"
       ],
       "summary": "A child of Alden Barker Blodgett and Marion Parker Tapley, linked to the existing sibling family.",
       "notes": [
@@ -19187,7 +19203,8 @@
       "sourceIds": [
         "PM2-A-S-TREE-WINONA",
         "PM2-A-S-WINONA1920",
-        "D22-W-S-DYER-CENSUS1920"
+        "D22-W-S-DYER-CENSUS1920",
+        "PA-S-WINONA-DYER-WALSH"
       ],
       "notes": [
         "Winona is LeRoy C. Dyer’s sister. Her original birth card and controlled owner-tree profile agree on 6 July 1920 at Liberty. The index’s July 3 is a transcription error.",
@@ -19482,9 +19499,9 @@
       "fatherId": "P-JAMES-AHEARN-POLICE",
       "motherId": "P-MARY-HANNAH-HINES",
       "birth": {
-        "date": "",
-        "place": "",
-        "year": null
+        "date": "15 July 1903 (Providence birth index)",
+        "place": "Providence, Rhode Island, USA",
+        "year": 1903
       },
       "death": {
         "date": "",
@@ -19492,7 +19509,9 @@
         "year": null
       },
       "sourceIds": [
-        "AHEARN-P-S-CARROLL1932"
+        "AHEARN-P-S-CARROLL1932",
+        "PA-S-JOSEPH-LEO-AHEARN-1925",
+        "PA-S-PROVIDENCE-JOSEPH-LEO-BIRTH"
       ],
       "summary": "James and Mary Ahearn’s son, reported as a Brown graduate and Providence lawyer.",
       "notes": [
@@ -19525,6 +19544,14 @@
           "description": "Practicing lawyer after his 1929 law degree, according to the biography.",
           "sourceIds": [
             "AHEARN-P-S-CARROLL1932"
+          ]
+        },
+        {
+          "type": "Birth",
+          "date": "15 July 1903 (Providence birth index)",
+          "place": "Providence, Rhode Island, USA",
+          "sourceIds": [
+            "PA-S-PROVIDENCE-JOSEPH-LEO-BIRTH"
           ]
         }
       ],
@@ -19848,7 +19875,8 @@
         "S24",
         "S43",
         "S23",
-        "DELTA-YOUNG-S-1851-INQUEST"
+        "DELTA-YOUNG-S-1851-INQUEST",
+        "PA-S-PATRICK-YOUNG-SR"
       ],
       "notes": [
         "Newport, County Tipperary was the household’s former residence. A birth town has yet to be established.",
@@ -19911,7 +19939,9 @@
       ],
       "motherId": null,
       "spouses": [],
-      "children": [],
+      "children": [
+        "PA-PATRICK-P-YOUNG"
+      ],
       "generation": null,
       "researchOnly": false
     },
@@ -29623,7 +29653,8 @@
         "GF-FRANCIS1985",
         "GA-FRANCIS1942",
         "GA-LONGMEADOW1950",
-        "GA-FRANCIS-DEATH"
+        "GA-FRANCIS-DEATH",
+        "PA-S-FRANCIS-GORHAM-BOWDOIN"
       ],
       "summary": "Marion and Marjorie’s older brother, born in Bristol in 1902.",
       "events": [
@@ -29720,7 +29751,8 @@
         "GF-MARION1938",
         "GF-MARION1985",
         "GA-MARION1930",
-        "GA-MARION-DEATH"
+        "GA-MARION-DEATH",
+        "PA-S-MARION-GORHAM-1922"
       ],
       "summary": "Marjorie’s older sister, a teacher in Concord, Massachusetts, by 1938.",
       "events": [
@@ -29858,7 +29890,8 @@
       "sourceIds": [
         "GA-LONGMEADOW1946",
         "GA-LONGMEADOW1950",
-        "GA-FRANCIS-JR-OBIT"
+        "GA-FRANCIS-JR-OBIT",
+        "PA-S-FRANCIS-GORHAM-JR-BOWDOIN"
       ],
       "summary": "Known as Skip, he served as a Marine Corps officer and became an attorney.",
       "events": [
@@ -30123,6 +30156,218 @@
       ],
       "generation": null,
       "summary": "Born About 1879 in Connecticut.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "PA-PATRICK-P-YOUNG",
+      "name": "Patrick P. Young",
+      "givenName": "Patrick P.",
+      "surname": "Young",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "DELTA-P-YOUNG-PATRICK",
+      "birth": {
+        "date": "About 1854 (1891 census index)",
+        "place": "",
+        "year": 1854
+      },
+      "sourceIds": [
+        "PA-S-PATRICK-P-YOUNG",
+        "PA-S-PATRICK-P-YOUNG-CENSUS"
+      ],
+      "notes": [
+        "His family’s bicentennial exhibit identifies P. P. Young as Patrick Young Sr.’s son, a lockmaster and a steamboat owner."
+      ],
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "DELTA-P-YOUNG-PATRICK"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "About 1854 (1891 census index)",
+          "place": "",
+          "sourceIds": [
+            "PA-S-PATRICK-P-YOUNG",
+            "PA-S-PATRICK-P-YOUNG-CENSUS"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born About 1854 (1891 census index).",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "PA-GEORGE-H-TAPLEY",
+      "name": "George H. Tapley",
+      "givenName": "George H.",
+      "surname": "Tapley",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "I18",
+      "motherId": "I19",
+      "birth": {
+        "date": "5 February 1832 (newspaper chronology)",
+        "place": "",
+        "year": 1832
+      },
+      "death": {
+        "date": "21 April 1923 (obituary)",
+        "place": "",
+        "year": 1923
+      },
+      "sourceIds": [
+        "PA-S-GEORGE-H-TAPLEY",
+        "PA-S-TAPLEY-GEORGE-OBITUARY",
+        "PA-S-TAPLEY-GEORGE-PROFILE"
+      ],
+      "notes": [
+        "Brother of Jerome P. Tapley. George was a sea captain, a Maine legislator and Brooksville town clerk."
+      ],
+      "living": false,
+      "parents": [
+        "I18",
+        "I19"
+      ],
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "5 February 1832 (newspaper chronology)",
+          "place": "",
+          "sourceIds": [
+            "PA-S-GEORGE-H-TAPLEY",
+            "PA-S-TAPLEY-GEORGE-OBITUARY",
+            "PA-S-TAPLEY-GEORGE-PROFILE"
+          ]
+        },
+        {
+          "type": "Death",
+          "date": "21 April 1923 (obituary)",
+          "place": "",
+          "sourceIds": [
+            "PA-S-GEORGE-H-TAPLEY",
+            "PA-S-TAPLEY-GEORGE-OBITUARY",
+            "PA-S-TAPLEY-GEORGE-PROFILE"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 5 February 1832 (newspaper chronology).",
+      "researchOnly": false
+    },
+    {
+      "id": "PA-THOMAS-TAPLEY",
+      "name": "Thomas Tapley",
+      "givenName": "Thomas",
+      "surname": "Tapley",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "I18",
+      "sourceIds": [
+        "PA-S-TAPLEY-BROOKSVILLE",
+        "PA-S-OMAR-WELLINGTON-TAPLEY"
+      ],
+      "notes": [
+        "Captain Thomas Tapley was a brother of Jerome and George Tapley. Omar’s biography names Thomas as his father and Lucy Wasson as his mother."
+      ],
+      "living": false,
+      "birth": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "I18"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [
+        "PA-OMAR-TAPLEY"
+      ],
+      "events": [],
+      "branch": "other",
+      "generation": null,
+      "summary": "Part of the documented family, connected through local history.",
+      "researchOnly": false,
+      "deathResearch": {
+        "status": "not-found",
+        "note": "No death date has been added from a cited source yet.",
+        "sourceIds": []
+      }
+    },
+    {
+      "id": "PA-OMAR-TAPLEY",
+      "name": "Omar Wellington Tapley",
+      "givenName": "Omar Wellington",
+      "surname": "Tapley",
+      "sex": "M",
+      "lifeStatus": "deceased",
+      "fatherId": "PA-THOMAS-TAPLEY",
+      "birth": {
+        "date": "1866 (biographical sources)",
+        "place": "",
+        "year": 1866
+      },
+      "sourceIds": [
+        "PA-S-OMAR-WELLINGTON-TAPLEY",
+        "PA-S-TAPLEY-BROOKSVILLE"
+      ],
+      "notes": [
+        "Son of Captain Thomas Tapley and Lucy Wasson. In Ellsworth, Omar opened an insurance agency and served as Hancock County treasurer."
+      ],
+      "living": false,
+      "death": {
+        "date": "",
+        "place": "",
+        "year": null
+      },
+      "parents": [
+        "PA-THOMAS-TAPLEY"
+      ],
+      "motherId": null,
+      "spouses": [],
+      "children": [],
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1866 (biographical sources)",
+          "place": "",
+          "sourceIds": [
+            "PA-S-OMAR-WELLINGTON-TAPLEY",
+            "PA-S-TAPLEY-BROOKSVILLE"
+          ]
+        }
+      ],
+      "branch": "other",
+      "generation": null,
+      "summary": "Born 1866 (biographical sources).",
       "researchOnly": false,
       "deathResearch": {
         "status": "not-found",
@@ -41089,6 +41334,466 @@
         "details": [],
         "images": []
       }
+    },
+    {
+      "id": "PA-S-PATRICK-P-YOUNG-CENSUS",
+      "title": "Patrick P. Young in Smith Township, 1891",
+      "url": "https://www.mesaieux.com/genealogy/patrick_young",
+      "type": "Census index",
+      "detail": "MesAieux index to the 1891 Canada census, Smith Township, Ontario.",
+      "reading": {
+        "summary": "The index lists Patrick P. Young and Ellen Young in Smith Township and estimates Patrick’s birth at about 1854.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-TAPLEY-GEORGE-OBITUARY",
+      "title": "George H. Tapley’s 1923 obituary",
+      "url": "https://www.newspapers.com/image/878948408/",
+      "type": "Newspaper obituary",
+      "detail": "Ellsworth American, 25 April 1923, p. 4.",
+      "reading": {
+        "summary": "The obituary names Robert Tapley and Polly Snow as George’s parents. It says he died on the preceding Saturday, April 21, in his 92nd year.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-TAPLEY-GEORGE-PROFILE",
+      "title": "George H. Tapley’s 83rd birthday and sailing career",
+      "url": "https://www.newspapers.com/image/878934553/",
+      "type": "Newspaper profile",
+      "detail": "Ellsworth American, 31 March 1915, p. 5.",
+      "reading": {
+        "summary": "The paper gives February 5 as his 83rd birthday, supporting an 1832 birth. It reports nine passages around Cape Horn and 26 North Atlantic crossings.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-TAPLEY-BROOKSVILLE",
+      "title": "The Tapley brothers of Brooksville",
+      "url": "https://genealogytrails.com/maine/hancock/history_brooksville.html",
+      "type": "Local history",
+      "detail": "Brooksville Historical Society family and maritime history.",
+      "reading": {
+        "summary": "Thomas, George and Jerome were among Robert Tapley’s sons who went to sea. The family history describes the Tapley captains of West Brooksville.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-PROVIDENCE-JOSEPH-LEO-BIRTH",
+      "title": "Providence birth index entry for Joseph L. Ahearn",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Alphabetical_index_of_the_births%2C_marriages_and_deaths%2C_recorded_in_Providence_.._%28IA_alphabeticalinde18prov%29.pdf#page=16",
+      "type": "Municipal birth index",
+      "detail": "Providence alphabetical birth index, printed p. 8, original return cross-reference 17:451.",
+      "reading": {
+        "summary": "The index lists Joseph L., born July 15, 1903, to James Jr. and Mary H. The Brown yearbook gives his name as Joseph Leo Ahearn.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-GEORGE-H-TAPLEY",
+      "title": "Captain George H. Tapley",
+      "url": "https://www.newspapers.com/image/846835460/",
+      "type": "Historical photograph",
+      "detail": "Portland Sunday Telegram, April 1, 1923, viewer p. 39",
+      "reading": {
+        "summary": "George went to sea at 13. The local paper credited him with nine trips around Cape Horn. After retiring from sailing, he served in the Maine Legislature and was elected to a 24th term as Brooksville’s town clerk. He died in April 1923. This portrait appeared in the Portland Sunday Telegram that month. The date the original photograph was taken is unknown.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-george-h-tapley.jpg",
+            "title": "Captain George H. Tapley",
+            "page": "Portland Sunday Telegram, April 1, 1923, viewer p. 39"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-PATRICK-YOUNG-SR",
+      "title": "Patrick Young Sr.",
+      "url": "https://nineships1825.com/wp-content/uploads/2025/12/YP2YOTW-43-LC.webp",
+      "type": "Historical photograph",
+      "detail": "Aileen Young, photograph reproduced in the 2025 Young’s Point bicentennial exhibit",
+      "reading": {
+        "summary": "Patrick was 14 and his brother Matthew was 8 when their family traveled from County Tipperary to Canada aboard the John Barry in 1825. Patrick later served as postmaster at Young’s Point, Ontario. The bicentennial exhibit credits this photograph to his great-granddaughter Aileen Young. The date it was taken is unknown, and the surviving online copy shows limited detail.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-patrick-young-sr.jpg",
+            "title": "Patrick Young Sr.",
+            "page": "Aileen Young, photograph reproduced in the 2025 Young’s Point bicentennial exhibit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-PATRICK-P-YOUNG",
+      "title": "P. P. Young",
+      "url": "https://nineships1825.com/wp-content/uploads/2025/12/YP2YOTW-43-LC.webp",
+      "type": "Historical photograph",
+      "detail": "Aileen Young, photograph reproduced in the 2025 Young’s Point bicentennial exhibit",
+      "reading": {
+        "summary": "P. P. Young worked as a lockmaster and was a partner in a sawmill. In 1882, he and George Chalmers bought their first steamboat. His photograph shows him outside his home at Young’s Point, Ontario. The exhibit credits Aileen Young, his granddaughter. The photograph’s date is unknown, and the online copy is small.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-patrick-p-young.jpg",
+            "title": "P. P. Young",
+            "page": "Aileen Young, photograph reproduced in the 2025 Young’s Point bicentennial exhibit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-JOSEPH-LEO-AHEARN-1925",
+      "title": "Joseph Leo Ahearn",
+      "url": "https://repository.library.brown.edu/storage/bdr:402751/PDF/#page=62",
+      "type": "Historical photograph",
+      "detail": "Brown University, Liber Brunensis, 1925, p. 54",
+      "reading": {
+        "summary": "Born in Providence, Rhode Island, where Charles was also born. Joseph graduated from Brown in 1925, studied law in Philadelphia and was practicing in Providence by 1932. Their fathers were brothers who served in the Providence police. Joseph died in 1959 and is buried in Pawtucket.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-joseph-leo-ahearn-1925.jpg",
+            "title": "Joseph Leo Ahearn",
+            "page": "Brown University, Liber Brunensis, 1925, p. 54"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-OMAR-WELLINGTON-TAPLEY",
+      "title": "Omar Wellington Tapley",
+      "url": "https://usgenwebsites.org/MEHancock/misc_history_of_ellsworth_pub_1927.pdf#page=225",
+      "type": "Historical photograph",
+      "detail": "Albert H. Davis, History of Ellsworth, Maine, 1927, printed p. 219",
+      "reading": {
+        "summary": "Omar was the son of Thomas Tapley and Lucy Wasson. Thomas was the brother of Marion Tapley’s father, Jerome. Omar moved to Ellsworth in 1887, opened an insurance agency in 1893, and served as Hancock County treasurer. His portrait was published in 1927. The photograph’s original date is unknown.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-omar-wellington-tapley.jpg",
+            "title": "Omar Wellington Tapley",
+            "page": "Albert H. Davis, History of Ellsworth, Maine, 1927, printed p. 219"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-FRANCIS-GORHAM-BOWDOIN",
+      "title": "Francis Wilbur Gorham",
+      "url": "https://www.ancestry.com/imageviewer/collections/1265/images/40807_634221_0149-00058-r00029",
+      "type": "Historical photograph",
+      "detail": "Bowdoin College, The Bugle, 1924, p. 53",
+      "reading": {
+        "summary": "Born in Bristol, Maine, and from Round Pond, like his sister Marjorie. Both attended Lincoln Academy. Francis lived in Longmeadow, Massachusetts, and later in Old Lyme, Connecticut. He died in New London, Connecticut, in 1985.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-francis-gorham-bowdoin.jpg",
+            "title": "Francis Wilbur Gorham",
+            "page": "Bowdoin College, The Bugle, 1924, p. 53"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-MARION-GORHAM-1922",
+      "title": "Marion Gorham’s senior portrait",
+      "url": "https://digitalcommons.usm.maine.edu/cgi/viewcontent.cgi?article=1025&context=archives_yearbook#page=17",
+      "type": "Historical photograph",
+      "detail": "Green and White, 1922, PDF page 17",
+      "reading": {
+        "summary": "The yearbook names Marion as a student from Round Pond training to teach fifth grade. She later led the Peter Bulkeley, Emerson, and Ripley schools in Concord. She died in Concord in 1985.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-marion-gorham-1922.jpg",
+            "title": "Marion Gorham’s senior portrait",
+            "page": "Green and White, 1922, PDF page 17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-ALONZO-DYER-HONOR",
+      "title": "Alonzo D. Dyer",
+      "url": "https://bangorhistory.org/s/bpl/item/2017",
+      "type": "Historical photograph",
+      "detail": "Bangor Public Library, Book of Honor",
+      "reading": {
+        "summary": "Born in Thorndike, Maine. His older brother LeRoy was born in nearby Unity. Alonzo died in France in 1944. This portrait was published in 1947.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-alonzo-dyer-honor.jpg",
+            "title": "Alonzo D. Dyer",
+            "page": "Bangor Public Library, Book of Honor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-WILLIAM-TAPLEY-AND-EDITH",
+      "title": "William Tapley Blodgett and Edith Louise Hinckley Blodgett",
+      "url": "https://www.newspapers.com/image/662597691/",
+      "type": "Historical photograph",
+      "detail": "Bangor Daily News, July 29, 1968, printed p. 10",
+      "reading": {
+        "summary": "William, at left, was born in Brooksville, Maine. Edith, at right, was born in Blue Hill. They married in Blue Hill on July 7, 1918, and spent most of their lives in West Brooksville. Will’s great-grandmother Rosamond recorded their household for the 1950 census. William reported 76 hours of farm work the previous week. The Bangor Daily News published this photo for their 50th anniversary in July 1968.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-william-tapley-and-edith.jpg",
+            "title": "William Tapley Blodgett and Edith Louise Hinckley Blodgett",
+            "page": "Bangor Daily News, July 29, 1968, printed p. 10"
+          },
+          {
+            "src": "assets/portrait-william-tapley-and-edith-full.jpg",
+            "title": "Complete photograph",
+            "page": "Bangor Daily News, July 29, 1968, printed p. 10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-MARJORIE-GORHAM-1931",
+      "title": "Marjorie Holmes Gorham Poland",
+      "url": "https://lcn.advantage-preservation.com/viewer/?i=f&fn=lincoln_county_news_usa_maine_damariscotta_19310618_english_1&df=1&dt=10&cid=2800",
+      "type": "Historical photograph",
+      "detail": "The Lincoln County News, June 18, 1931, p. 1",
+      "reading": {
+        "summary": "Marjorie is seated at the far left of the front row. Born in Bristol, Maine, she lived in Round Pond and worked at Sylvania in Waldoboro, where she died in 1994.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-marjorie-gorham-1931.jpg",
+            "title": "Marjorie Holmes Gorham Poland",
+            "page": "The Lincoln County News, June 18, 1931, p. 1"
+          },
+          {
+            "src": "assets/portrait-marjorie-gorham-1931-full.jpg",
+            "title": "Complete photograph",
+            "page": "The Lincoln County News, June 18, 1931, p. 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-GLADYS-PHILBROOK",
+      "title": "Gladys M. Philbrook Dyer",
+      "url": "https://hallfh.frontrunnerpro.com/book-of-memories/1828941/Dyer-Gladys/view-photos.php",
+      "type": "Historical photograph",
+      "detail": "Hall Funeral Home, Gladys Dyer’s photo gallery",
+      "reading": {
+        "summary": "Gladys grew up in the Appleton family and later lived in Waldoboro. She died in Damariscotta in 2014. The date of this memorial portrait is unknown.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-gladys-philbrook.jpg",
+            "title": "Gladys M. Philbrook Dyer",
+            "page": "Hall Funeral Home, Gladys Dyer’s photo gallery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-WINONA-DYER-WALSH",
+      "title": "Winona “Winnie” Dyer Walsh",
+      "url": "https://www.newspapers.com/article/the-bangor-daily-news-obituary-for-winon/110927738/",
+      "type": "Historical photograph",
+      "detail": "Bangor Daily News, October 28, 2008, p. B6",
+      "reading": {
+        "summary": "Winona was the daughter of Alonzo Dyer and Inez Gould. Her birth record names Liberty, Maine, and her obituary gives nearby Freedom. She married James F. Walsh in 1940 and died in Bangor in 2008. The photo was published with her obituary. The date it was taken is unknown.",
+        "details": [],
+        "images": []
+      }
+    },
+    {
+      "id": "PA-S-GENEVA-PHILBROOK-KINNEY",
+      "title": "Geneva “Stephie” Philbrook Kinney",
+      "url": "https://lcnme.com/220872/obituaries/geneva-stephie-philbrook-kinney/",
+      "type": "Historical photograph",
+      "detail": "The Lincoln County News obituary",
+      "reading": {
+        "summary": "Her family obituary gives Rockland as her birthplace. She attended school in Appleton, where her sister Gladys had lived, then lived in Warren. She died in Damariscotta in 2021.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-geneva-philbrook-kinney.jpg",
+            "title": "Geneva “Stephie” Philbrook Kinney",
+            "page": "The Lincoln County News obituary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-CHARLES-SHANNON-BLODGETT-1956",
+      "title": "Charles Shannon Blodgett",
+      "url": "https://www.ancestry.com/imageviewer/collections/1265/images/sid_19895791_1956_0010",
+      "type": "Historical photograph",
+      "detail": "Brooksville High School, The Breeze, 1956, scan 10",
+      "reading": {
+        "summary": "Charles Shannon Blodgett grew up in Brooksville with his brother Bill and their parents Seth and Rosamond. This is his 1956 Brooksville High School senior photograph.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-charles-shannon-blodgett-1956.jpg",
+            "title": "Charles Shannon Blodgett",
+            "page": "Brooksville High School, The Breeze, 1956, scan 10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-FRANCIS-GORHAM-JR-BOWDOIN",
+      "title": "Francis Wilbur “Skip” Gorham Jr.",
+      "url": "https://www.ancestry.com/imageviewer/collections/1265/images/43900_b290709-00115",
+      "type": "Historical photograph",
+      "detail": "Bowdoin College, The Bugle, 1954, p. 112",
+      "reading": {
+        "summary": "Born in Chicopee, Massachusetts. He grew up in Longmeadow, attended Bowdoin like his father, and later lived in Old Lyme, Connecticut, where his father also lived. He died in nearby Niantic in 2011.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-francis-gorham-jr-bowdoin.jpg",
+            "title": "Francis Wilbur “Skip” Gorham Jr.",
+            "page": "Bowdoin College, The Bugle, 1954, p. 112"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-CAROL-ANN-AHEARN-1956",
+      "title": "Carol Ann Ahearn",
+      "url": "https://archive.org/details/advocate1956need/page/n15/mode/1up",
+      "type": "Historical photograph",
+      "detail": "Needham High School, The Advocate, 1956, p. 12",
+      "reading": {
+        "summary": "Her senior portrait from Needham High School in Massachusetts. The yearbook lists Brooklyn, New York, as her birthplace.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-carol-ann-ahearn-1956.jpg",
+            "title": "Carol Ann Ahearn",
+            "page": "Needham High School, The Advocate, 1956, p. 12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-GAIL-MAXINE-DYER-1953",
+      "title": "Gail Maxine Dyer",
+      "url": "https://www.ancestry.com/imageviewer/collections/1265/images/sid_19666731_1953_0011",
+      "type": "Historical photograph",
+      "detail": "Waldoboro High School, Medomak Breeze, 1953, scan 11",
+      "reading": {
+        "summary": "Her 1953 senior portrait. The yearbook lists cheerleading, glee club and the class play.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-gail-maxine-dyer-1953.jpg",
+            "title": "Gail Maxine Dyer",
+            "page": "Waldoboro High School, Medomak Breeze, 1953, scan 11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-CLAYTON-DYER-1953",
+      "title": "Clayton Arthur Dyer",
+      "url": "https://www.ancestry.com/imageviewer/collections/1265/images/sid_19666731_1953_0011",
+      "type": "Historical photograph",
+      "detail": "Waldoboro High School, Medomak Breeze, 1953, scan 11",
+      "reading": {
+        "summary": "Born in Rockland and raised with Maxine in Waldoboro. He taught biology in South Portland and died in Scarborough in 2020.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-clayton-dyer-1953.jpg",
+            "title": "Clayton Arthur Dyer",
+            "page": "Waldoboro High School, Medomak Breeze, 1953, scan 11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-DONALD-DYER-1954",
+      "title": "Donald Leroy Dyer",
+      "url": "https://www.ancestry.com/imageviewer/collections/1265/images/sid_19666731_1954_0026",
+      "type": "Historical photograph",
+      "detail": "Waldoboro High School, Medomak Breeze, 1954, scan 26",
+      "reading": {
+        "summary": "Born in Union and raised with Maxine in Waldoboro. He later lived in Friendship and died in Portland in 2012. He is sixth from the left in the third row.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-donald-dyer-1954.jpg",
+            "title": "Donald Leroy Dyer",
+            "page": "Waldoboro High School, Medomak Breeze, 1954, scan 26"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-EDWARD-BUDDY-POLAND",
+      "title": "Edward Frank “Buddy” Poland Sr.",
+      "url": "https://lcnme.com/162047/obituaries/edward-buddy-poland/",
+      "type": "Historical photograph",
+      "detail": "The Lincoln County News obituary",
+      "reading": {
+        "summary": "Born in Round Pond, Maine, where he grew up with James. After Navy service he returned to fish and build boats. He died at his Round Pond home in 2019.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-edward-buddy-poland.jpg",
+            "title": "Edward Frank “Buddy” Poland Sr.",
+            "page": "The Lincoln County News obituary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-RICHARD-POLAND",
+      "title": "Richard H. Poland Sr.",
+      "url": "https://www.stronghancock.com/obituary/Richard-PolandSr",
+      "type": "Historical photograph",
+      "detail": "Strong-Hancock Funeral Home obituary",
+      "reading": {
+        "summary": "Born in Round Pond, Maine, where he grew up with your grandfather James. He stayed connected to the village and died in Damariscotta in 2020.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-richard-poland.jpg",
+            "title": "Richard H. Poland Sr.",
+            "page": "Strong-Hancock Funeral Home obituary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PA-S-WALTER-AHEARN-WEST-POINT-1930",
+      "title": "Walter Edwin Ahearn in cadet uniform",
+      "url": "https://books.google.com/books?id=YWJ1zVnJE10C&pg=PA84",
+      "type": "Historical photograph",
+      "detail": "U.S. Military Academy, The Howitzer, 1930, p. 84. New York Public Library copy digitized by Google.",
+      "reading": {
+        "summary": "Taken at West Point, New York, for the 1930 yearbook. It lists Providence as his hometown, where he and his brother Charles were born.",
+        "details": [],
+        "images": [
+          {
+            "src": "assets/portrait-walter-ahearn-west-point-1930.jpg",
+            "title": "Walter Edwin Ahearn in cadet uniform",
+            "page": "U.S. Military Academy, The Howitzer, 1930, p. 84. New York Public Library copy digitized by Google."
+          }
+        ]
+      }
     }
   ],
   "stories": [
@@ -45793,13 +46498,13 @@
     }
   ],
   "stats": {
-    "people": 428,
-    "sources": 622,
+    "people": 432,
+    "sources": 649,
     "mortality": {
-      "deceased": 372,
-      "dated": 232,
+      "deceased": 376,
+      "dated": 233,
       "bounded": 55,
-      "missing": 85,
+      "missing": 88,
       "living": 5,
       "unknown": 51
     },
@@ -45883,9 +46588,9 @@
         "possible": 4096
       }
     ],
-    "factualPeople": 428,
+    "factualPeople": 432,
     "researchPeople": 0,
-    "collateralPeople": 244,
+    "collateralPeople": 248,
     "knownPeopleWithinSix": 96,
     "paternalWithinSix": 53,
     "maternalWithinSix": 42,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:22:18.426Z",
+  "updated": "2026-12-31",
   "items": [
     {
       "id": "wm-doc-royal-exchange",
@@ -3377,6 +3377,342 @@
       "credit": "Congressional Record",
       "branch": "paternal",
       "sourceId": "AP-WP-CONGRESS-1940"
+    },
+    {
+      "id": "photo-archive-george-h-tapley",
+      "title": "Captain George H. Tapley",
+      "kind": "photo",
+      "personIds": [
+        "PA-GEORGE-H-TAPLEY"
+      ],
+      "sourceId": "PA-S-GEORGE-H-TAPLEY",
+      "src": "assets/portrait-george-h-tapley.jpg",
+      "fullSrc": "assets/portrait-george-h-tapley.jpg",
+      "dateLabel": "Published 1923",
+      "caption": "George went to sea at 13. The local paper credited him with nine trips around Cape Horn. After retiring from sailing, he served in the Maine Legislature and was elected to a 24th term as Brooksville’s town clerk. He died in April 1923. This portrait appeared in the Portland Sunday Telegram that month. The date the original photograph was taken is unknown.",
+      "description": "A labeled black-and-white newspaper portrait of Captain George H. Tapley, shown in profile with a full beard.",
+      "credit": "Portland Sunday Telegram, April 1, 1923, viewer p. 39",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-patrick-young-sr",
+      "title": "Patrick Young Sr.",
+      "kind": "photo",
+      "personIds": [
+        "DELTA-P-YOUNG-PATRICK"
+      ],
+      "sourceId": "PA-S-PATRICK-YOUNG-SR",
+      "src": "assets/portrait-patrick-young-sr.jpg",
+      "fullSrc": "assets/portrait-patrick-young-sr.jpg",
+      "dateLabel": "Photograph date unknown",
+      "caption": "Patrick was 14 and his brother Matthew was 8 when their family traveled from County Tipperary to Canada aboard the John Barry in 1825. Patrick later served as postmaster at Young’s Point, Ontario. The bicentennial exhibit credits this photograph to his great-granddaughter Aileen Young. The date it was taken is unknown, and the surviving online copy shows limited detail.",
+      "description": "A full-length black-and-white photograph of Patrick Young Sr., wearing a hat and dark coat beside a wooden building.",
+      "credit": "Aileen Young, photograph reproduced in the 2025 Young’s Point bicentennial exhibit",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-patrick-p-young",
+      "title": "P. P. Young",
+      "kind": "photo",
+      "personIds": [
+        "PA-PATRICK-P-YOUNG"
+      ],
+      "sourceId": "PA-S-PATRICK-P-YOUNG",
+      "src": "assets/portrait-patrick-p-young.jpg",
+      "fullSrc": "assets/portrait-patrick-p-young.jpg",
+      "dateLabel": "Photograph date unknown",
+      "caption": "P. P. Young worked as a lockmaster and was a partner in a sawmill. In 1882, he and George Chalmers bought their first steamboat. His photograph shows him outside his home at Young’s Point, Ontario. The exhibit credits Aileen Young, his granddaughter. The photograph’s date is unknown, and the online copy is small.",
+      "description": "P. P. Young seated in front of his house at Young’s Point.",
+      "credit": "Aileen Young, photograph reproduced in the 2025 Young’s Point bicentennial exhibit",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-joseph-leo-ahearn-1925",
+      "title": "Joseph Leo Ahearn",
+      "kind": "photo",
+      "personIds": [
+        "P-JOSEPH-LEO-AHEARN"
+      ],
+      "sourceId": "PA-S-JOSEPH-LEO-AHEARN-1925",
+      "src": "assets/portrait-joseph-leo-ahearn-1925.jpg",
+      "fullSrc": "assets/portrait-joseph-leo-ahearn-1925.jpg",
+      "dateLabel": "1925",
+      "caption": "Born in Providence, Rhode Island, where Charles was also born. Joseph graduated from Brown in 1925, studied law in Philadelphia and was practicing in Providence by 1932. Their fathers were brothers who served in the Providence police. Joseph died in 1959 and is buried in Pawtucket.",
+      "description": "Joseph Leo Ahearn",
+      "credit": "Brown University, Liber Brunensis, 1925, p. 54",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-omar-wellington-tapley",
+      "title": "Omar Wellington Tapley",
+      "kind": "photo",
+      "personIds": [
+        "PA-OMAR-TAPLEY"
+      ],
+      "sourceId": "PA-S-OMAR-WELLINGTON-TAPLEY",
+      "src": "assets/portrait-omar-wellington-tapley.jpg",
+      "fullSrc": "assets/portrait-omar-wellington-tapley.jpg",
+      "dateLabel": "Published 1927",
+      "caption": "Omar was the son of Thomas Tapley and Lucy Wasson. Thomas was the brother of Marion Tapley’s father, Jerome. Omar moved to Ellsworth in 1887, opened an insurance agency in 1893, and served as Hancock County treasurer. His portrait was published in 1927. The photograph’s original date is unknown.",
+      "description": "Omar Wellington Tapley in a jacket and tie, with round glasses and a mustache.",
+      "credit": "Albert H. Davis, History of Ellsworth, Maine, 1927, printed p. 219",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-francis-gorham-bowdoin",
+      "title": "Francis Wilbur Gorham",
+      "kind": "photo",
+      "personIds": [
+        "GF-FRANCIS-WILBUR-GORHAM"
+      ],
+      "sourceId": "PA-S-FRANCIS-GORHAM-BOWDOIN",
+      "src": "assets/portrait-francis-gorham-bowdoin.jpg",
+      "fullSrc": "assets/portrait-francis-gorham-bowdoin.jpg",
+      "dateLabel": "1924",
+      "caption": "Born in Bristol, Maine, and from Round Pond, like his sister Marjorie. Both attended Lincoln Academy. Francis lived in Longmeadow, Massachusetts, and later in Old Lyme, Connecticut. He died in New London, Connecticut, in 1985.",
+      "description": "Francis Wilbur Gorham",
+      "credit": "Bowdoin College, The Bugle, 1924, p. 53",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-marion-gorham-1922",
+      "title": "Marion Gorham’s senior portrait",
+      "kind": "photo",
+      "personIds": [
+        "GF-MARION-GORHAM"
+      ],
+      "sourceId": "PA-S-MARION-GORHAM-1922",
+      "src": "assets/portrait-marion-gorham-1922.jpg",
+      "fullSrc": "assets/portrait-marion-gorham-1922.jpg",
+      "dateLabel": "1922",
+      "caption": "The yearbook names Marion as a student from Round Pond training to teach fifth grade. She later led the Peter Bulkeley, Emerson, and Ripley schools in Concord. She died in Concord in 1985.",
+      "description": "Marion Gorham’s named 1922 senior portrait, showing her in a sailor-collar blouse.",
+      "credit": "Green and White, 1922, PDF page 17",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-alonzo-dyer-honor",
+      "title": "Alonzo D. Dyer",
+      "kind": "photo",
+      "personIds": [
+        "M-ALONZO-D-DYER"
+      ],
+      "sourceId": "PA-S-ALONZO-DYER-HONOR",
+      "src": "assets/portrait-alonzo-dyer-honor.jpg",
+      "fullSrc": "assets/portrait-alonzo-dyer-honor.jpg",
+      "dateLabel": "World War II",
+      "caption": "Born in Thorndike, Maine. His older brother LeRoy was born in nearby Unity. Alonzo died in France in 1944. This portrait was published in 1947.",
+      "description": "Alonzo D. Dyer",
+      "credit": "Bangor Public Library, Book of Honor",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-william-tapley-and-edith",
+      "title": "William Tapley Blodgett and Edith Louise Hinckley Blodgett",
+      "kind": "photo",
+      "personIds": [
+        "P-WILLIAM-TAPLEY-BLODGETT1896"
+      ],
+      "sourceId": "PA-S-WILLIAM-TAPLEY-AND-EDITH",
+      "src": "assets/portrait-william-tapley-and-edith.jpg",
+      "fullSrc": "assets/portrait-william-tapley-and-edith-full.jpg",
+      "dateLabel": "Published 1968",
+      "caption": "William, at left, was born in Brooksville, Maine. Edith, at right, was born in Blue Hill. They married in Blue Hill on July 7, 1918, and spent most of their lives in West Brooksville. Will’s great-grandmother Rosamond recorded their household for the 1950 census. William reported 76 hours of farm work the previous week. The Bangor Daily News published this photo for their 50th anniversary in July 1968.",
+      "description": "William Tapley Blodgett at left and Edith Louise Hinckley Blodgett at right behind a decorated fiftieth anniversary cake.",
+      "credit": "Bangor Daily News, July 29, 1968, printed p. 10",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-marjorie-gorham-1931",
+      "title": "Marjorie Holmes Gorham Poland",
+      "kind": "photo",
+      "personIds": [
+        "I57"
+      ],
+      "sourceId": "PA-S-MARJORIE-GORHAM-1931",
+      "src": "assets/portrait-marjorie-gorham-1931.jpg",
+      "fullSrc": "assets/portrait-marjorie-gorham-1931-full.jpg",
+      "dateLabel": "Published 1931",
+      "caption": "Marjorie is seated at the far left of the front row. Born in Bristol, Maine, she lived in Round Pond and worked at Sylvania in Waldoboro, where she died in 1994.",
+      "description": "Marjorie Holmes Gorham Poland",
+      "credit": "The Lincoln County News, June 18, 1931, p. 1",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-gladys-philbrook",
+      "title": "Gladys M. Philbrook Dyer",
+      "kind": "photo",
+      "personIds": [
+        "I59"
+      ],
+      "sourceId": "PA-S-GLADYS-PHILBROOK",
+      "src": "assets/portrait-gladys-philbrook.jpg",
+      "fullSrc": "assets/portrait-gladys-philbrook.jpg",
+      "dateLabel": "Photograph date unknown",
+      "caption": "Gladys grew up in the Appleton family and later lived in Waldoboro. She died in Damariscotta in 2014. The date of this memorial portrait is unknown.",
+      "description": "Gladys M. Philbrook Dyer",
+      "credit": "Hall Funeral Home, Gladys Dyer’s photo gallery",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-geneva-philbrook-kinney",
+      "title": "Geneva “Stephie” Philbrook Kinney",
+      "kind": "photo",
+      "personIds": [
+        "M-GENEVA-PHILBROOK"
+      ],
+      "sourceId": "PA-S-GENEVA-PHILBROOK-KINNEY",
+      "src": "assets/portrait-geneva-philbrook-kinney.jpg",
+      "fullSrc": "assets/portrait-geneva-philbrook-kinney.jpg",
+      "dateLabel": "Published 2021",
+      "caption": "Her family obituary gives Rockland as her birthplace. She attended school in Appleton, where her sister Gladys had lived, then lived in Warren. She died in Damariscotta in 2021.",
+      "description": "Geneva “Stephie” Philbrook Kinney",
+      "credit": "The Lincoln County News obituary",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-charles-shannon-blodgett-1956",
+      "title": "Charles Shannon Blodgett",
+      "kind": "photo",
+      "personIds": [
+        "P-CHARLES-SHANNON"
+      ],
+      "sourceId": "PA-S-CHARLES-SHANNON-BLODGETT-1956",
+      "src": "assets/portrait-charles-shannon-blodgett-1956.jpg",
+      "fullSrc": "assets/portrait-charles-shannon-blodgett-1956.jpg",
+      "dateLabel": "1956",
+      "caption": "Charles Shannon Blodgett grew up in Brooksville with his brother Bill and their parents Seth and Rosamond. This is his 1956 Brooksville High School senior photograph.",
+      "description": "Charles Shannon Blodgett",
+      "credit": "Brooksville High School, The Breeze, 1956, scan 10",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-francis-gorham-jr-bowdoin",
+      "title": "Francis Wilbur “Skip” Gorham Jr.",
+      "kind": "photo",
+      "personIds": [
+        "GA-FRANCIS-GORHAM-JR"
+      ],
+      "sourceId": "PA-S-FRANCIS-GORHAM-JR-BOWDOIN",
+      "src": "assets/portrait-francis-gorham-jr-bowdoin.jpg",
+      "fullSrc": "assets/portrait-francis-gorham-jr-bowdoin.jpg",
+      "dateLabel": "1954",
+      "caption": "Born in Chicopee, Massachusetts. He grew up in Longmeadow, attended Bowdoin like his father, and later lived in Old Lyme, Connecticut, where his father also lived. He died in nearby Niantic in 2011.",
+      "description": "Francis Wilbur “Skip” Gorham Jr.",
+      "credit": "Bowdoin College, The Bugle, 1954, p. 112",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-carol-ann-ahearn-1956",
+      "title": "Carol Ann Ahearn",
+      "kind": "photo",
+      "personIds": [
+        "I4"
+      ],
+      "sourceId": "PA-S-CAROL-ANN-AHEARN-1956",
+      "src": "assets/portrait-carol-ann-ahearn-1956.jpg",
+      "fullSrc": "assets/portrait-carol-ann-ahearn-1956.jpg",
+      "dateLabel": "1956",
+      "caption": "Her senior portrait from Needham High School in Massachusetts. The yearbook lists Brooklyn, New York, as her birthplace.",
+      "description": "Carol Ann Ahearn",
+      "credit": "Needham High School, The Advocate, 1956, p. 12",
+      "branch": "paternal"
+    },
+    {
+      "id": "photo-archive-gail-maxine-dyer-1953",
+      "title": "Gail Maxine Dyer",
+      "kind": "photo",
+      "personIds": [
+        "I55"
+      ],
+      "sourceId": "PA-S-GAIL-MAXINE-DYER-1953",
+      "src": "assets/portrait-gail-maxine-dyer-1953.jpg",
+      "fullSrc": "assets/portrait-gail-maxine-dyer-1953.jpg",
+      "dateLabel": "1953",
+      "caption": "Her 1953 senior portrait. The yearbook lists cheerleading, glee club and the class play.",
+      "description": "Gail Maxine Dyer",
+      "credit": "Waldoboro High School, Medomak Breeze, 1953, scan 11",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-clayton-dyer-1953",
+      "title": "Clayton Arthur Dyer",
+      "kind": "photo",
+      "personIds": [
+        "M-CLAYTON-DYER"
+      ],
+      "sourceId": "PA-S-CLAYTON-DYER-1953",
+      "src": "assets/portrait-clayton-dyer-1953.jpg",
+      "fullSrc": "assets/portrait-clayton-dyer-1953.jpg",
+      "dateLabel": "1953",
+      "caption": "Born in Rockland and raised with Maxine in Waldoboro. He taught biology in South Portland and died in Scarborough in 2020.",
+      "description": "Clayton Arthur Dyer",
+      "credit": "Waldoboro High School, Medomak Breeze, 1953, scan 11",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-donald-dyer-1954",
+      "title": "Donald Leroy Dyer",
+      "kind": "photo",
+      "personIds": [
+        "M-DONALD-DYER"
+      ],
+      "sourceId": "PA-S-DONALD-DYER-1954",
+      "src": "assets/portrait-donald-dyer-1954.jpg",
+      "fullSrc": "assets/portrait-donald-dyer-1954.jpg",
+      "dateLabel": "1954",
+      "caption": "Born in Union and raised with Maxine in Waldoboro. He later lived in Friendship and died in Portland in 2012. He is sixth from the left in the third row.",
+      "description": "Donald Leroy Dyer",
+      "credit": "Waldoboro High School, Medomak Breeze, 1954, scan 26",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-edward-buddy-poland",
+      "title": "Edward Frank “Buddy” Poland Sr.",
+      "kind": "photo",
+      "personIds": [
+        "M-EDWARD-F-POLAND"
+      ],
+      "sourceId": "PA-S-EDWARD-BUDDY-POLAND",
+      "src": "assets/portrait-edward-buddy-poland.jpg",
+      "fullSrc": "assets/portrait-edward-buddy-poland.jpg",
+      "dateLabel": "Published 2019",
+      "caption": "Born in Round Pond, Maine, where he grew up with James. After Navy service he returned to fish and build boats. He died at his Round Pond home in 2019.",
+      "description": "Edward Frank “Buddy” Poland Sr.",
+      "credit": "The Lincoln County News obituary",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-richard-poland",
+      "title": "Richard H. Poland Sr.",
+      "kind": "photo",
+      "personIds": [
+        "M-RICHARD-H-POLAND"
+      ],
+      "sourceId": "PA-S-RICHARD-POLAND",
+      "src": "assets/portrait-richard-poland.jpg",
+      "fullSrc": "assets/portrait-richard-poland.jpg",
+      "dateLabel": "Published 2020",
+      "caption": "Born in Round Pond, Maine, where he grew up with your grandfather James. He stayed connected to the village and died in Damariscotta in 2020.",
+      "description": "Richard H. Poland Sr.",
+      "credit": "Strong-Hancock Funeral Home obituary",
+      "branch": "maternal"
+    },
+    {
+      "id": "photo-archive-walter-ahearn-west-point-1930",
+      "title": "Walter Edwin Ahearn in cadet uniform",
+      "kind": "photo",
+      "personIds": [
+        "P-WALTER-AHEARN"
+      ],
+      "sourceId": "PA-S-WALTER-AHEARN-WEST-POINT-1930",
+      "src": "assets/portrait-walter-ahearn-west-point-1930.jpg",
+      "fullSrc": "assets/portrait-walter-ahearn-west-point-1930.jpg",
+      "dateLabel": "1930",
+      "caption": "Taken at West Point, New York, for the 1930 yearbook. It lists Providence as his hometown, where he and his brother Charles were born.",
+      "description": "Walter Edwin Ahearn in cadet uniform",
+      "credit": "U.S. Military Academy, The Howitzer, 1930, p. 84. New York Public Library copy digitized by Google.",
+      "branch": "paternal"
     }
   ]
 }
